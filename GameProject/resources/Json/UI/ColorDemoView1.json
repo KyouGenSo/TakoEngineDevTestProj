@@ -1,0 +1,598 @@
+{
+  "elements": [
+    {
+      "anchorMax": [
+        0.0,
+        0.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Title",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        24,
+        60
+      ],
+      "size": [
+        1400,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 24,
+        "string": "1　値の段（どの段も 64・128・192・橙 (255,128,0)。上下にそろって見えるのが正しい）",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.0,
+        0.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "RowLabel0",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        24,
+        112
+      ],
+      "size": [
+        190,
+        56
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "UI の画像",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.0,
+        0.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Row0Image",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        220,
+        112
+      ],
+      "postEffect": false,
+      "size": [
+        312,
+        56
+      ],
+      "texture": "ColorDemo/steps.png"
+    },
+    {
+      "anchorMax": [
+        0.0,
+        0.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "RowLabel1",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        24,
+        182
+      ],
+      "size": [
+        190,
+        56
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "UI の 16 進",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.0,
+        0.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.25098039215686274,
+        0.25098039215686274,
+        0.25098039215686274,
+        1.0
+      ],
+      "name": "Row1Hex0",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        220,
+        182
+      ],
+      "postEffect": false,
+      "size": [
+        78,
+        56
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.0,
+        0.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.5019607843137255,
+        0.5019607843137255,
+        0.5019607843137255,
+        1.0
+      ],
+      "name": "Row1Hex1",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        298,
+        182
+      ],
+      "postEffect": false,
+      "size": [
+        78,
+        56
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.0,
+        0.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.7529411764705882,
+        0.7529411764705882,
+        0.7529411764705882,
+        1.0
+      ],
+      "name": "Row1Hex2",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        376,
+        182
+      ],
+      "postEffect": false,
+      "size": [
+        78,
+        56
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.0,
+        0.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        0.5019607843137255,
+        0.0,
+        1.0
+      ],
+      "name": "Row1Hex3",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        454,
+        182
+      ],
+      "postEffect": false,
+      "size": [
+        78,
+        56
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.0,
+        0.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "RowLabel2",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        24,
+        252
+      ],
+      "size": [
+        190,
+        56
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "画像（postEffect）",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.0,
+        0.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Row2Image",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        220,
+        252
+      ],
+      "postEffect": true,
+      "size": [
+        312,
+        56
+      ],
+      "texture": "ColorDemo/steps.png"
+    },
+    {
+      "anchorMax": [
+        0.0,
+        0.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "RowLabel3",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        24,
+        322
+      ],
+      "size": [
+        190,
+        56
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "16 進（postEffect）",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.0,
+        0.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.25098039215686274,
+        0.25098039215686274,
+        0.25098039215686274,
+        1.0
+      ],
+      "name": "Row3Hex0",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        220,
+        322
+      ],
+      "postEffect": true,
+      "size": [
+        78,
+        56
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.0,
+        0.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.5019607843137255,
+        0.5019607843137255,
+        0.5019607843137255,
+        1.0
+      ],
+      "name": "Row3Hex1",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        298,
+        322
+      ],
+      "postEffect": true,
+      "size": [
+        78,
+        56
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.0,
+        0.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.7529411764705882,
+        0.7529411764705882,
+        0.7529411764705882,
+        1.0
+      ],
+      "name": "Row3Hex2",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        376,
+        322
+      ],
+      "postEffect": true,
+      "size": [
+        78,
+        56
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.0,
+        0.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        0.5019607843137255,
+        0.0,
+        1.0
+      ],
+      "name": "Row3Hex3",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        454,
+        322
+      ],
+      "postEffect": true,
+      "size": [
+        78,
+        56
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.0,
+        0.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Expected",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        24,
+        400
+      ],
+      "size": [
+        560,
+        420
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.0
+        ],
+        "outlineWidth": 0.0,
+        "size": 19,
+        "string": "期待値（トーンマップ None・露出 0）\n・左の 4 段と、右の 3D の段 1・3〜9：64・128・192・(255,128,0)\n・3D の段 2（Color オフ）：137・188・225・(255,188,0)\n・ACES：3D の段（2 以外）と postEffect の 2 段が 61・154・208・(232,154,0)、段 2 は 165・206・223・(232,206,0)。UI の 2 段と段 9 は変わらない\n・+1 EV（None で ↑ を 2 回）：90・176・255・(255,176,0)\n・背景（クリア色 0.17）：None で 43、ACES で 32",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        1,
+        0
+      ],
+      "anchorMin": [
+        1,
+        0
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checklist",
+      "pivot": [
+        1,
+        0
+      ],
+      "position": [
+        -24,
+        112
+      ],
+      "size": [
+        470,
+        900
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.0
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "エディタで確かめる事\n・Engine Settings > Rendering > Output の Tone Mapping・Exposure：T・↑↓ と同じ値が上の帯に出る。Stop すると、キーで変えた値は元に戻る\n・Assets の Texture/ColorDemo/steps.png を右クリック → Color (sRGB) を外す：3D の段 1 と「画像（postEffect）」が段 2 と同じ明るさになる。UI の画像は変わらない\n・Assets のサムネイル：steps.png は 64・128・192・橙\n・Inspector：「球 HDR」の Glow Color は 1 を超えて入れられる。「UI 3」と「ColorSample（Gradient）」の Gradient に Preview の帯\n・Particle Editor：ColorDemoHDR の Start Color・End Color は 1 を超えて入れられる\n・Debug Viewport・Material Editor などのプレビューも、同じトーンマップで出る\n・Anti Aliasing を FXAA：縁だけ滑らかになり、段の値は変わらない\n・Console：ColorSample の candle などのログ、ComponentSamples の script: ComponentSamples",
+        "wrap": true
+      },
+      "texture": ""
+    }
+  ],
+  "referenceResolution": [
+    1920.0,
+    1080.0
+  ]
+}

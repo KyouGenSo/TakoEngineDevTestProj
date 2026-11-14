@@ -1,0 +1,260 @@
+{
+  "elements": [
+    {
+      "anchorMax": [
+        1,
+        1
+      ],
+      "anchorMin": [
+        1,
+        1
+      ],
+      "children": [
+        {
+          "anchorMax": [
+            0.0,
+            0.0
+          ],
+          "anchorMin": [
+            0.0,
+            0.0
+          ],
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "name": "SamplesTitle",
+          "pivot": [
+            0.0,
+            0.0
+          ],
+          "position": [
+            16,
+            10
+          ],
+          "size": [
+            420,
+            34
+          ],
+          "text": {
+            "align": [
+              0.0,
+              0.5
+            ],
+            "outlineWidth": 0.0,
+            "size": 20,
+            "string": "ComponentSamples::UseUI の結果",
+            "wrap": true
+          },
+          "texture": ""
+        },
+        {
+          "anchorMax": [
+            0.0,
+            0.0
+          ],
+          "anchorMin": [
+            0.0,
+            0.0
+          ],
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "name": "StartButton",
+          "pivot": [
+            0.0,
+            0.0
+          ],
+          "position": [
+            16,
+            56
+          ],
+          "size": [
+            180,
+            56
+          ],
+          "texture": "EngineResources/Texture/white.png"
+        },
+        {
+          "anchorMax": [
+            0.0,
+            0.0
+          ],
+          "anchorMin": [
+            0.0,
+            0.0
+          ],
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "name": "StartLabel",
+          "pivot": [
+            0.0,
+            0.0
+          ],
+          "position": [
+            206,
+            56
+          ],
+          "size": [
+            230,
+            56
+          ],
+          "text": {
+            "align": [
+              0.0,
+              0.5
+            ],
+            "outlineWidth": 0.0,
+            "size": 17,
+            "string": "StartButton（金色になる）",
+            "wrap": true
+          },
+          "texture": ""
+        },
+        {
+          "anchorMax": [
+            0.0,
+            0.0
+          ],
+          "anchorMin": [
+            0.0,
+            0.0
+          ],
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "name": "ScoreText",
+          "pivot": [
+            0.0,
+            0.0
+          ],
+          "position": [
+            16,
+            128
+          ],
+          "size": [
+            420,
+            30
+          ],
+          "text": {
+            "align": [
+              0.0,
+              0.5
+            ],
+            "outlineWidth": 0.0,
+            "size": 19,
+            "string": "Score: ?（Score: 0 になる）",
+            "wrap": true
+          },
+          "texture": ""
+        },
+        {
+          "anchorMax": [
+            0.0,
+            0.0
+          ],
+          "anchorMin": [
+            0.0,
+            0.0
+          ],
+          "color": [
+            0.8,
+            0.2,
+            0.2,
+            1
+          ],
+          "name": "PausePanel",
+          "pivot": [
+            0.0,
+            0.0
+          ],
+          "position": [
+            16,
+            166
+          ],
+          "size": [
+            408,
+            30
+          ],
+          "texture": "EngineResources/Texture/white.png"
+        },
+        {
+          "anchorMax": [
+            0.0,
+            0.0
+          ],
+          "anchorMin": [
+            0.0,
+            0.0
+          ],
+          "color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "name": "PauseLabel",
+          "pivot": [
+            0.0,
+            0.0
+          ],
+          "position": [
+            24,
+            166
+          ],
+          "size": [
+            400,
+            30
+          ],
+          "text": {
+            "align": [
+              0.0,
+              0.5
+            ],
+            "outlineWidth": 0.0,
+            "size": 17,
+            "string": "PausePanel（消える）",
+            "wrap": true
+          },
+          "texture": ""
+        }
+      ],
+      "color": [
+        0,
+        0,
+        0,
+        0.6
+      ],
+      "name": "SamplesBack",
+      "pivot": [
+        1,
+        1
+      ],
+      "position": [
+        -24,
+        -24
+      ],
+      "size": [
+        440,
+        210
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    }
+  ],
+  "referenceResolution": [
+    1920.0,
+    1080.0
+  ]
+}

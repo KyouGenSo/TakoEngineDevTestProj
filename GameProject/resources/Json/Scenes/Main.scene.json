@@ -1,19 +1,33 @@
 {
   "actors": [
     {
-      "type": "Actor",
+      "components": {
+        "CameraComponent": {
+          "order": 0,
+          "properties": {
+            "farClip": 1000.0,
+            "fovY": 0.44999998807907104,
+            "nearClip": 0.10000000149011612,
+            "priority": 0
+          },
+          "type": "CameraComponent"
+        }
+      },
+      "id": 1,
       "properties": {
+        "active": true,
         "name": "Main Camera",
+        "tags": [],
         "transform": {
+          "rotate": [
+            0.20000000298023224,
+            0.0,
+            0.0
+          ],
           "scale": [
             1.0,
             1.0,
             1.0
-          ],
-          "rotate": [
-            0.2,
-            0.0,
-            0.0
           ],
           "translate": [
             0.0,
@@ -22,28 +36,44 @@
           ]
         }
       },
-      "components": {
-        "CameraComponent": {
-          "type": "CameraComponent",
-          "order": 0,
-          "properties": {}
-        }
-      }
+      "type": "Actor"
     },
     {
-      "type": "Actor",
+      "components": {
+        "LightComponent": {
+          "order": 0,
+          "properties": {
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "decay": 1.0,
+            "intensity": 1.0,
+            "range": 10.0,
+            "shadowDistance": 50.0,
+            "spotAngle": 1.0471975803375244,
+            "type": "Directional"
+          },
+          "type": "LightComponent"
+        }
+      },
+      "id": 2,
       "properties": {
+        "active": true,
         "name": "Directional Light",
+        "tags": [],
         "transform": {
+          "rotate": [
+            1.0471975803375244,
+            0.5235987901687622,
+            0.0
+          ],
           "scale": [
             1.0,
             1.0,
             1.0
-          ],
-          "rotate": [
-            1.0471975511965976,
-            0.5235987755982988,
-            0.0
           ],
           "translate": [
             0.0,
@@ -52,30 +82,33 @@
           ]
         }
       },
-      "components": {
-        "LightComponent": {
-          "type": "LightComponent",
-          "order": 0,
-          "properties": {
-            "type": "Directional"
-          }
-        }
-      }
+      "type": "Actor"
     },
     {
-      "type": "Actor",
+      "components": {
+        "SkyBoxComponent": {
+          "order": 0,
+          "properties": {
+            "texture": "EngineResources/Texture/my_skybox.dds"
+          },
+          "type": "SkyBoxComponent"
+        }
+      },
+      "id": 3,
       "properties": {
+        "active": true,
         "name": "Sky",
+        "tags": [],
         "transform": {
-          "scale": [
-            1.0,
-            1.0,
-            1.0
-          ],
           "rotate": [
             0.0,
             0.0,
             0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
           ],
           "translate": [
             0.0,
@@ -84,30 +117,64 @@
           ]
         }
       },
-      "components": {
-        "SkyBoxComponent": {
-          "type": "SkyBoxComponent",
-          "order": 0,
-          "properties": {
-            "texture": "EngineResources/Texture/my_skybox.dds"
-          }
-        }
-      }
+      "type": "Actor"
     },
     {
-      "type": "Actor",
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        },
+        "Spinner": {
+          "order": 1,
+          "properties": {
+            "axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "script": "Spinner",
+            "speed": 3.1415927410125732
+          },
+          "type": "ScriptComponent"
+        }
+      },
+      "id": 4,
       "properties": {
+        "active": true,
         "name": "Cube",
+        "tags": [],
         "transform": {
-          "scale": [
-            1.0,
-            1.0,
-            1.0
-          ],
           "rotate": [
             0.0,
             0.0,
             0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
           ],
           "translate": [
             0.0,
@@ -116,22 +183,44 @@
           ]
         }
       },
+      "type": "Actor"
+    },
+    {
       "components": {
-        "MeshComponent": {
-          "type": "MeshComponent",
+        "UILayoutComponent": {
           "order": 0,
           "properties": {
-            "model": "EngineResources/Model/white_cube.gltf"
-          }
-        },
-        "Spinner": {
-          "type": "ScriptComponent",
-          "order": 1,
-          "properties": {
-            "script": "Spinner"
-          }
+            "layout": "test",
+            "sortingOrder": 0,
+            "visible": true
+          },
+          "type": "UILayoutComponent"
         }
-      }
+      },
+      "id": 5,
+      "properties": {
+        "active": true,
+        "name": "UI Layout",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translate": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "type": "Actor"
     }
   ]
 }

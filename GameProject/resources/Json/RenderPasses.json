@@ -1,0 +1,15 @@
+{
+    "Passes": [
+        {
+            "Enabled": true,
+            "Event": "AfterPostProcess",
+            "Material": "",
+            "Name": "ColorDemo Overlay",
+            "Objects": [
+                "9 AfterPostProcess"
+            ],
+            "Queue": "All",
+            "Replace": true
+        }
+    ]
+}
