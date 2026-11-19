@@ -24,19 +24,20 @@
     <ClCompile Include="Script\ColorDemo\StripeRow.cpp">
       <Filter>Script\ColorDemo</Filter>
     </ClCompile>
-    <ClCompile Include="Script\ColorSample.cpp">
-      <Filter>Script</Filter>
+    <ClCompile Include="Script\Sample\Spinner.cpp">
+      <Filter>Script\Sample</Filter>
     </ClCompile>
-    <ClCompile Include="Script\ComponentSamples.cpp">
-      <Filter>Script</Filter>
+    <ClCompile Include="$(IntDir)TakoReflection.gen.cpp" />
+    <ClCompile Include="Script\ColorSample.cpp">
+      <Filter>Script\ColorDemo</Filter>
     </ClCompile>
     <ClCompile Include="Script\GlowSample.cpp">
-      <Filter>Script</Filter>
+      <Filter>Script\ColorDemo</Filter>
     </ClCompile>
     <ClCompile Include="Script\ToneMapSample.cpp">
-      <Filter>Script</Filter>
+      <Filter>Script\ColorDemo</Filter>
     </ClCompile>
-    <ClCompile Include="Script\Sample\Spinner.cpp">
+    <ClCompile Include="Script\ComponentSamples.cpp">
       <Filter>Script\Sample</Filter>
     </ClCompile>
   </ItemGroup>
@@ -50,22 +51,22 @@
     <ClInclude Include="Script\ColorDemo\StripeRow.h">
       <Filter>Script\ColorDemo</Filter>
     </ClInclude>
-    <ClInclude Include="Script\ColorSample.h">
-      <Filter>Script</Filter>
+    <ClInclude Include="Script\Sample\Spinner.h">
+      <Filter>Script\Sample</Filter>
     </ClInclude>
-    <ClInclude Include="Script\ComponentSamples.h">
-      <Filter>Script</Filter>
+    <ClInclude Include="Script\ColorSample.h">
+      <Filter>Script\ColorDemo</Filter>
     </ClInclude>
     <ClInclude Include="Script\GlowSample.h">
-      <Filter>Script</Filter>
-    </ClInclude>
-    <ClInclude Include="Script\PropertySample.h">
-      <Filter>Script</Filter>
+      <Filter>Script\ColorDemo</Filter>
     </ClInclude>
     <ClInclude Include="Script\ToneMapSample.h">
-      <Filter>Script</Filter>
+      <Filter>Script\ColorDemo</Filter>
     </ClInclude>
-    <ClInclude Include="Script\Sample\Spinner.h">
+    <ClInclude Include="Script\ComponentSamples.h">
+      <Filter>Script\Sample</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\PropertySample.h">
       <Filter>Script\Sample</Filter>
     </ClInclude>
   </ItemGroup>

@@ -1,0 +1,2168 @@
+{
+  "actors": [
+    {
+      "components": {
+        "CameraComponent": {
+          "order": 0,
+          "properties": {
+            "farClip": 1000.0,
+            "fovY": 0.44999998807907104,
+            "nearClip": 0.10000000149011612,
+            "priority": 0
+          },
+          "type": "CameraComponent"
+        }
+      },
+      "id": 1,
+      "properties": {
+        "active": true,
+        "name": "Main Camera",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.2800000011920929,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translate": [
+            0.0,
+            8.0,
+            -24.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "LightComponent": {
+          "order": 0,
+          "properties": {
+            "castShadow": false,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "decay": 1.0,
+            "intensity": 0.8999999761581421,
+            "range": 10.0,
+            "shadowDistance": 50.0,
+            "spotAngle": 1.0471975803375244,
+            "type": "Directional"
+          },
+          "type": "LightComponent"
+        }
+      },
+      "id": 2,
+      "properties": {
+        "active": true,
+        "name": "Directional Light",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.8999999761581421,
+            0.6000000238418579,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translate": [
+            0.0,
+            20.0,
+            0.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.7,
+                  0.7,
+                  0.7,
+                  1.0
+                ],
+                "enableHighlight": 0
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 3,
+      "properties": {
+        "active": true,
+        "name": "Floor",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            40.0,
+            0.10000000149011612,
+            60.0
+          ],
+          "translate": [
+            0.0,
+            -0.15000000596046448,
+            20.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.9,
+                  0.9,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 4,
+      "properties": {
+        "active": true,
+        "name": "Pillar 06 L",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            1.5,
+            0.5
+          ],
+          "translate": [
+            -4.0,
+            2.25,
+            -18.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.9,
+                  0.9,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 5,
+      "properties": {
+        "active": true,
+        "name": "Pillar 06 R",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            1.5,
+            0.5
+          ],
+          "translate": [
+            4.0,
+            2.25,
+            -18.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.9,
+                  0.9,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 6,
+      "properties": {
+        "active": true,
+        "name": "Pillar 14 L",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            1.5,
+            0.5
+          ],
+          "translate": [
+            -4.0,
+            2.25,
+            -10.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.9,
+                  0.9,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 7,
+      "properties": {
+        "active": true,
+        "name": "Pillar 14 R",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            1.5,
+            0.5
+          ],
+          "translate": [
+            4.0,
+            2.25,
+            -10.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.9,
+                  0.9,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 8,
+      "properties": {
+        "active": true,
+        "name": "Pillar 26 L",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            1.5,
+            0.5
+          ],
+          "translate": [
+            -4.0,
+            2.25,
+            2.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.9,
+                  0.9,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 9,
+      "properties": {
+        "active": true,
+        "name": "Pillar 26 R",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            1.5,
+            0.5
+          ],
+          "translate": [
+            4.0,
+            2.25,
+            2.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.9,
+                  0.9,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 10,
+      "properties": {
+        "active": true,
+        "name": "Pillar 38 L",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            1.5,
+            0.5
+          ],
+          "translate": [
+            -4.0,
+            2.25,
+            14.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.9,
+                  0.9,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 11,
+      "properties": {
+        "active": true,
+        "name": "Pillar 38 R",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            1.5,
+            0.5
+          ],
+          "translate": [
+            4.0,
+            2.25,
+            14.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.9,
+                  0.9,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 12,
+      "properties": {
+        "active": true,
+        "name": "Pillar 46 L",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            1.5,
+            0.5
+          ],
+          "translate": [
+            -4.0,
+            2.25,
+            22.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.9,
+                  0.9,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 13,
+      "properties": {
+        "active": true,
+        "name": "Pillar 46 R",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            1.5,
+            0.5
+          ],
+          "translate": [
+            4.0,
+            2.25,
+            22.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.9,
+                  0.9,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 14,
+      "properties": {
+        "active": true,
+        "name": "Pillar 64 L",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            1.5,
+            0.5
+          ],
+          "translate": [
+            -4.0,
+            2.25,
+            40.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.9,
+                  0.9,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 15,
+      "properties": {
+        "active": true,
+        "name": "Pillar 64 R",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            1.5,
+            0.5
+          ],
+          "translate": [
+            4.0,
+            2.25,
+            40.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/sphere.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.6,
+                  0.3,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 16,
+      "properties": {
+        "active": true,
+        "name": "Sphere",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translate": [
+            0.0,
+            1.0,
+            -14.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "ColorDemo/plane.obj",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.5,
+                  0.8,
+                  0.5,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 17,
+      "properties": {
+        "active": true,
+        "name": "Single Sided Plane",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            4.0,
+            4.0,
+            1.0
+          ],
+          "translate": [
+            -9.0,
+            2.5,
+            -12.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.6,
+                  0.6,
+                  0.9,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 18,
+      "properties": {
+        "active": true,
+        "name": "High Slab",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.5,
+            0.05000000074505806,
+            1.5
+          ],
+          "translate": [
+            -13.5,
+            30.0,
+            -27.600000381469727
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "LightComponent": {
+          "order": 0,
+          "properties": {
+            "castShadow": true,
+            "color": [
+              1.0,
+              0.8500000238418579,
+              0.6000000238418579,
+              1.0
+            ],
+            "decay": 1.0,
+            "intensity": 4.0,
+            "range": 22.0,
+            "shadowDistance": 50.0,
+            "spotAngle": 0.550000011920929,
+            "type": "Spot"
+          },
+          "type": "LightComponent"
+        }
+      },
+      "id": 19,
+      "properties": {
+        "active": true,
+        "name": "Spot Light",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            1.25,
+            -0.30000001192092896,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translate": [
+            11.0,
+            7.0,
+            -12.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.9,
+                  0.9,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 20,
+      "properties": {
+        "active": true,
+        "name": "Spot Box",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "translate": [
+            10.5,
+            0.75,
+            -9.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/sphere.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.9,
+                  0.9,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 21,
+      "properties": {
+        "active": true,
+        "name": "Spot Sphere",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.6000000238418579,
+            0.6000000238418579,
+            0.6000000238418579
+          ],
+          "translate": [
+            8.5,
+            2.5,
+            -10.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "LightComponent": {
+          "order": 0,
+          "properties": {
+            "castShadow": true,
+            "color": [
+              0.5,
+              0.8999999761581421,
+              1.0,
+              1.0
+            ],
+            "decay": 1.0,
+            "intensity": 4.0,
+            "range": 16.0,
+            "shadowDistance": 50.0,
+            "spotAngle": 1.0471975803375244,
+            "type": "Point"
+          },
+          "type": "LightComponent"
+        }
+      },
+      "id": 22,
+      "properties": {
+        "active": true,
+        "name": "Point Light",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translate": [
+            -13.0,
+            3.5,
+            0.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.9,
+                  0.9,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 23,
+      "properties": {
+        "active": true,
+        "name": "Point Box +X",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "translate": [
+            -10.0,
+            0.75,
+            0.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.9,
+                  0.9,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 24,
+      "properties": {
+        "active": true,
+        "name": "Point Box -X",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "translate": [
+            -16.0,
+            0.75,
+            0.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.9,
+                  0.9,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 25,
+      "properties": {
+        "active": true,
+        "name": "Point Box +Z",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "translate": [
+            -13.0,
+            0.75,
+            3.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.9,
+                  0.9,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 26,
+      "properties": {
+        "active": true,
+        "name": "Point Box -Z",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "translate": [
+            -13.0,
+            0.75,
+            -3.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.8,
+                  0.8,
+                  0.8,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 27,
+      "properties": {
+        "active": true,
+        "name": "Point Ceiling",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            3.0,
+            0.05000000074505806,
+            3.0
+          ],
+          "translate": [
+            -13.0,
+            8.0,
+            0.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/sphere.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.9,
+                  0.9,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 28,
+      "properties": {
+        "active": true,
+        "name": "Point Sphere Up",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "translate": [
+            -13.0,
+            5.5,
+            0.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.8,
+                  0.8,
+                  0.8,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 29,
+      "properties": {
+        "active": true,
+        "name": "Point Wall +X",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.05000000074505806,
+            2.0,
+            3.0
+          ],
+          "translate": [
+            -6.0,
+            3.0,
+            0.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.8,
+                  0.8,
+                  0.8,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 30,
+      "properties": {
+        "active": true,
+        "name": "Point Wall -X",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.05000000074505806,
+            2.0,
+            3.0
+          ],
+          "translate": [
+            -20.0,
+            3.0,
+            0.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.8,
+                  0.8,
+                  0.8,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 31,
+      "properties": {
+        "active": true,
+        "name": "Point Wall +Z",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            3.0,
+            2.0,
+            0.05000000074505806
+          ],
+          "translate": [
+            -13.0,
+            3.0,
+            7.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.8,
+                  0.8,
+                  0.8,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 32,
+      "properties": {
+        "active": true,
+        "name": "Point Wall -Z",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            3.0,
+            2.0,
+            0.05000000074505806
+          ],
+          "translate": [
+            -13.0,
+            3.0,
+            -7.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "LightComponent": {
+          "order": 0,
+          "properties": {
+            "castShadow": true,
+            "color": [
+              1.0,
+              0.4000000059604645,
+              0.4000000059604645,
+              1.0
+            ],
+            "decay": 1.0,
+            "intensity": 3.0,
+            "range": 12.0,
+            "shadowDistance": 50.0,
+            "spotAngle": 1.0471975803375244,
+            "type": "Point"
+          },
+          "type": "LightComponent"
+        }
+      },
+      "id": 33,
+      "properties": {
+        "active": false,
+        "name": "Overflow Point Light 1",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translate": [
+            -8.0,
+            4.0,
+            34.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.9,
+                  0.9,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 34,
+      "properties": {
+        "active": true,
+        "name": "Overflow Box 1",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "translate": [
+            -6.0,
+            0.75,
+            35.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "LightComponent": {
+          "order": 0,
+          "properties": {
+            "castShadow": true,
+            "color": [
+              1.0,
+              0.4000000059604645,
+              0.4000000059604645,
+              1.0
+            ],
+            "decay": 1.0,
+            "intensity": 3.0,
+            "range": 12.0,
+            "shadowDistance": 50.0,
+            "spotAngle": 1.0471975803375244,
+            "type": "Point"
+          },
+          "type": "LightComponent"
+        }
+      },
+      "id": 35,
+      "properties": {
+        "active": false,
+        "name": "Overflow Point Light 2",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translate": [
+            8.0,
+            4.0,
+            34.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.9,
+                  0.9,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 36,
+      "properties": {
+        "active": true,
+        "name": "Overflow Box 2",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "translate": [
+            10.0,
+            0.75,
+            35.0
+          ]
+        }
+      },
+      "type": "Actor"
+    }
+  ]
+}

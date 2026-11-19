@@ -1,0 +1,1276 @@
+{
+  "actors": [
+    {
+      "components": {
+        "CameraComponent": {
+          "order": 0,
+          "properties": {
+            "farClip": 1000.0,
+            "fovY": 0.45,
+            "nearClip": 0.1,
+            "priority": 0
+          },
+          "type": "CameraComponent"
+        }
+      },
+      "id": 1,
+      "properties": {
+        "active": true,
+        "name": "Main Camera",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "translate": [
+            0,
+            2,
+            0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "LightComponent": {
+          "order": 0,
+          "properties": {
+            "castShadow": false,
+            "color": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "decay": 1.0,
+            "intensity": 0.9,
+            "range": 10.0,
+            "shadowDistance": 50.0,
+            "spotAngle": 1.0471975803375244,
+            "type": "Directional"
+          },
+          "type": "LightComponent"
+        }
+      },
+      "id": 2,
+      "properties": {
+        "active": true,
+        "name": "Directional Light",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.9,
+            0.6,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "translate": [
+            0,
+            20,
+            0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "translate": [
+                0,
+                0,
+                0
+              ]
+            },
+            "visible": true,
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.7,
+                  0.7,
+                  0.7,
+                  1.0
+                ]
+              }
+            }
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 3,
+      "properties": {
+        "active": true,
+        "name": "Floor",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            40,
+            0.1,
+            40
+          ],
+          "translate": [
+            0,
+            -0.15,
+            0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "translate": [
+                0,
+                0,
+                0
+              ]
+            },
+            "visible": true,
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.3,
+                  0.6,
+                  0.9,
+                  1.0
+                ]
+              }
+            }
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 4,
+      "properties": {
+        "active": true,
+        "name": "Ring 000",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "translate": [
+            0.0,
+            2,
+            20.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "translate": [
+                0,
+                0,
+                0
+              ]
+            },
+            "visible": true,
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.3,
+                  0.6,
+                  0.9,
+                  1.0
+                ]
+              }
+            }
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 5,
+      "properties": {
+        "active": true,
+        "name": "Ring 030",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "translate": [
+            10.0,
+            2,
+            17.3205
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "translate": [
+                0,
+                0,
+                0
+              ]
+            },
+            "visible": true,
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.3,
+                  0.6,
+                  0.9,
+                  1.0
+                ]
+              }
+            }
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 6,
+      "properties": {
+        "active": true,
+        "name": "Ring 060",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "translate": [
+            17.3205,
+            2,
+            10.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "translate": [
+                0,
+                0,
+                0
+              ]
+            },
+            "visible": true,
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.3,
+                  0.6,
+                  0.9,
+                  1.0
+                ]
+              }
+            }
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 7,
+      "properties": {
+        "active": true,
+        "name": "Ring 090",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "translate": [
+            20.0,
+            2,
+            0.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "translate": [
+                0,
+                0,
+                0
+              ]
+            },
+            "visible": true,
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.3,
+                  0.6,
+                  0.9,
+                  1.0
+                ]
+              }
+            }
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 8,
+      "properties": {
+        "active": true,
+        "name": "Ring 120",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "translate": [
+            17.3205,
+            2,
+            -10.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "translate": [
+                0,
+                0,
+                0
+              ]
+            },
+            "visible": true,
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.3,
+                  0.6,
+                  0.9,
+                  1.0
+                ]
+              }
+            }
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 9,
+      "properties": {
+        "active": true,
+        "name": "Ring 150",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "translate": [
+            10.0,
+            2,
+            -17.3205
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "translate": [
+                0,
+                0,
+                0
+              ]
+            },
+            "visible": true,
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.3,
+                  0.6,
+                  0.9,
+                  1.0
+                ]
+              }
+            }
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 10,
+      "properties": {
+        "active": true,
+        "name": "Ring 180",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "translate": [
+            0.0,
+            2,
+            -20.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "translate": [
+                0,
+                0,
+                0
+              ]
+            },
+            "visible": true,
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.3,
+                  0.6,
+                  0.9,
+                  1.0
+                ]
+              }
+            }
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 11,
+      "properties": {
+        "active": true,
+        "name": "Ring 210",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "translate": [
+            -10.0,
+            2,
+            -17.3205
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "translate": [
+                0,
+                0,
+                0
+              ]
+            },
+            "visible": true,
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.3,
+                  0.6,
+                  0.9,
+                  1.0
+                ]
+              }
+            }
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 12,
+      "properties": {
+        "active": true,
+        "name": "Ring 240",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "translate": [
+            -17.3205,
+            2,
+            -10.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "translate": [
+                0,
+                0,
+                0
+              ]
+            },
+            "visible": true,
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.3,
+                  0.6,
+                  0.9,
+                  1.0
+                ]
+              }
+            }
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 13,
+      "properties": {
+        "active": true,
+        "name": "Ring 270",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "translate": [
+            -20.0,
+            2,
+            -0.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "translate": [
+                0,
+                0,
+                0
+              ]
+            },
+            "visible": true,
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.3,
+                  0.6,
+                  0.9,
+                  1.0
+                ]
+              }
+            }
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 14,
+      "properties": {
+        "active": true,
+        "name": "Ring 300",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "translate": [
+            -17.3205,
+            2,
+            10.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "translate": [
+                0,
+                0,
+                0
+              ]
+            },
+            "visible": true,
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.3,
+                  0.6,
+                  0.9,
+                  1.0
+                ]
+              }
+            }
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 15,
+      "properties": {
+        "active": true,
+        "name": "Ring 330",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "translate": [
+            -10.0,
+            2,
+            17.3205
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "translate": [
+                0,
+                0,
+                0
+              ]
+            },
+            "visible": true,
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.8,
+                  0.3,
+                  1.0
+                ]
+              }
+            }
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 16,
+      "properties": {
+        "active": true,
+        "name": "Front -2",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.2,
+            0.2,
+            0.2
+          ],
+          "translate": [
+            -2,
+            2,
+            12
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "translate": [
+                0,
+                0,
+                0
+              ]
+            },
+            "visible": true,
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.8,
+                  0.3,
+                  1.0
+                ]
+              }
+            }
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 17,
+      "properties": {
+        "active": true,
+        "name": "Front -1",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.2,
+            0.2,
+            0.2
+          ],
+          "translate": [
+            -1,
+            2,
+            12
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "translate": [
+                0,
+                0,
+                0
+              ]
+            },
+            "visible": true,
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.8,
+                  0.3,
+                  1.0
+                ]
+              }
+            }
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 18,
+      "properties": {
+        "active": true,
+        "name": "Front +0",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.2,
+            0.2,
+            0.2
+          ],
+          "translate": [
+            0,
+            2,
+            12
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "translate": [
+                0,
+                0,
+                0
+              ]
+            },
+            "visible": true,
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.8,
+                  0.3,
+                  1.0
+                ]
+              }
+            }
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 19,
+      "properties": {
+        "active": true,
+        "name": "Front +1",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.2,
+            0.2,
+            0.2
+          ],
+          "translate": [
+            1,
+            2,
+            12
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "translate": [
+                0,
+                0,
+                0
+              ]
+            },
+            "visible": true,
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  0.9,
+                  0.8,
+                  0.3,
+                  1.0
+                ]
+              }
+            }
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 20,
+      "properties": {
+        "active": true,
+        "name": "Front +2",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.2,
+            0.2,
+            0.2
+          ],
+          "translate": [
+            2,
+            2,
+            12
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "CullingDemo/skin_bar.gltf",
+            "offset": {
+              "rotate": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "translate": [
+                0,
+                0,
+                0
+              ]
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 21,
+      "properties": {
+        "active": true,
+        "name": "Skinned Bar",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "translate": [
+            6.5,
+            0,
+            14
+          ]
+        }
+      },
+      "type": "Actor"
+    }
+  ]
+}
