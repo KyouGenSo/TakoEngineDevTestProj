@@ -1,0 +1,918 @@
+{
+  "actors": [
+    {
+      "components": {
+        "CameraComponent": {
+          "order": 0,
+          "properties": {
+            "farClip": 1000.0,
+            "fovY": 0.45,
+            "nearClip": 0.1,
+            "priority": 0
+          },
+          "type": "CameraComponent"
+        }
+      },
+      "id": 1,
+      "properties": {
+        "active": true,
+        "name": "Main Camera",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.3,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translate": [
+            0.0,
+            7.0,
+            -20.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "LightComponent": {
+          "order": 0,
+          "properties": {
+            "castShadow": false,
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "decay": 1.0,
+            "intensity": 1.0,
+            "range": 10.0,
+            "shadowDistance": 50.0,
+            "spotAngle": 1.0471975803375244,
+            "type": "Directional"
+          },
+          "type": "LightComponent"
+        }
+      },
+      "id": 2,
+      "properties": {
+        "active": true,
+        "name": "Directional Light",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.9,
+            0.6,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translate": [
+            0.0,
+            20.0,
+            0.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "LightComponent": {
+          "order": 0,
+          "properties": {
+            "castShadow": true,
+            "color": [
+              0.5,
+              0.9,
+              1.0,
+              1.0
+            ],
+            "decay": 1.0,
+            "intensity": 1.5,
+            "range": 12.0,
+            "shadowDistance": 50.0,
+            "spotAngle": 1.0471975803375244,
+            "type": "Point"
+          },
+          "type": "LightComponent"
+        }
+      },
+      "id": 3,
+      "properties": {
+        "active": true,
+        "name": "Point Light",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translate": [
+            -9.0,
+            3.0,
+            -3.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "LightComponent": {
+          "order": 0,
+          "properties": {
+            "castShadow": true,
+            "color": [
+              1.0,
+              0.85,
+              0.6,
+              1.0
+            ],
+            "decay": 1.0,
+            "intensity": 2.0,
+            "range": 22.0,
+            "shadowDistance": 50.0,
+            "spotAngle": 0.55,
+            "type": "Spot"
+          },
+          "type": "LightComponent"
+        }
+      },
+      "id": 4,
+      "properties": {
+        "active": true,
+        "name": "Spot Light",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            1.0,
+            -0.4,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translate": [
+            10.0,
+            8.0,
+            -8.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Material": "HalfToneDemo",
+              "Values": {
+                "color": [
+                  0.6,
+                  0.6,
+                  0.58,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 5,
+      "properties": {
+        "active": true,
+        "name": "Floor",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            40.0,
+            0.1,
+            40.0
+          ],
+          "translate": [
+            0.0,
+            -0.1,
+            4.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "HalfToneDemo/smooth_sphere.obj",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Material": "HalfToneDemo",
+              "Values": {
+                "color": [
+                  1.0,
+                  0.45,
+                  0.3,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 6,
+      "properties": {
+        "active": true,
+        "name": "Sphere Circle",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            3.0,
+            3.0,
+            3.0
+          ],
+          "translate": [
+            -6.0,
+            2.0,
+            0.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "HalfToneDemo/smooth_sphere.obj",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Material": "HalfToneDemo",
+              "Values": {
+                "color": [
+                  0.35,
+                  0.7,
+                  1.0,
+                  1.0
+                ],
+                "dotShape": 1
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 7,
+      "properties": {
+        "active": true,
+        "name": "Sphere Square",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            3.0,
+            3.0,
+            3.0
+          ],
+          "translate": [
+            -2.0,
+            2.0,
+            0.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "HalfToneDemo/smooth_sphere.obj",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Material": "HalfToneDemo",
+              "Values": {
+                "color": [
+                  0.5,
+                  0.9,
+                  0.4,
+                  1.0
+                ],
+                "dotShape": 2
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 8,
+      "properties": {
+        "active": true,
+        "name": "Sphere Diamond",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            3.0,
+            3.0,
+            3.0
+          ],
+          "translate": [
+            2.0,
+            2.0,
+            0.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "HalfToneDemo/smooth_sphere.obj",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  1.0,
+                  0.45,
+                  0.3,
+                  1.0
+                ],
+                "enableHighlight": 0
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 9,
+      "properties": {
+        "active": true,
+        "name": "Sphere Lit",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            3.0,
+            3.0,
+            3.0
+          ],
+          "translate": [
+            6.0,
+            2.0,
+            0.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Material": "HalfToneDemo",
+              "Values": {
+                "color": [
+                  1.0,
+                  0.85,
+                  0.3,
+                  1.0
+                ],
+                "dotSize": 16.0,
+                "angle": 15.0
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 10,
+      "properties": {
+        "active": true,
+        "name": "Cube",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.6,
+            0.0
+          ],
+          "scale": [
+            1.5,
+            1.5,
+            1.5
+          ],
+          "translate": [
+            0.0,
+            1.5,
+            6.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/sphere.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Material": "HalfToneDemo",
+              "Values": {
+                "color": [
+                  0.9,
+                  0.5,
+                  0.9,
+                  1.0
+                ]
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 11,
+      "properties": {
+        "active": true,
+        "name": "Sphere Faceted",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.5,
+            1.5,
+            1.5
+          ],
+          "translate": [
+            5.0,
+            1.5,
+            6.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/white_cube.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Material": "HalfToneDemo"
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 12,
+      "properties": {
+        "active": true,
+        "name": "Tall Box",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            3.0,
+            1.0
+          ],
+          "translate": [
+            -5.0,
+            3.0,
+            7.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "HalfToneDemo/textured_sphere.obj",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Material": "HalfToneDemo"
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 13,
+      "properties": {
+        "active": true,
+        "name": "Texture From Model",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            2.2,
+            2.2,
+            2.2
+          ],
+          "translate": [
+            -4.5,
+            1.2,
+            -5.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "HalfToneDemo/textured_sphere.obj",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Material": "HalfToneDemoSteps"
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 14,
+      "properties": {
+        "active": true,
+        "name": "Texture From Material",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            2.2,
+            2.2,
+            2.2
+          ],
+          "translate": [
+            -1.5,
+            1.2,
+            -5.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "HalfToneDemo/textured_sphere.obj",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Material": "HalfToneDemoWhite"
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 15,
+      "properties": {
+        "active": true,
+        "name": "Texture White",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            2.2,
+            2.2,
+            2.2
+          ],
+          "translate": [
+            1.5,
+            1.2,
+            -5.0
+          ]
+        }
+      },
+      "type": "Actor"
+    },
+    {
+      "components": {
+        "MeshComponent": {
+          "order": 0,
+          "properties": {
+            "model": "HalfToneDemo/textured_sphere.obj",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Material": "HalfToneDemo",
+              "Textures": {
+                "gTexture": "ColorDemo/steps.png"
+              }
+            },
+            "visible": true
+          },
+          "type": "MeshComponent"
+        }
+      },
+      "id": 16,
+      "properties": {
+        "active": true,
+        "name": "Texture From Component",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            2.2,
+            2.2,
+            2.2
+          ],
+          "translate": [
+            4.5,
+            1.2,
+            -5.0
+          ]
+        }
+      },
+      "type": "Actor"
+    }
+  ]
+}

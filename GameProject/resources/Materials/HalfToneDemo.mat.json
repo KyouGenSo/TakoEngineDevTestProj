@@ -1,0 +1,22 @@
+{
+    "Shader": "HalfTone",
+    "Values": {
+        "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+        ],
+        "shadeColor": [
+            0.1,
+            0.1,
+            0.2
+        ],
+        "dotSize": 10.0,
+        "angle": 45.0,
+        "toneMin": 0.05,
+        "toneMax": 0.5,
+        "dotShape": 0
+    },
+    "Textures": {}
+}
