@@ -1,0 +1,35 @@
+{
+  "id": 3,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Floor",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [40.0, 0.1, 60.0],
+      "translate": [0.0, -0.15, 20.0]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "EngineResources/Model/white_cube.gltf",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Values": {
+            "color": [0.7, 0.7, 0.7, 1.0],
+            "enableHighlight": 0
+          }
+        },
+        "visible": true
+      }
+    }
+  }
+}

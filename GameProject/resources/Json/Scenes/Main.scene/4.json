@@ -1,0 +1,38 @@
+{
+  "id": 4,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Cube",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "translate": [0.0, 2.0, 0.0]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "EngineResources/Model/white_cube.gltf",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "visible": true
+      }
+    },
+    "Spinner": {
+      "type": "ScriptComponent",
+      "order": 1,
+      "properties": {
+        "axis": [0.0, 1.0, 0.0],
+        "script": "Spinner",
+        "speed": 3.1415927
+      }
+    }
+  }
+}

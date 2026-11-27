@@ -1,0 +1,37 @@
+{
+  "id": 21,
+  "type": "Actor",
+  "parent": 20,
+  "properties": {
+    "active": true,
+    "name": "背景の板",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [7.2, 7.2, 1.0],
+      "translate": [0.7, 0.0, 0.05]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "ColorDemo/plane.obj",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "CastShadow": false,
+          "Values": {
+            "color": [0.10196078431372549, 0.10196078431372549, 0.10196078431372549, 1.0],
+            "enableLighting": 0
+          }
+        },
+        "visible": true
+      }
+    }
+  }
+}

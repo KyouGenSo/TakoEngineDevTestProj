@@ -1,0 +1,32 @@
+{
+  "id": 12,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Tall Box",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [1.0, 3.0, 1.0],
+      "translate": [-5.0, 3.0, 7.0]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "EngineResources/Model/white_cube.gltf",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Material": "HalfToneDemo"
+        },
+        "visible": true
+      }
+    }
+  }
+}

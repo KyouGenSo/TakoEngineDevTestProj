@@ -1,0 +1,34 @@
+{
+  "id": 21,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Spot Sphere",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [0.6, 0.6, 0.6],
+      "translate": [8.5, 2.5, -10.0]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "EngineResources/Model/sphere.gltf",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Values": {
+            "color": [0.9, 0.9, 0.9, 1.0]
+          }
+        },
+        "visible": true
+      }
+    }
+  }
+}

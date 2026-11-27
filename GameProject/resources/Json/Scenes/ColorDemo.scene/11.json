@@ -1,0 +1,56 @@
+{
+  "id": 11,
+  "type": "Actor",
+  "parent": 7,
+  "properties": {
+    "active": false,
+    "name": "UI 3 Color の API",
+    "tags": ["View3"],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "translate": [0.0, 0.0, 0.0]
+    }
+  },
+  "components": {
+    "ColorPalette": {
+      "type": "ScriptComponent",
+      "order": 1,
+      "properties": {
+        "gradient": {
+          "keys": [
+            {
+              "color": [0.0, 0.4, 1.0, 1.0],
+              "time": 0.0
+            },
+            {
+              "color": [1.0, 1.0, 1.0, 1.0],
+              "time": 0.5
+            },
+            {
+              "color": [1.0, 0.3, 0.0, 1.0],
+              "time": 0.8
+            },
+            {
+              "color": [1.0, 0.3, 0.0, 0.0],
+              "time": 1.0
+            }
+          ]
+        },
+        "randomFrom": [0.0, 1.0, 0.0, 1.0],
+        "randomInterval": 1.0,
+        "randomTo": [1.0, 0.0, 0.0, 1.0],
+        "script": "ColorPalette"
+      }
+    },
+    "UILayoutComponent": {
+      "type": "UILayoutComponent",
+      "order": 0,
+      "properties": {
+        "layout": "ColorDemoView3",
+        "sortingOrder": 0,
+        "visible": true
+      }
+    }
+  }
+}

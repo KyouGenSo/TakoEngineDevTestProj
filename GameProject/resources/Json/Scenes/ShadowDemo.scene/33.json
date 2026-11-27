@@ -1,0 +1,30 @@
+{
+  "id": 33,
+  "type": "Actor",
+  "properties": {
+    "active": false,
+    "name": "Overflow Point Light 1",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "translate": [-8.0, 4.0, 34.0]
+    }
+  },
+  "components": {
+    "LightComponent": {
+      "type": "LightComponent",
+      "order": 0,
+      "properties": {
+        "type": "Point",
+        "castShadow": true,
+        "color": [1.0, 0.4, 0.4, 1.0],
+        "decay": 1.0,
+        "intensity": 3.0,
+        "range": 12.0,
+        "shadowDistance": 50.0,
+        "spotAngle": 1.0471976
+      }
+    }
+  }
+}

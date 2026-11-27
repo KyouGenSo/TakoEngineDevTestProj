@@ -1,0 +1,42 @@
+{
+  "id": 52,
+  "type": "Actor",
+  "parent": 40,
+  "properties": {
+    "active": true,
+    "name": "PropertySample（指定子の見本）",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "translate": [0.0, 0.0, 0.0]
+    }
+  },
+  "components": {
+    "PropertySample": {
+      "type": "ScriptComponent",
+      "order": 0,
+      "properties": {
+        "bulletPrefab": "",
+        "enabled": true,
+        "hitSound": "",
+        "hp": 100,
+        "killCount": 0,
+        "mode": "Idle",
+        "script": "PropertySample",
+        "seed": 0,
+        "speed": 3.0,
+        "target": {
+          "actor": 0
+        },
+        "tint": [1.0, 1.0, 1.0, 1.0],
+        "turnSpeed": 3.1415927,
+        "wave": {
+          "count": 3,
+          "interval": 1.0
+        },
+        "waypoints": []
+      }
+    }
+  }
+}

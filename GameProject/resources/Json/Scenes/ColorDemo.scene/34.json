@@ -1,0 +1,32 @@
+{
+  "id": 34,
+  "type": "Actor",
+  "parent": 20,
+  "properties": {
+    "active": true,
+    "name": "8 インスタンシング",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [3.6, 0.6, 1.0],
+      "translate": [2.3, -2.25, 0.0]
+    }
+  },
+  "components": {
+    "StripeRow": {
+      "type": "ScriptComponent",
+      "order": 0,
+      "properties": {
+        "colors": [
+          [0.2509804, 0.2509804, 0.2509804, 1.0],
+          [0.5019608, 0.5019608, 0.5019608, 1.0],
+          [0.7529412, 0.7529412, 0.7529412, 1.0],
+          [1.0, 0.5019608, 0.0, 1.0]
+        ],
+        "kind": "Instanced",
+        "linesPerStripe": 160,
+        "script": "StripeRow"
+      }
+    }
+  }
+}

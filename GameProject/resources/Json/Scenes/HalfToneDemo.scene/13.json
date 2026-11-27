@@ -1,0 +1,32 @@
+{
+  "id": 13,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Texture From Model",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [2.2, 2.2, 2.2],
+      "translate": [-4.5, 1.2, -5.0]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "HalfToneDemo/textured_sphere.obj",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Material": "HalfToneDemo"
+        },
+        "visible": true
+      }
+    }
+  }
+}

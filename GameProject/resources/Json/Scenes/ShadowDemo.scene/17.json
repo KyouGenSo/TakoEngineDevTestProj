@@ -1,0 +1,34 @@
+{
+  "id": 17,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Single Sided Plane",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [4.0, 4.0, 1.0],
+      "translate": [-9.0, 2.5, -12.0]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "ColorDemo/plane.obj",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Values": {
+            "color": [0.5, 0.8, 0.5, 1.0]
+          }
+        },
+        "visible": true
+      }
+    }
+  }
+}
