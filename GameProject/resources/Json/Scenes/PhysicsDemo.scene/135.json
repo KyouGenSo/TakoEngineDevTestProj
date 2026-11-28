@@ -1,0 +1,35 @@
+{
+  "id": 135,
+  "type": "Actor",
+  "parent": 10,
+  "properties": {
+    "active": true,
+    "name": "Distance: rope (0 to 2.5): anchor",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [0.0666667, 0.0666667, 0.0666667],
+      "translate": [-5.5, 5.0, 10.0]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "EngineResources/Model/white_cube.gltf",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Values": {
+            "color": [0.3, 0.3, 0.33, 1.0]
+          }
+        },
+        "visible": true
+      }
+    }
+  }
+}

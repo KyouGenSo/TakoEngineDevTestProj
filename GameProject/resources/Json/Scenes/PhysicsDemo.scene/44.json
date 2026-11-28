@@ -1,0 +1,63 @@
+{
+  "id": 44,
+  "type": "Actor",
+  "parent": 5,
+  "properties": {
+    "active": true,
+    "name": "Continuous Off",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [0.12, 0.12, 0.12],
+      "translate": [-7.0, 1.0, 8.0]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "EngineResources/Model/sphere.gltf",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Values": {
+            "color": [0.9, 0.2, 0.2, 1.0]
+          }
+        },
+        "visible": true
+      }
+    },
+    "ColliderComponent": {
+      "type": "ColliderComponent",
+      "order": 1,
+      "properties": {
+        "shape": "Sphere",
+        "isTrigger": false,
+        "radius": 1.0
+      }
+    },
+    "RigidbodyComponent": {
+      "type": "RigidbodyComponent",
+      "order": 2,
+      "properties": {
+        "type": "Dynamic",
+        "mass": 1.0,
+        "isContinuous": false
+      }
+    },
+    "Respawn": {
+      "type": "ScriptComponent",
+      "order": 3,
+      "properties": {
+        "script": "Respawn",
+        "interval": 3.0,
+        "velocity": [0.0, 0.0, 150.0],
+        "angularVelocity": [0.0, 0.0, 0.0]
+      }
+    }
+  }
+}

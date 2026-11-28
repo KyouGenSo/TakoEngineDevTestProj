@@ -1,0 +1,64 @@
+{
+  "id": 46,
+  "type": "Actor",
+  "parent": 5,
+  "properties": {
+    "active": true,
+    "name": "Center Of Mass 0.0",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.6],
+      "scale": [1.0, 1.0, 1.0],
+      "translate": [-2.2, 1.0, 10.0]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "EngineResources/Model/sphere.gltf",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [0.4, 0.8, 0.4],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Values": {
+            "color": [0.9, 0.2, 0.2, 1.0]
+          }
+        },
+        "visible": true
+      }
+    },
+    "ColliderComponent": {
+      "type": "ColliderComponent",
+      "order": 1,
+      "properties": {
+        "shape": "Capsule",
+        "isTrigger": false,
+        "radius": 0.4,
+        "height": 1.6
+      }
+    },
+    "RigidbodyComponent": {
+      "type": "RigidbodyComponent",
+      "order": 2,
+      "properties": {
+        "type": "Dynamic",
+        "mass": 1.0,
+        "centerOfMass": [0.0, 0.0, 0.0]
+      }
+    },
+    "Respawn": {
+      "type": "ScriptComponent",
+      "order": 3,
+      "properties": {
+        "script": "Respawn",
+        "interval": 6.0,
+        "velocity": [0.0, 0.0, 0.0],
+        "angularVelocity": [0.0, 0.0, 0.0]
+      }
+    }
+  }
+}

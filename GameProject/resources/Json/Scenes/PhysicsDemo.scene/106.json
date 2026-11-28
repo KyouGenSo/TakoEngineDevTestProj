@@ -1,0 +1,44 @@
+{
+  "id": 106,
+  "type": "Actor",
+  "parent": 9,
+  "properties": {
+    "active": true,
+    "name": "Ramp 60 deg (too steep)",
+    "tags": [],
+    "transform": {
+      "rotate": [-1.0471976, 0.0, 0.0],
+      "scale": [0.8, 0.1, 1.3333333],
+      "translate": [-4.0, 1.8070508, 4.0]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "EngineResources/Model/white_cube.gltf",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Values": {
+            "color": [0.9, 0.2, 0.2, 1.0]
+          }
+        },
+        "visible": true
+      }
+    },
+    "ColliderComponent": {
+      "type": "ColliderComponent",
+      "order": 1,
+      "properties": {
+        "shape": "Box",
+        "isTrigger": false,
+        "size": [3.0, 3.0, 3.0]
+      }
+    }
+  }
+}

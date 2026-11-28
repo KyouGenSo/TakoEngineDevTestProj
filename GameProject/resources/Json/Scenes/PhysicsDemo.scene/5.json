@@ -1,0 +1,15 @@
+{
+  "id": 5,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "2 Rigidbody",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "translate": [-44.0, 0.0, 0.0]
+    }
+  },
+  "components": {}
+}

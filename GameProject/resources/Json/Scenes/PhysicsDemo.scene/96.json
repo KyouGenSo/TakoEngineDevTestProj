@@ -1,0 +1,61 @@
+{
+  "id": 96,
+  "type": "Actor",
+  "parent": 8,
+  "properties": {
+    "active": true,
+    "name": "Target: moving (Kinematic)",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [0.4, 0.5, 0.2],
+      "translate": [-8.5, 0.75, 9.0]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "EngineResources/Model/white_cube.gltf",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Values": {
+            "color": [1.0, 0.55, 0.1, 1.0]
+          }
+        },
+        "visible": true
+      }
+    },
+    "ColliderComponent": {
+      "type": "ColliderComponent",
+      "order": 1,
+      "properties": {
+        "shape": "Box",
+        "isTrigger": false,
+        "size": [3.0, 3.0, 3.0]
+      }
+    },
+    "RigidbodyComponent": {
+      "type": "RigidbodyComponent",
+      "order": 2,
+      "properties": {
+        "type": "Kinematic",
+        "mass": 1.0
+      }
+    },
+    "Mover": {
+      "type": "ScriptComponent",
+      "order": 3,
+      "properties": {
+        "script": "Mover",
+        "travel": [17.0, 0.0, 0.0],
+        "period": 14.0
+      }
+    }
+  }
+}

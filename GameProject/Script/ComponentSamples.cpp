@@ -13,6 +13,7 @@
 #include "MeshComponent.h"
 #include "Object3d.h"
 #include "ParticleSystemComponent.h"
+#include "PhysicsWorld.h"
 #include "SceneManager.h"
 #include "ScriptComponent.h"
 #include "UILayout.h"
@@ -34,6 +35,9 @@ void ComponentSamples::BeginPlay() {
     UseBehaviorTree();
     UseCamera();
     UseScript();
+    UseRaycast();
+    UseShapeQueries();
+    UseIgnoreCollision();
 }
 
 void ComponentSamples::UseMesh() {
@@ -60,6 +64,34 @@ void ComponentSamples::UseCollider() {
     collider->SetOffset({ 0.0f, 1.0f, 0.0f });
     // 当たり判定を一時的に止める（攻撃の間だけ当てる、などに使う）
     collider->SetActive(false);
+}
+
+void ComponentSamples::UseRaycast() {
+    // 足元から下へ、10 の長さまで調べる
+    const Tako::Vector3 origin = GetOwner()->GetWorldPosition();
+    if (const auto hit = Tako::PhysicsWorld::GetInstance()->Raycast(origin, { 0.0f, -1.0f, 0.0f }, 10.0f)) {
+        Tako::Logger::Log("hit %s at distance %.2f\n", hit->actor->GetName().c_str(), hit->distance);
+    }
+}
+
+void ComponentSamples::UseShapeQueries() {
+    Tako::PhysicsWorld* physics = Tako::PhysicsWorld::GetInstance();
+    const Tako::Vector3 origin  = GetOwner()->GetWorldPosition();
+    // 半径 0.3 の球を、前へ 5 の長さまで飛ばす（太さのある視線、カメラが壁にめり込まない位置、など）
+    if (const auto hit = physics->SphereCast(origin, 0.3f, { 0.0f, 0.0f, 1.0f }, 5.0f)) {
+        Tako::Logger::Log("sphere hit %s at distance %.2f\n", hit->actor->GetName().c_str(), hit->distance);
+    }
+    // 半径 3 の球に重なっている Actor を、全部調べる（爆発の範囲、近くの敵、など）
+    for (const Tako::Actor* actor : physics->OverlapSphere(origin, 3.0f)) {
+        Tako::Logger::Log("near %s\n", actor->GetName().c_str());
+    }
+}
+
+void ComponentSamples::UseIgnoreCollision() {
+    // 親の Actor とは、当たらないようにする（弾が、撃った本人に当たらないようにする、など）
+    if (const Tako::Actor* parent = GetOwner()->GetParent()) {
+        Tako::PhysicsWorld::GetInstance()->IgnoreCollision(GetOwner(), parent);
+    }
 }
 
 void ComponentSamples::UseAudio() {

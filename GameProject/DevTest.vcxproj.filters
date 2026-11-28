@@ -10,6 +10,9 @@
     <Filter Include="Script\ColorDemo">
       <UniqueIdentifier>{1a9383c3-c680-4a3e-8da4-f6425cf615c2}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Script\PhysicsDemo">
+      <UniqueIdentifier>{8f2d6c1b-3e47-4b9a-a1d5-7c0e9b4f2a63}</UniqueIdentifier>
+    </Filter>
     <Filter Include="Source">
       <UniqueIdentifier>{5b0a3c1e-6f1d-4a57-9c35-0c9f0f6a9d03}</UniqueIdentifier>
     </Filter>
@@ -40,6 +43,42 @@
     <ClCompile Include="Script\ComponentSamples.cpp">
       <Filter>Script\Sample</Filter>
     </ClCompile>
+    <ClCompile Include="Script\Hero.cpp">
+      <Filter>Script\Sample</Filter>
+    </ClCompile>
+    <ClCompile Include="Script\Rocket.cpp">
+      <Filter>Script\Sample</Filter>
+    </ClCompile>
+    <ClCompile Include="Script\PhysicsDemo\ZoneColor.cpp">
+      <Filter>Script\PhysicsDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="Script\PhysicsDemo\ContactMarker.cpp">
+      <Filter>Script\PhysicsDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="Script\PhysicsDemo\DemoPlayer.cpp">
+      <Filter>Script\PhysicsDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="Script\PhysicsDemo\JointDemo.cpp">
+      <Filter>Script\PhysicsDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="Script\PhysicsDemo\LiftZone.cpp">
+      <Filter>Script\PhysicsDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="Script\PhysicsDemo\Mover.cpp">
+      <Filter>Script\PhysicsDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="Script\PhysicsDemo\QueryDemo.cpp">
+      <Filter>Script\PhysicsDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="Script\PhysicsDemo\Respawn.cpp">
+      <Filter>Script\PhysicsDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="Script\PhysicsDemo\SleepColor.cpp">
+      <Filter>Script\PhysicsDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="Script\PhysicsDemo\Thruster.cpp">
+      <Filter>Script\PhysicsDemo</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Script\ColorDemo\ColorDemoControl.h">
@@ -65,6 +104,42 @@
     </ClInclude>
     <ClInclude Include="Script\ComponentSamples.h">
       <Filter>Script\Sample</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\Hero.h">
+      <Filter>Script\Sample</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\Rocket.h">
+      <Filter>Script\Sample</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\PhysicsDemo\ZoneColor.h">
+      <Filter>Script\PhysicsDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\PhysicsDemo\ContactMarker.h">
+      <Filter>Script\PhysicsDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\PhysicsDemo\DemoPlayer.h">
+      <Filter>Script\PhysicsDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\PhysicsDemo\JointDemo.h">
+      <Filter>Script\PhysicsDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\PhysicsDemo\LiftZone.h">
+      <Filter>Script\PhysicsDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\PhysicsDemo\Mover.h">
+      <Filter>Script\PhysicsDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\PhysicsDemo\QueryDemo.h">
+      <Filter>Script\PhysicsDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\PhysicsDemo\Respawn.h">
+      <Filter>Script\PhysicsDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\PhysicsDemo\SleepColor.h">
+      <Filter>Script\PhysicsDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\PhysicsDemo\Thruster.h">
+      <Filter>Script\PhysicsDemo</Filter>
     </ClInclude>
     <ClInclude Include="Script\PropertySample.h">
       <Filter>Script\Sample</Filter>

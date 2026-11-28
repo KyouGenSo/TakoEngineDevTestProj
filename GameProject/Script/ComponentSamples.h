@@ -21,4 +21,7 @@ private: //非公開関数
     void UseBehaviorTree();
     void UseCamera();
     void UseScript();
+    void UseRaycast();
+    void UseShapeQueries();
+    void UseIgnoreCollision();
 };

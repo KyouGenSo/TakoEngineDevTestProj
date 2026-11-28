@@ -1,0 +1,15 @@
+{
+  "id": 10,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "7 Joints",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "translate": [66.0, 0.0, 0.0]
+    }
+  },
+  "components": {}
+}
