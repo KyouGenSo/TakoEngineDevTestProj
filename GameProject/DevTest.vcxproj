@@ -53,48 +53,9 @@
   </ImportGroup>
   <PropertyGroup Label="UserMacros" />
   <ItemGroup>
-    <ClCompile Include="Script\ColorDemo\ColorDemoControl.cpp" />
-    <ClCompile Include="Script\ColorDemo\ColorPalette.cpp" />
-    <ClCompile Include="Script\ColorDemo\StripeRow.cpp" />
-    <ClCompile Include="Script\ColorSample.cpp" />
-    <ClCompile Include="Script\ComponentSamples.cpp" />
-    <ClCompile Include="Script\Hero.cpp" />
-    <ClCompile Include="Script\Rocket.cpp" />
-    <ClCompile Include="Script\PhysicsDemo\ZoneColor.cpp" />
-    <ClCompile Include="Script\PhysicsDemo\ContactMarker.cpp" />
-    <ClCompile Include="Script\PhysicsDemo\DemoPlayer.cpp" />
-    <ClCompile Include="Script\PhysicsDemo\JointDemo.cpp" />
-    <ClCompile Include="Script\PhysicsDemo\LiftZone.cpp" />
-    <ClCompile Include="Script\PhysicsDemo\Mover.cpp" />
-    <ClCompile Include="Script\PhysicsDemo\QueryDemo.cpp" />
-    <ClCompile Include="Script\PhysicsDemo\Respawn.cpp" />
-    <ClCompile Include="Script\PhysicsDemo\SleepColor.cpp" />
-    <ClCompile Include="Script\PhysicsDemo\Thruster.cpp" />
-    <ClCompile Include="Script\GlowSample.cpp" />
-    <ClCompile Include="Script\ToneMapSample.cpp" />
     <ClCompile Include="Script\Sample\Spinner.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="Script\ColorDemo\ColorDemoControl.h" />
-    <ClInclude Include="Script\ColorDemo\ColorPalette.h" />
-    <ClInclude Include="Script\ColorDemo\StripeRow.h" />
-    <ClInclude Include="Script\ColorSample.h" />
-    <ClInclude Include="Script\ComponentSamples.h" />
-    <ClInclude Include="Script\Hero.h" />
-    <ClInclude Include="Script\Rocket.h" />
-    <ClInclude Include="Script\PhysicsDemo\ZoneColor.h" />
-    <ClInclude Include="Script\PhysicsDemo\ContactMarker.h" />
-    <ClInclude Include="Script\PhysicsDemo\DemoPlayer.h" />
-    <ClInclude Include="Script\PhysicsDemo\JointDemo.h" />
-    <ClInclude Include="Script\PhysicsDemo\LiftZone.h" />
-    <ClInclude Include="Script\PhysicsDemo\Mover.h" />
-    <ClInclude Include="Script\PhysicsDemo\QueryDemo.h" />
-    <ClInclude Include="Script\PhysicsDemo\Respawn.h" />
-    <ClInclude Include="Script\PhysicsDemo\SleepColor.h" />
-    <ClInclude Include="Script\PhysicsDemo\Thruster.h" />
-    <ClInclude Include="Script\GlowSample.h" />
-    <ClInclude Include="Script\PropertySample.h" />
-    <ClInclude Include="Script\ToneMapSample.h" />
     <ClInclude Include="Script\Sample\Spinner.h" />
   </ItemGroup>
   <!-- エンジンが無い（clone した直後など）と設定ファイルを読めないので、ビルドの最初に、やることを伝えて止める。

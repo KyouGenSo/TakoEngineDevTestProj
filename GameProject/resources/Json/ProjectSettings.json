@@ -20,21 +20,9 @@
         "RightStickDeadZone": 0.26517534255981445
     },
     "Physics": {
-        "CollisionPairs": [
-            [
-                "Red",
-                "Red"
-            ],
-            [
-                "Blue",
-                "Blue"
-            ]
-        ],
+        "CollisionPairs": [],
         "LayerEnumHeader": "",
-        "Layers": [
-            "Red",
-            "Blue"
-        ]
+        "Layers": []
     },
     "Rendering": {
         "AntiAliasing": "None",
