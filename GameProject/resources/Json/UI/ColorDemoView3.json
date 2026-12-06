@@ -1,0 +1,7128 @@
+{
+  "elements": [
+    {
+      "anchorMax": [
+        1,
+        1
+      ],
+      "anchorMin": [
+        0,
+        0
+      ],
+      "color": [
+        0.1,
+        0.1,
+        0.12,
+        1
+      ],
+      "name": "PaletteBack",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        0,
+        0
+      ],
+      "size": [
+        0,
+        0
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Title",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        -480
+      ],
+      "size": [
+        1760,
+        36
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 22,
+        "string": "3　Color の API（ColorPalette が Play で塗る。右の文字はスクリプトが出した #RRGGBB と a）",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1.0,
+        0.85,
+        0.4,
+        1
+      ],
+      "name": "Header_Named",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        -436
+      ],
+      "size": [
+        860,
+        34
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 22,
+        "string": "名前の付いた色",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_White",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        -396
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_White",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        -396
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_White",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -800,
+        -396
+      ],
+      "size": [
+        440,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "Color::kWhite",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_White",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -350,
+        -396
+      ],
+      "size": [
+        300,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Black",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        -352
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Black",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        -352
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_Black",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -800,
+        -352
+      ],
+      "size": [
+        440,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "Color::kBlack",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Black",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -350,
+        -352
+      ],
+      "size": [
+        300,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Clear",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        -308
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Clear",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        -308
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_Clear",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -800,
+        -308
+      ],
+      "size": [
+        440,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "Color::kClear（透明）",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Clear",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -350,
+        -308
+      ],
+      "size": [
+        300,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Red",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        -264
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Red",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        -264
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_Red",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -800,
+        -264
+      ],
+      "size": [
+        440,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "Color::kRed",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Red",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -350,
+        -264
+      ],
+      "size": [
+        300,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Green",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        -220
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Green",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        -220
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_Green",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -800,
+        -220
+      ],
+      "size": [
+        440,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "Color::kGreen",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Green",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -350,
+        -220
+      ],
+      "size": [
+        300,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Blue",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        -176
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Blue",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        -176
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_Blue",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -800,
+        -176
+      ],
+      "size": [
+        440,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "Color::kBlue",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Blue",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -350,
+        -176
+      ],
+      "size": [
+        300,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Yellow",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        -132
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Yellow",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        -132
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_Yellow",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -800,
+        -132
+      ],
+      "size": [
+        440,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "Color::kYellow",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Yellow",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -350,
+        -132
+      ],
+      "size": [
+        300,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Cyan",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        -88
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Cyan",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        -88
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_Cyan",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -800,
+        -88
+      ],
+      "size": [
+        440,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "Color::kCyan",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Cyan",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -350,
+        -88
+      ],
+      "size": [
+        300,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Magenta",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        -44
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Magenta",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        -44
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_Magenta",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -800,
+        -44
+      ],
+      "size": [
+        440,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "Color::kMagenta",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Magenta",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -350,
+        -44
+      ],
+      "size": [
+        300,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Gray",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        0
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Gray",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        0
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_Gray",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -800,
+        0
+      ],
+      "size": [
+        440,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "Color::kGray（0.5）",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Gray",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -350,
+        0
+      ],
+      "size": [
+        300,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1.0,
+        0.85,
+        0.4,
+        1
+      ],
+      "name": "Header_Make",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        54
+      ],
+      "size": [
+        860,
+        34
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 22,
+        "string": "作る",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Number",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        94
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Number",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        94
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_Number",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -800,
+        94
+      ],
+      "size": [
+        440,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "Color(1, 0.5, 0)",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Number",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -350,
+        94
+      ],
+      "size": [
+        300,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Hex",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        138
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Hex",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        138
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_Hex",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -800,
+        138
+      ],
+      "size": [
+        440,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "Color::FromHex(0x3FA7FF)",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Hex",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -350,
+        138
+      ],
+      "size": [
+        300,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Color32",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        182
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Color32",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        182
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_Color32",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -800,
+        182
+      ],
+      "size": [
+        440,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "Color32(255, 136, 0)",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Color32",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -350,
+        182
+      ],
+      "size": [
+        300,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_HSV",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        226
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_HSV",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        226
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_HSV",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -800,
+        226
+      ],
+      "size": [
+        440,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "Color::FromHSV(0.8, 0.6, 1)",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_HSV",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -350,
+        226
+      ],
+      "size": [
+        300,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Opposite",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        270
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Opposite",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        270
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_Opposite",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -800,
+        270
+      ],
+      "size": [
+        440,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "上の色の ToHSV() の h + 0.5（反対の色）",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Opposite",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -350,
+        270
+      ],
+      "size": [
+        300,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_Kelvin",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        324
+      ],
+      "size": [
+        860,
+        30
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 19,
+        "string": "Color::FromKelvin(1900・3000・6600・12000)（低いほど赤、6600 で白、高いほど青）",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Kelvin1900",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        358
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Kelvin1900",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -880,
+        358
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Kelvin1900",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -810,
+        358
+      ],
+      "size": [
+        140,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 16,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Kelvin3000",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -670,
+        358
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Kelvin3000",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -670,
+        358
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Kelvin3000",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -600,
+        358
+      ],
+      "size": [
+        140,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 16,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Kelvin6600",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -460,
+        358
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Kelvin6600",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -460,
+        358
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Kelvin6600",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -390,
+        358
+      ],
+      "size": [
+        140,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 16,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Kelvin12000",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -250,
+        358
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Kelvin12000",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -250,
+        358
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Kelvin12000",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        -180,
+        358
+      ],
+      "size": [
+        140,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 16,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1.0,
+        0.85,
+        0.4,
+        1
+      ],
+      "name": "Header_Change",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        -436
+      ],
+      "size": [
+        860,
+        34
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 22,
+        "string": "変える",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_WithAlpha",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        -396
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_WithAlpha",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        -396
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_WithAlpha",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        120,
+        -396
+      ],
+      "size": [
+        440,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "FromHex(0x3FA7FF).WithAlpha(0.5)",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_WithAlpha",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        570,
+        -396
+      ],
+      "size": [
+        300,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Times",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        -352
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Times",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        -352
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_Times",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        120,
+        -352
+      ],
+      "size": [
+        440,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "kWhite * 0.5f（a も 0.5）",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Times",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        570,
+        -352
+      ],
+      "size": [
+        300,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_LerpRedOrange",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        -308
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_LerpRedOrange",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        -308
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_LerpRedOrange",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        120,
+        -308
+      ],
+      "size": [
+        440,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "Lerp(kRed, (1, 0.5, 0), 0.5)",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_LerpRedOrange",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        570,
+        -308
+      ],
+      "size": [
+        300,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Lerp",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        -264
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Lerp",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        -264
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_Lerp",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        120,
+        -264
+      ],
+      "size": [
+        440,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "Lerp(kGreen, kRed, 0.5)（暗い黄）",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Lerp",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        570,
+        -264
+      ],
+      "size": [
+        300,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_LerpHSV",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        -220
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_LerpHSV",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        -220
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_LerpHSV",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        120,
+        -220
+      ],
+      "size": [
+        440,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "LerpHSV(kGreen, kRed, 0.5)（黄）",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_LerpHSV",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        570,
+        -220
+      ],
+      "size": [
+        300,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Tinted",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        -176
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Tinted",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        -176
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_Tinted",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        120,
+        -176
+      ],
+      "size": [
+        440,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "Color32(255, 136, 0) * kGray",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Tinted",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        570,
+        -176
+      ],
+      "size": [
+        300,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Plus",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        -132
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Plus",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        -132
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_Plus",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        120,
+        -132
+      ],
+      "size": [
+        440,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "kRed + kBlue（a も足して 2）",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Plus",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        570,
+        -132
+      ],
+      "size": [
+        300,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Minus",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        -88
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Minus",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        -88
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_Minus",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        120,
+        -88
+      ],
+      "size": [
+        440,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "(kWhite - kRed).WithAlpha(1)",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Minus",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        570,
+        -88
+      ],
+      "size": [
+        300,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1.0,
+        0.85,
+        0.4,
+        1
+      ],
+      "name": "Header_Linear",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        -34
+      ],
+      "size": [
+        860,
+        34
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 22,
+        "string": "画面の値（sRGB）と光の強さ（リニア）",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_ToLinear",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        6
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_ToLinear",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        6
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_ToLinear",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        120,
+        6
+      ],
+      "size": [
+        440,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "kGray.ToLinear()（0.5 → 0.214）",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_ToLinear",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        570,
+        6
+      ],
+      "size": [
+        300,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_ToSRGB",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        50
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_ToSRGB",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        50
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_ToSRGB",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        120,
+        50
+      ],
+      "size": [
+        440,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "kGray.ToSRGB()（0.5 → 0.735）",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_ToSRGB",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        570,
+        50
+      ],
+      "size": [
+        300,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "HdrText",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        94
+      ],
+      "size": [
+        860,
+        34
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1.0,
+        0.85,
+        0.4,
+        1
+      ],
+      "name": "Header_Random",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        138
+      ],
+      "size": [
+        860,
+        34
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 22,
+        "string": "乱数（1 秒ごとに引き直す）",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_Hue",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        178
+      ],
+      "size": [
+        860,
+        30
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 19,
+        "string": "RandomEngine::GetHueColor(0.8, 1)（色相だけランダム）",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Hue0",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        212
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Hue0",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        212
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Hue0",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        110,
+        212
+      ],
+      "size": [
+        140,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 16,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Hue1",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        250,
+        212
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Hue1",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        250,
+        212
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Hue1",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        320,
+        212
+      ],
+      "size": [
+        140,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 16,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Hue2",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        460,
+        212
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Hue2",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        460,
+        212
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Hue2",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        530,
+        212
+      ],
+      "size": [
+        140,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 16,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Hue3",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        670,
+        212
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Hue3",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        670,
+        212
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Hue3",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        740,
+        212
+      ],
+      "size": [
+        140,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 16,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Label_Between",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        258
+      ],
+      "size": [
+        860,
+        30
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 19,
+        "string": "RandomEngine::GetColor(Random From, Random To)（2 色の間）",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Between0",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        292
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Between0",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        292
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Between0",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        110,
+        292
+      ],
+      "size": [
+        140,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 16,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Between1",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        250,
+        292
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Between1",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        250,
+        292
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Between1",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        320,
+        292
+      ],
+      "size": [
+        140,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 16,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Between2",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        460,
+        292
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Between2",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        460,
+        292
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Between2",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        530,
+        292
+      ],
+      "size": [
+        140,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 16,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Checker_Between3",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        670,
+        292
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "ColorDemo/checker_swatch.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Swatch_Between3",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        670,
+        292
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "name": "Hex_Between3",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        740,
+        292
+      ],
+      "size": [
+        140,
+        40
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 16,
+        "string": "—",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1.0,
+        0.85,
+        0.4,
+        1
+      ],
+      "name": "Header_Gradient",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        348
+      ],
+      "size": [
+        860,
+        34
+      ],
+      "text": {
+        "align": [
+          0.0,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 22,
+        "string": "Gradient::Evaluate（Inspector の Preview の帯と同じに見える）",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "GradientChecker",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        388
+      ],
+      "size": [
+        768,
+        40
+      ],
+      "texture": "ColorDemo/checker_bar.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_0",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        40,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_1",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        52,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_2",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        64,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_3",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        76,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_4",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        88,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_5",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        100,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_6",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        112,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_7",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        124,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_8",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        136,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_9",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        148,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_10",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        160,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_11",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        172,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_12",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        184,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_13",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        196,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_14",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        208,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_15",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        220,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_16",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        232,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_17",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        244,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_18",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        256,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_19",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        268,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_20",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        280,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_21",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        292,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_22",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        304,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_23",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        316,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_24",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        328,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_25",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        340,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_26",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        352,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_27",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        364,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_28",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        376,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_29",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        388,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_30",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        400,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_31",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        412,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_32",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        424,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_33",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        436,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_34",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        448,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_35",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        460,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_36",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        472,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_37",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        484,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_38",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        496,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_39",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        508,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_40",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        520,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_41",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        532,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_42",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        544,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_43",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        556,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_44",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        568,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_45",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        580,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_46",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        592,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_47",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        604,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_48",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        616,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_49",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        628,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_50",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        640,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_51",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        652,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_52",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        664,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_53",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        676,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_54",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        688,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_55",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        700,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_56",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        712,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_57",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        724,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_58",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        736,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_59",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        748,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_60",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        760,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_61",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        772,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_62",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        784,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "color": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "name": "Gradient_63",
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "position": [
+        796,
+        388
+      ],
+      "size": [
+        12,
+        40
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    }
+  ],
+  "referenceResolution": [
+    1920.0,
+    1080.0
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 49,
+  "type": "Actor",
+  "parent": 40,
+  "properties": {
+    "active": true,
+    "name": "ColorSample（LerpHSV）",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [0.25, 0.25, 0.25],
+      "translate": [2.6, 0.4, 1.5]
+    }
+  },
+  "components": {
+    "ColorSample": {
+      "type": "ScriptComponent",
+      "order": 1,
+      "properties": {
+        "emptyColor": [1.0, 0.0, 0.0, 1.0],
+        "fullColor": [0.0, 1.0, 0.0, 1.0],
+        "hpGradient": {
+          "keys": []
+        },
+        "maxHp": 100.0,
+        "script": "ColorSample"
+      }
+    },
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "EngineResources/Model/white_cube.gltf",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Values": {
+            "enableLighting": 0
+          }
+        },
+        "visible": true
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": 31,
+  "type": "Actor",
+  "parent": 20,
+  "properties": {
+    "active": true,
+    "name": "5 glTF の baseColorFactor",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [3.6, 0.6, 1.0],
+      "translate": [2.3, 0.0, 0.0]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "ColorDemo/stripes.gltf",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "CastShadow": false,
+          "Values": {
+            "enableLighting": 0
+          }
+        },
+        "visible": true
+      }
+    }
+  }
+}

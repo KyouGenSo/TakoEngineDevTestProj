@@ -1,0 +1,37 @@
+{
+  "id": 27,
+  "type": "Actor",
+  "parent": 25,
+  "properties": {
+    "active": true,
+    "name": "3 マテリアルの色 2",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [0.9, 0.6, 1.0],
+      "translate": [-0.45, 0.0, 0.0]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "ColorDemo/plane.obj",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "CastShadow": false,
+          "Values": {
+            "color": [0.5019607843137255, 0.5019607843137255, 0.5019607843137255, 1.0],
+            "enableLighting": 0
+          }
+        },
+        "visible": true
+      }
+    }
+  }
+}

@@ -7,18 +7,66 @@
     <Filter Include="Script\Sample">
       <UniqueIdentifier>{5b0a3c1e-6f1d-4a57-9c35-0c9f0f6a9d02}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Script\ColorDemo">
+      <UniqueIdentifier>{1a9383c3-c680-4a3e-8da4-f6425cf615c2}</UniqueIdentifier>
+    </Filter>
     <Filter Include="Source">
       <UniqueIdentifier>{5b0a3c1e-6f1d-4a57-9c35-0c9f0f6a9d03}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="Script\ColorDemo\ColorDemoControl.cpp">
+      <Filter>Script\ColorDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="Script\ColorDemo\ColorPalette.cpp">
+      <Filter>Script\ColorDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="Script\ColorDemo\StripeRow.cpp">
+      <Filter>Script\ColorDemo</Filter>
+    </ClCompile>
     <ClCompile Include="Script\Sample\Spinner.cpp">
       <Filter>Script\Sample</Filter>
     </ClCompile>
     <ClCompile Include="$(IntDir)TakoReflection.gen.cpp" />
+    <ClCompile Include="Script\ColorSample.cpp">
+      <Filter>Script\ColorDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="Script\GlowSample.cpp">
+      <Filter>Script\ColorDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="Script\ToneMapSample.cpp">
+      <Filter>Script\ColorDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="Script\ComponentSamples.cpp">
+      <Filter>Script\Sample</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Script\ColorDemo\ColorDemoControl.h">
+      <Filter>Script\ColorDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\ColorDemo\ColorPalette.h">
+      <Filter>Script\ColorDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\ColorDemo\StripeRow.h">
+      <Filter>Script\ColorDemo</Filter>
+    </ClInclude>
     <ClInclude Include="Script\Sample\Spinner.h">
+      <Filter>Script\Sample</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\ColorSample.h">
+      <Filter>Script\ColorDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\GlowSample.h">
+      <Filter>Script\ColorDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\ToneMapSample.h">
+      <Filter>Script\ColorDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\ComponentSamples.h">
+      <Filter>Script\Sample</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\PropertySample.h">
       <Filter>Script\Sample</Filter>
     </ClInclude>
   </ItemGroup>

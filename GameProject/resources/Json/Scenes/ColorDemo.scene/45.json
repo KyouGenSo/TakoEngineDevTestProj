@@ -1,0 +1,36 @@
+{
+  "id": 45,
+  "type": "Actor",
+  "parent": 40,
+  "properties": {
+    "active": true,
+    "name": "白い箱（ライト）",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [0.4, 0.4, 0.4],
+      "translate": [1.0, 0.6, 5.5]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "EngineResources/Model/white_cube.gltf",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Values": {
+            "color": [1.0, 1.0, 1.0, 1.0],
+            "enableLighting": 1
+          }
+        },
+        "visible": true
+      }
+    }
+  }
+}

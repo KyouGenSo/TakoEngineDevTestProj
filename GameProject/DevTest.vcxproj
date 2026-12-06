@@ -53,9 +53,24 @@
   </ImportGroup>
   <PropertyGroup Label="UserMacros" />
   <ItemGroup>
+    <ClCompile Include="Script\ColorDemo\ColorDemoControl.cpp" />
+    <ClCompile Include="Script\ColorDemo\ColorPalette.cpp" />
+    <ClCompile Include="Script\ColorDemo\StripeRow.cpp" />
+    <ClCompile Include="Script\ColorSample.cpp" />
+    <ClCompile Include="Script\ComponentSamples.cpp" />
+    <ClCompile Include="Script\GlowSample.cpp" />
+    <ClCompile Include="Script\ToneMapSample.cpp" />
     <ClCompile Include="Script\Sample\Spinner.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Script\ColorDemo\ColorDemoControl.h" />
+    <ClInclude Include="Script\ColorDemo\ColorPalette.h" />
+    <ClInclude Include="Script\ColorDemo\StripeRow.h" />
+    <ClInclude Include="Script\ColorSample.h" />
+    <ClInclude Include="Script\ComponentSamples.h" />
+    <ClInclude Include="Script\GlowSample.h" />
+    <ClInclude Include="Script\PropertySample.h" />
+    <ClInclude Include="Script\ToneMapSample.h" />
     <ClInclude Include="Script\Sample\Spinner.h" />
   </ItemGroup>
   <!-- エンジンが無い（clone した直後など）と設定ファイルを読めないので、ビルドの最初に、やることを伝えて止める。
