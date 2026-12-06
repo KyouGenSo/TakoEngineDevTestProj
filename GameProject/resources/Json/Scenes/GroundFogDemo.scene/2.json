@@ -1,0 +1,43 @@
+{
+  "id": 2,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Floor",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [20.0, 0.3333333, 20.0],
+      "translate": [0.0, -0.5, 0.0]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "GroundFogDemo/floor_plane.obj",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Values": {
+            "color": [1.0, 1.0, 1.0, 1.0]
+          }
+        },
+        "visible": true
+      }
+    },
+    "ColliderComponent": {
+      "type": "ColliderComponent",
+      "order": 1,
+      "properties": {
+        "shape": "Box",
+        "isTrigger": false,
+        "size": [3.0, 3.0, 3.0]
+      }
+    }
+  }
+}

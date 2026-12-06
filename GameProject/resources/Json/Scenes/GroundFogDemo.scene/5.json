@@ -1,0 +1,95 @@
+{
+  "id": 5,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Player",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "translate": [0.0, 1.0, 0.0]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "EngineResources/Model/white_cube.gltf",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [0.2667, 0.6, 0.2667],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Values": {
+            "color": [0.25, 0.75, 0.4, 1.0]
+          }
+        },
+        "visible": true
+      }
+    },
+    "CharacterControllerComponent": {
+      "type": "CharacterControllerComponent",
+      "order": 1,
+      "properties": {
+        "radius": 0.4,
+        "height": 1.8,
+        "offset": [0.0, 0.0, 0.0],
+        "maxSlopeAngle": 0.8726646,
+        "stepHeight": 0.4,
+        "gravityScale": 1.0,
+        "pushStrength": 100.0,
+        "mass": 70.0,
+        "ridesMovingGround": false,
+        "layer": 31
+      }
+    },
+    "Hero": {
+      "type": "ScriptComponent",
+      "order": 2,
+      "properties": {
+        "script": "Hero",
+        "speed": 5.0,
+        "jumpSpeed": 6.0
+      }
+    },
+    "FogDisturber": {
+      "type": "ScriptComponent",
+      "order": 3,
+      "properties": {
+        "script": "FogDisturber",
+        "fog": {
+          "actor": 4
+        },
+        "radius": 1.0,
+        "clear": 14.0,
+        "drag": 3.0,
+        "reach": 1.2
+      }
+    },
+    "FogDemoPlayer": {
+      "type": "ScriptComponent",
+      "order": 4,
+      "properties": {
+        "script": "FogDemoPlayer",
+        "fog": {
+          "actor": 4
+        },
+        "swordPivot": {
+          "actor": 7
+        },
+        "bomb": {
+          "actor": 10
+        },
+        "swingArc": 2.8,
+        "swingTime": 0.22,
+        "turnSpeed": 12.0,
+        "fuse": 1.5,
+        "blastRadius": 4.5,
+        "blastImpulse": 40.0
+      }
+    }
+  }
+}

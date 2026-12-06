@@ -53,9 +53,17 @@
   </ImportGroup>
   <PropertyGroup Label="UserMacros" />
   <ItemGroup>
+    <ClCompile Include="Script\Hero.cpp" />
+    <ClCompile Include="Script\GroundFogDemo\GroundFog.cpp" />
+    <ClCompile Include="Script\GroundFogDemo\FogDisturber.cpp" />
+    <ClCompile Include="Script\GroundFogDemo\FogDemoPlayer.cpp" />
     <ClCompile Include="Script\Sample\Spinner.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Script\Hero.h" />
+    <ClInclude Include="Script\GroundFogDemo\GroundFog.h" />
+    <ClInclude Include="Script\GroundFogDemo\FogDisturber.h" />
+    <ClInclude Include="Script\GroundFogDemo\FogDemoPlayer.h" />
     <ClInclude Include="Script\Sample\Spinner.h" />
   </ItemGroup>
   <!-- エンジンが無い（clone した直後など）と設定ファイルを読めないので、ビルドの最初に、やることを伝えて止める。

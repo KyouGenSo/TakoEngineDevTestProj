@@ -1,0 +1,53 @@
+{
+  "id": 4,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Ground Fog",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [40.0, 1.0, 40.0],
+      "translate": [0.0, 0.02, 0.0]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "GroundFogDemo/fog_grid.obj",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Material": "GroundFog",
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "GroundFog": {
+      "type": "ScriptComponent",
+      "order": 1,
+      "properties": {
+        "script": "GroundFog",
+        "target": {
+          "actor": 5
+        },
+        "windowSize": 40.0,
+        "pressureIterations": 20,
+        "windSpeed": 0.35,
+        "windScale": 0.08,
+        "calm": 0.9,
+        "swirl": 8.0,
+        "recover": 0.12,
+        "inflow": 0.5,
+        "liftDecay": 1.6,
+        "driftDecay": 0.5
+      }
+    }
+  }
+}

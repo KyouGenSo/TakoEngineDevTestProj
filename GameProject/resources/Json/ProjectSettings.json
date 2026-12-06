@@ -1,7 +1,7 @@
 {
     "Application": {
         "ProductName": "DevTest",
-        "StartupScene": "Main"
+        "StartupScene": "GroundFogDemo"
     },
     "Display": {
         "Height": 1080,

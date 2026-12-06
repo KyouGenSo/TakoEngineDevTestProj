@@ -1,0 +1,65 @@
+{
+  "id": 16,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Crate 1",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [0.3, 0.3, 0.3],
+      "translate": [2.5, 0.45, 2.0]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "EngineResources/Model/white_cube.gltf",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Values": {
+            "color": [0.6, 0.42, 0.22, 1.0]
+          }
+        },
+        "visible": true
+      }
+    },
+    "ColliderComponent": {
+      "type": "ColliderComponent",
+      "order": 1,
+      "properties": {
+        "shape": "Box",
+        "isTrigger": false,
+        "size": [3.0, 3.0, 3.0]
+      }
+    },
+    "RigidbodyComponent": {
+      "type": "RigidbodyComponent",
+      "order": 2,
+      "properties": {
+        "type": "Dynamic",
+        "mass": 5.0
+      }
+    },
+    "FogDisturber": {
+      "type": "ScriptComponent",
+      "order": 3,
+      "properties": {
+        "script": "FogDisturber",
+        "fog": {
+          "actor": 4
+        },
+        "radius": 0.8,
+        "clear": 6.0,
+        "drag": 12.0,
+        "reach": 1.2
+      }
+    }
+  }
+}

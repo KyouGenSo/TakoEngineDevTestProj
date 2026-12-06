@@ -7,6 +7,9 @@
     <Filter Include="Script\Sample">
       <UniqueIdentifier>{5b0a3c1e-6f1d-4a57-9c35-0c9f0f6a9d02}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Script\GroundFogDemo">
+      <UniqueIdentifier>{c4e1a7d2-9b36-4f08-8e5a-2d7f6b3c9a14}</UniqueIdentifier>
+    </Filter>
     <Filter Include="Source">
       <UniqueIdentifier>{5b0a3c1e-6f1d-4a57-9c35-0c9f0f6a9d03}</UniqueIdentifier>
     </Filter>
@@ -16,10 +19,34 @@
       <Filter>Script\Sample</Filter>
     </ClCompile>
     <ClCompile Include="$(IntDir)TakoReflection.gen.cpp" />
+    <ClCompile Include="Script\Hero.cpp">
+      <Filter>Script\Sample</Filter>
+    </ClCompile>
+    <ClCompile Include="Script\GroundFogDemo\GroundFog.cpp">
+      <Filter>Script\GroundFogDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="Script\GroundFogDemo\FogDisturber.cpp">
+      <Filter>Script\GroundFogDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="Script\GroundFogDemo\FogDemoPlayer.cpp">
+      <Filter>Script\GroundFogDemo</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Script\Sample\Spinner.h">
       <Filter>Script\Sample</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\Hero.h">
+      <Filter>Script\Sample</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\GroundFogDemo\GroundFog.h">
+      <Filter>Script\GroundFogDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\GroundFogDemo\FogDisturber.h">
+      <Filter>Script\GroundFogDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\GroundFogDemo\FogDemoPlayer.h">
+      <Filter>Script\GroundFogDemo</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
