@@ -1,0 +1,44 @@
+{
+  "id": 145,
+  "type": "Actor",
+  "parent": 10,
+  "properties": {
+    "active": true,
+    "name": "Bridge: ramp",
+    "tags": [],
+    "transform": {
+      "rotate": [-0.5235988, 0.0, 0.0],
+      "scale": [0.6666667, 0.1, 1.0],
+      "translate": [7.5, 0.8799038, 6.2990381]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "EngineResources/Model/white_cube.gltf",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Values": {
+            "color": [0.3, 0.3, 0.33, 1.0]
+          }
+        },
+        "visible": true
+      }
+    },
+    "ColliderComponent": {
+      "type": "ColliderComponent",
+      "order": 1,
+      "properties": {
+        "shape": "Box",
+        "isTrigger": false,
+        "size": [3.0, 3.0, 3.0]
+      }
+    }
+  }
+}

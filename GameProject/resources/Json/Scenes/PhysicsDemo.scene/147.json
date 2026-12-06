@@ -1,0 +1,67 @@
+{
+  "id": 147,
+  "type": "Actor",
+  "parent": 10,
+  "properties": {
+    "active": true,
+    "name": "Bridge (Break Force 400, step on it)",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [0.5333333, 0.0666667, 1.0],
+      "translate": [7.5, 1.7031089, 11.0980762]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "EngineResources/Model/white_cube.gltf",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Values": {
+            "color": [0.2, 0.8, 0.3, 1.0]
+          }
+        },
+        "visible": true
+      }
+    },
+    "ColliderComponent": {
+      "type": "ColliderComponent",
+      "order": 1,
+      "properties": {
+        "shape": "Box",
+        "isTrigger": false,
+        "size": [3.0, 3.0, 3.0]
+      }
+    },
+    "RigidbodyComponent": {
+      "type": "RigidbodyComponent",
+      "order": 2,
+      "properties": {
+        "type": "Dynamic",
+        "mass": 5.0
+      }
+    },
+    "JointComponent": {
+      "type": "JointComponent",
+      "order": 3,
+      "properties": {
+        "type": "Fixed",
+        "breakForce": 400.0
+      }
+    },
+    "JointDemo": {
+      "type": "ScriptComponent",
+      "order": 4,
+      "properties": {
+        "script": "JointDemo"
+      }
+    }
+  }
+}

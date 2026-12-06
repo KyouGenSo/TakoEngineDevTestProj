@@ -1,0 +1,105 @@
+{
+  "id": 148,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Player",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "translate": [-66.0, 1.0, 0.0]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "EngineResources/Model/white_cube.gltf",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [0.2667, 0.6, 0.2667],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Values": {
+            "color": [0.2, 0.8, 0.3, 1.0]
+          }
+        },
+        "visible": true
+      }
+    },
+    "CharacterControllerComponent": {
+      "type": "CharacterControllerComponent",
+      "order": 1,
+      "properties": {
+        "radius": 0.4,
+        "height": 1.8,
+        "offset": [0.0, 0.0, 0.0],
+        "maxSlopeAngle": 0.8726646,
+        "stepHeight": 0.4,
+        "gravityScale": 1.0,
+        "pushStrength": 100.0,
+        "mass": 70.0,
+        "ridesMovingGround": false,
+        "layer": 31
+      }
+    },
+    "Hero": {
+      "type": "ScriptComponent",
+      "order": 2,
+      "properties": {
+        "script": "Hero",
+        "speed": 6.0,
+        "jumpSpeed": 6.0
+      }
+    },
+    "DemoPlayer": {
+      "type": "ScriptComponent",
+      "order": 3,
+      "properties": {
+        "script": "DemoPlayer",
+        "stations": [
+          {
+            "actor": 4
+          },
+          {
+            "actor": 5
+          },
+          {
+            "actor": 6
+          },
+          {
+            "actor": 7
+          },
+          {
+            "actor": 8
+          },
+          {
+            "actor": 9
+          },
+          {
+            "actor": 10
+          }
+        ],
+        "notes": [
+          "【1 形】左の坂：Sphere・Box・Capsule・Convex Hull・子の Collider をまとめた剛体が転がる。右の坂（Mesh の形）：Friction 0 / 0.5 / 1 の箱、Offset 付きの箱、Scale が軸ごとに違う箱\n手前の球は Restitution 0 / 0.5 / 0.9。Debug > Collider Visibility で、当たりの形が線で出る",
+          "【2 剛体の設定】手前：Mass（軽い箱・重い箱）、Linear Damping、Gravity Scale 1 / 0.3 / -0.2、Angular Damping、Locked Axes（倒れない箱・高さが変わらない箱）\n奥：Continuous（薄い壁で止まる弾・抜ける弾）、Center Of Mass（起き上がる・倒れる）、Sleep（止まると灰色。Z / X）、Kinematic の回る棒",
+          "【3 力】左から：Rocket（AddForce で上がり、当たると AddImpulse で弾かれる）、AddForce で進む箱、AddTorque で回る箱、AddImpulse で跳ねる箱、\nAddImpulseAtPosition で倒れる箱、AddForceAtPosition（中心を押す板はまっすぐ進み、端を押す板は回る）",
+          "【4 通知・層・当たらない組】左：入ると色が変わる Trigger（Enter / Exit）、中の物を持ち上げる Trigger（Stay）。中：落ちた球の Collision（矢印＝触れた位置と強さ。値は Console）\n右：層（赤い球は赤い台、青い球は青い台にだけ乗る。白い球はどちらにも乗る）、紫の壁は F ですり抜けられる（IgnoreCollision）",
+          "【5 問い合わせ】左から：Raycast、Raycast（Trigger を外す）、Raycast（Trigger と青の層を外す）、RaycastAll、SphereCast、BoxCast、CapsuleCast、\nOverlapSphere、OverlapBox、OverlapCapsule、箱の中から撃つ Raycast。緑＝当たり、灰色＝外れ。線の中に入ると、Player にも当たる",
+          "【6 キャラクター】左から：登れる坂（30°）、登れない坂（60°）、段（0.8 は登れない）、押せる箱と重すぎる箱、乗ると傾く板（Mass）、低いトンネル（C でしゃがむ）\n奥：動く床（G で付いていく）、赤いキャラクター（重ならない）、入ると色が変わる Trigger",
+          "【7 ジョイント】手前：宙に固めた箱と溶接した箱（Fixed）、鎖（Point）、扉（Hinge の範囲）と止まる扉（Friction）、モーターの羽根（右は M で逆回し）\n奥：棒・ロープ・ばね（Distance）、重ねた球（Enable Collision のオフ・オン）、Break Force（赤＝外れた）、坂の上の橋は乗ると外れる"
+        ],
+        "hud": {
+          "actor": 3
+        },
+        "ghostWall": {
+          "actor": 81
+        },
+        "crouchHeight": 0.9
+      }
+    }
+  }
+}

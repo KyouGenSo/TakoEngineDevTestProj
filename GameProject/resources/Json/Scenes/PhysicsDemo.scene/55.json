@@ -1,0 +1,44 @@
+{
+  "id": 55,
+  "type": "Actor",
+  "parent": 6,
+  "properties": {
+    "active": true,
+    "name": "Back Wall",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [5.6666667, 0.6666667, 0.1666667],
+      "translate": [0.0, 1.0, 14.5]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "EngineResources/Model/white_cube.gltf",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Values": {
+            "color": [0.3, 0.3, 0.33, 1.0]
+          }
+        },
+        "visible": true
+      }
+    },
+    "ColliderComponent": {
+      "type": "ColliderComponent",
+      "order": 1,
+      "properties": {
+        "shape": "Box",
+        "isTrigger": false,
+        "size": [3.0, 3.0, 3.0]
+      }
+    }
+  }
+}

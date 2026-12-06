@@ -1,0 +1,44 @@
+{
+  "id": 17,
+  "type": "Actor",
+  "parent": 16,
+  "properties": {
+    "active": true,
+    "name": "Head",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "translate": [0.0, 0.7, 0.0]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "EngineResources/Model/sphere.gltf",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [0.4, 0.4, 0.4],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Values": {
+            "color": [0.3, 0.3, 0.33, 1.0]
+          }
+        },
+        "visible": true
+      }
+    },
+    "ColliderComponent": {
+      "type": "ColliderComponent",
+      "order": 1,
+      "properties": {
+        "shape": "Sphere",
+        "isTrigger": false,
+        "radius": 0.4
+      }
+    }
+  }
+}

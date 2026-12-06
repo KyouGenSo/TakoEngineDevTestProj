@@ -1,0 +1,148 @@
+{
+  "elements": [
+    {
+      "anchorMax": [
+        1,
+        0
+      ],
+      "anchorMin": [
+        0,
+        0
+      ],
+      "color": [
+        0,
+        0,
+        0,
+        0.75
+      ],
+      "name": "NoteBack",
+      "pivot": [
+        0.5,
+        0
+      ],
+      "position": [
+        0,
+        0
+      ],
+      "size": [
+        0,
+        72
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        1,
+        0
+      ],
+      "anchorMin": [
+        0,
+        0
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Note",
+      "pivot": [
+        0.5,
+        0
+      ],
+      "position": [
+        0,
+        0
+      ],
+      "size": [
+        -40,
+        72
+      ],
+      "text": {
+        "align": [
+          0.5,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 22,
+        "string": "Play すると、今いる区画の説明がここに出る",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        1,
+        1
+      ],
+      "anchorMin": [
+        0,
+        1
+      ],
+      "color": [
+        0,
+        0,
+        0,
+        0.75
+      ],
+      "name": "StatusBack",
+      "pivot": [
+        0.5,
+        1
+      ],
+      "position": [
+        0,
+        0
+      ],
+      "size": [
+        0,
+        96
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        1,
+        1
+      ],
+      "anchorMin": [
+        0,
+        1
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Status",
+      "pivot": [
+        0.5,
+        1
+      ],
+      "position": [
+        0,
+        0
+      ],
+      "size": [
+        -40,
+        96
+      ],
+      "text": {
+        "align": [
+          0.5,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 20,
+        "string": "Play すると、操作と足元の状態がここに出る",
+        "wrap": true
+      },
+      "texture": ""
+    }
+  ],
+  "referenceResolution": [
+    1920.0,
+    1080.0
+  ]
+}

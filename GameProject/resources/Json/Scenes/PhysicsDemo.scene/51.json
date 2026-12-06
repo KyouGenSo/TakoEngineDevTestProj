@@ -1,0 +1,61 @@
+{
+  "id": 51,
+  "type": "Actor",
+  "parent": 5,
+  "properties": {
+    "active": true,
+    "name": "Kinematic: spinning bar",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [1.3333333, 0.1333333, 0.1333333],
+      "translate": [6.0, 0.4, 10.5]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "EngineResources/Model/white_cube.gltf",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Values": {
+            "color": [0.65, 0.35, 0.9, 1.0]
+          }
+        },
+        "visible": true
+      }
+    },
+    "ColliderComponent": {
+      "type": "ColliderComponent",
+      "order": 1,
+      "properties": {
+        "shape": "Box",
+        "isTrigger": false,
+        "size": [3.0, 3.0, 3.0]
+      }
+    },
+    "RigidbodyComponent": {
+      "type": "RigidbodyComponent",
+      "order": 2,
+      "properties": {
+        "type": "Kinematic",
+        "mass": 1.0
+      }
+    },
+    "Spinner": {
+      "type": "ScriptComponent",
+      "order": 3,
+      "properties": {
+        "script": "Spinner",
+        "speed": 1.5,
+        "axis": [0.0, 1.0, 0.0]
+      }
+    }
+  }
+}

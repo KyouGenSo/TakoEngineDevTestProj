@@ -1,0 +1,63 @@
+{
+  "id": 74,
+  "type": "Actor",
+  "parent": 7,
+  "properties": {
+    "active": true,
+    "name": "Layer: Red ball over Blue",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [0.25, 0.25, 0.25],
+      "translate": [4.4, 4.5, 3.3]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "EngineResources/Model/sphere.gltf",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Values": {
+            "color": [0.9, 0.2, 0.2, 1.0]
+          }
+        },
+        "visible": true
+      }
+    },
+    "ColliderComponent": {
+      "type": "ColliderComponent",
+      "order": 1,
+      "properties": {
+        "shape": "Sphere",
+        "isTrigger": false,
+        "radius": 1.0,
+        "layer": 0
+      }
+    },
+    "RigidbodyComponent": {
+      "type": "RigidbodyComponent",
+      "order": 2,
+      "properties": {
+        "type": "Dynamic",
+        "mass": 1.0
+      }
+    },
+    "Respawn": {
+      "type": "ScriptComponent",
+      "order": 3,
+      "properties": {
+        "script": "Respawn",
+        "interval": 6.0,
+        "velocity": [0.0, 0.0, 0.0],
+        "angularVelocity": [0.0, 0.0, 0.0]
+      }
+    }
+  }
+}

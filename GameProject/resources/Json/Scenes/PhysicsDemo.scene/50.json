@@ -1,0 +1,69 @@
+{
+  "id": 50,
+  "type": "Actor",
+  "parent": 5,
+  "properties": {
+    "active": true,
+    "name": "Sleep 3",
+    "tags": [],
+    "transform": {
+      "rotate": [0.4, 0.3, 0.0],
+      "scale": [0.2333333, 0.2333333, 0.2333333],
+      "translate": [3.4, 3.0, 12.6]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "EngineResources/Model/white_cube.gltf",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Values": {
+            "color": [1.0, 0.55, 0.1, 1.0]
+          }
+        },
+        "visible": true
+      }
+    },
+    "ColliderComponent": {
+      "type": "ColliderComponent",
+      "order": 1,
+      "properties": {
+        "shape": "Box",
+        "isTrigger": false,
+        "size": [3.0, 3.0, 3.0]
+      }
+    },
+    "RigidbodyComponent": {
+      "type": "RigidbodyComponent",
+      "order": 2,
+      "properties": {
+        "type": "Dynamic",
+        "mass": 1.0
+      }
+    },
+    "SleepColor": {
+      "type": "ScriptComponent",
+      "order": 3,
+      "properties": {
+        "script": "SleepColor"
+      }
+    },
+    "Respawn": {
+      "type": "ScriptComponent",
+      "order": 4,
+      "properties": {
+        "script": "Respawn",
+        "interval": 10.0,
+        "velocity": [0.0, 0.0, 0.0],
+        "angularVelocity": [0.0, 0.0, 0.0]
+      }
+    }
+  }
+}

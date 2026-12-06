@@ -1,0 +1,45 @@
+{
+  "id": 117,
+  "type": "Actor",
+  "parent": 9,
+  "properties": {
+    "active": true,
+    "name": "Other Character (tag Enemy)",
+    "tags": [
+      "Enemy"
+    ],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "translate": [5.0, 1.0, 10.0]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "EngineResources/Model/white_cube.gltf",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [0.2667, 0.6, 0.2667],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Values": {
+            "color": [0.9, 0.2, 0.2, 1.0]
+          }
+        },
+        "visible": true
+      }
+    },
+    "CharacterControllerComponent": {
+      "type": "CharacterControllerComponent",
+      "order": 1,
+      "properties": {
+        "radius": 0.4,
+        "height": 1.8
+      }
+    }
+  }
+}
