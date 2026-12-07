@@ -8,10 +8,30 @@
     "transform": {
       "rotate": [0.0, 0.0, 0.0],
       "scale": [40.0, 1.0, 40.0],
-      "translate": [0.0, 0.02, 0.0]
+      "translate": [-0.9375, 0.02, -3.75]
     }
   },
   "components": {
+    "GroundFog": {
+      "type": "ScriptComponent",
+      "order": 1,
+      "properties": {
+        "calm": 0.9,
+        "driftDecay": 0.5,
+        "inflow": 0.5,
+        "liftDecay": 1.6,
+        "pressureIterations": 80,
+        "recover": 0.12,
+        "script": "GroundFog",
+        "swirl": 8.0,
+        "target": {
+          "actor": 5
+        },
+        "windScale": 0.01,
+        "windSpeed": 0.0,
+        "windowSize": 40.0
+      }
+    },
     "MeshComponent": {
       "type": "MeshComponent",
       "order": 0,
@@ -23,30 +43,10 @@
           "translate": [0.0, 0.0, 0.0]
         },
         "renderSettings": {
-          "Material": "GroundFog",
-          "CastShadow": false
+          "CastShadow": false,
+          "Material": "GroundFog"
         },
         "visible": true
-      }
-    },
-    "GroundFog": {
-      "type": "ScriptComponent",
-      "order": 1,
-      "properties": {
-        "script": "GroundFog",
-        "target": {
-          "actor": 5
-        },
-        "windowSize": 40.0,
-        "pressureIterations": 20,
-        "windSpeed": 0.35,
-        "windScale": 0.08,
-        "calm": 0.9,
-        "swirl": 8.0,
-        "recover": 0.12,
-        "inflow": 0.5,
-        "liftDecay": 1.6,
-        "driftDecay": 0.5
       }
     }
   }

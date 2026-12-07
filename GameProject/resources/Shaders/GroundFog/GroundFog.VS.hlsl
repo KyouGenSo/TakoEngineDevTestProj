@@ -22,7 +22,8 @@ FogVertex main(VertexShaderInput input)
 {
     float2 fieldUv = input.pos.xz + 0.5;
     float4 worldPos = mul(float4(input.pos.x, 0.0, input.pos.z, 1.0), gTransformationMatrix.World);
-    float uvStep = kSlopeStep / length(gTransformationMatrix.World[0].xyz);
+    float windowSize = length(gTransformationMatrix.World[0].xyz);
+    float uvStep = kSlopeStep / windowSize;
 
     float thickness = FogThickness(fieldUv, worldPos.xz);
     float slopeX = FogThickness(fieldUv + float2(uvStep, 0.0), worldPos.xz + float2(kSlopeStep, 0.0))
@@ -37,5 +38,6 @@ FogVertex main(VertexShaderInput input)
     output.fieldUv = fieldUv;
     output.thickness = thickness;
     output.viewDepth = output.pos.w;
+    output.windowSize = windowSize;
     return output;
 }

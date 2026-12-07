@@ -100,7 +100,12 @@ void GroundFog::Draw() {
     const Tako::ProfileScope scope(dx12->GetProfiler(), "Ground Fog Sim");
 
     for (Burst& burst : bursts_) {
-        AddSplat(burst.splat);
+        FogSplat    splat = burst.splat;
+        const float fade  = burst.remaining / burst.seconds;
+        splat.clear  *= fade;
+        splat.source *= fade;
+        splat.lift   *= fade;
+        AddSplat(splat);
         burst.remaining -= pendingTime_;
     }
     std::erase_if(bursts_, [](const Burst& burst) { return burst.remaining <= 0.0f; });
@@ -174,6 +179,12 @@ void GroundFog::EndPlay() {
 void GroundFog::AddSplat(const FogSplat& splat) {
     if (isReady_ && splats_.size() < kMaxSplats) {
         splats_.push_back(splat);
+    }
+}
+
+void GroundFog::AddBurst(const FogSplat& splat, float seconds) {
+    if (seconds > 0.0f) {
+        bursts_.push_back({ splat, seconds, seconds });
     }
 }
 

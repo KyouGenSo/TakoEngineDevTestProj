@@ -35,6 +35,7 @@ struct FogVertex
     float2 fieldUv : TEXCOORD0; // 窓の中の位置（0〜1）
     float thickness : TEXCOORD1;
     float viewDepth : TEXCOORD2;
+    nointerpolation float windowSize : TEXCOORD3; // 窓の一辺（m）
 };
 
 // その場所の霧の厚み（m）

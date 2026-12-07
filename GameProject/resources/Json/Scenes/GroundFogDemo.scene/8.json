@@ -13,6 +13,20 @@
     }
   },
   "components": {
+    "FogDisturber": {
+      "type": "ScriptComponent",
+      "order": 1,
+      "properties": {
+        "clear": 10.0,
+        "drag": 15.0,
+        "fog": {
+          "actor": 4
+        },
+        "radius": 0.8,
+        "reach": 1.6,
+        "script": "FogDisturber"
+      }
+    },
     "MeshComponent": {
       "type": "MeshComponent",
       "order": 0,
@@ -29,20 +43,6 @@
           }
         },
         "visible": true
-      }
-    },
-    "FogDisturber": {
-      "type": "ScriptComponent",
-      "order": 1,
-      "properties": {
-        "script": "FogDisturber",
-        "fog": {
-          "actor": 4
-        },
-        "radius": 0.7,
-        "clear": 6.0,
-        "drag": 30.0,
-        "reach": 1.4
       }
     }
   }

@@ -52,9 +52,9 @@ void FogDemoPlayer::Tick(float deltaTime) {
         if (airTime_ > kMinAirTime) {
             if (wantsSlam_) {
                 // ジャンプ斬り：前の地面を叩いて、霧を叩き上げる
-                Burst(feet + forward * kSlamDistance, 2.8f, 6.0f, 7.0f, 0.15f, 6.0f);
+                Burst(feet + forward * kSlamDistance, 2.8f, 24.0f, 2.5f, 0.35f, 6.0f);
             } else {
-                Burst(feet, 1.8f, 7.0f, 2.0f, 0.12f);
+                Burst(feet, 1.8f, 16.0f, 2.0f, 0.25f);
             }
         }
         airTime_   = 0.0f;
@@ -62,7 +62,7 @@ void FogDemoPlayer::Tick(float deltaTime) {
     } else {
         // 跳んだ瞬間は、足元へ霧が集まる
         if (airTime_ == 0.0f && velocity.y > 1.0f) {
-            Burst(feet, 1.8f, -9.0f, 0.0f, 0.12f);
+            Burst(feet, 1.8f, -16.0f, 0.0f, 0.2f);
         }
         airTime_ += deltaTime;
     }
@@ -97,7 +97,7 @@ void FogDemoPlayer::Burst(const Tako::Vector3& center, float radius, float sourc
 
 void FogDemoPlayer::Explode(Tako::Actor& bomb) {
     const Tako::Vector3 center = bomb.GetWorldPosition();
-    Burst(center, blastRadius_, 4.0f, 6.0f, 0.2f, 10.0f);
+    Burst(center, blastRadius_, 24.0f, 2.0f, 0.5f, 10.0f);
     for (Tako::Actor* actor : Tako::PhysicsWorld::GetInstance()->OverlapSphere(center, blastRadius_)) {
         if (Tako::RigidbodyComponent* body = actor->GetComponent<Tako::RigidbodyComponent>()) {
             // 少し上向きに飛ばす

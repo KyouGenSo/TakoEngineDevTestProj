@@ -23,8 +23,8 @@ struct FogSplat {
     Tako::Vector2 velocity{};         ///< 霧を引きずる先の速度（m/s）
     float         drag       = 0.0f;  ///< 引きずる強さ（1 秒あたり）
     float         clear      = 0.0f;  ///< 晴らす強さ（1 秒あたり）
-    float         source     = 0.0f;  ///< 湧き出し（1 秒あたり）。正なら周りへ押し出し、負なら集める
-    float         lift       = 0.0f;  ///< 縁を持ち上げる速さ（1 秒あたり）
+    float         source     = 0.0f;  ///< 湧き出し（1 秒あたり）。正なら周りへ押し出し、負なら集める。動くのは、半径の 2 倍までの霧
+    float         lift       = 0.0f;  ///< 半径のあたりの霧を持ち上げる速さ（1 秒あたり）
 };
 
 /// <summary>
@@ -50,9 +50,9 @@ public: //メンバー関数
     void AddSplat(const FogSplat& splat);
 
     /// <summary>
-    /// seconds 秒の間、同じ乱れを掛け続ける（爆発・着地のように、短い間だけ押し出す物に使う）
+    /// seconds 秒かけて弱まる乱れを掛ける（爆発・着地のように、短い間だけ押し出す物に使う）。splat の clear・source・lift は、始めの強さ
     /// </summary>
-    void AddBurst(const FogSplat& splat, float seconds) { bursts_.push_back({ splat, seconds }); }
+    void AddBurst(const FogSplat& splat, float seconds);
 
     /// <summary>
     /// 霧を静止の状態に戻す
@@ -73,6 +73,7 @@ private: //定数
 private: //構造体
     struct Burst {
         FogSplat splat;
+        float    seconds;    ///< 弱まり切るまでの秒数
         float    remaining;  ///< 残りの秒数
     };
 
@@ -82,7 +83,7 @@ private: //メンバー変数
     TPROPERTY(Edit, Tooltip = "霧を出す窓の一辺（m）。広げると、同じ格子で粗くなる", ClampMin = 4, Speed = 0.5)
     float          windowSize_         = 40.0f;
     TPROPERTY(Edit, Tooltip = "圧力を解く反復の回数。増やすと、押し出した霧が周りへ正しく逃げる（1 回が全画面の描画 1 回）", ClampMin = 1, ClampMax = 80)
-    int32_t        pressureIterations_ = 20;
+    int32_t        pressureIterations_ = 40;
     TPROPERTY(Edit, Category = "Flow", Tooltip = "止まっているときに吹いている風の速さ（m/s）", ClampMin = 0, Speed = 0.01)
     float          windSpeed_          = 0.35f;
     TPROPERTY(Edit, Category = "Flow", Tooltip = "風の模様の細かさ（1 / m）", ClampMin = 0.01, Speed = 0.01)

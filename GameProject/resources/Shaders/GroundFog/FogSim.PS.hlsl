@@ -44,13 +44,19 @@ float2 CellUv()
     return float2(cell, cell);
 }
 
-// 線分からの距離で決まる、乱れの効き（線分の上で 1、半径の外で 0）
-float SplatWeight(Splat splat, float2 position)
+// 線分からの距離で決まる、乱れの効き（線分の上で 1、半径の reach 倍より外で 0）
+float SplatWeight(Splat splat, float2 position, float reach)
 {
     float2 along = splat.segment.zw - splat.segment.xy;
     float t = saturate(dot(position - splat.segment.xy, along) / max(dot(along, along), 0.000001));
     float fromSegment = length(position - (splat.segment.xy + along * t));
-    return smoothstep(0.0, 1.0, 1.0 - fromSegment / splat.shape.x);
+    return smoothstep(0.0, 1.0, 1.0 - fromSegment / (splat.shape.x * reach));
+}
+
+// 乱れの強さに掛ける、場所ごとのむら（平均 1）。押し出しと持ち上げが、きれいな円にならないようにする
+float Ragged(float2 position, float frequency)
+{
+    return 0.4 + 1.2 * FogNoise(float3(position * frequency, gSim.frame.w * 0.5));
 }
 
 float Curl(float2 uv, float2 cell)
@@ -117,11 +123,11 @@ float4 Velocity(VertexShaderOutput input) : SV_TARGET
     for (int i = 0; i < int(gSim.count.x); i++)
     {
         Splat splat = gSim.splats[i];
-        velocity += (splat.motion.xy - velocity) * saturate(SplatWeight(splat, position) * splat.motion.z * dt);
+        velocity += (splat.motion.xy - velocity) * saturate(SplatWeight(splat, position, 1.0) * splat.motion.z * dt);
     }
 
-    // 圧力は、次のフレームの反復の初期値として持ち越す
-    return float4(velocity, hasPrevious ? previous.b : 0.0, 0.0);
+    // 圧力は毎フレーム 0 から解く。前の圧力から始めると、押し出しが止んだ後も古い圧力が掛かり続けて、流れが行き過ぎては戻る波になる
+    return float4(velocity, 0.0, 0.0);
 }
 
 // 圧力で打ち消す量（速度の発散 − 湧き出し）を a に書く。gFlow は Velocity の結果、gField は前のフレームの霧
@@ -132,15 +138,18 @@ float4 Divergence(VertexShaderOutput input) : SV_TARGET
     float amount = gField.SampleLevel(gPointClamp, previousUv, 0).r;
     amount = InWindow(previousUv) ? amount : kRestField.r;
 
-    // 湧き出し（1 秒あたり）：薄くなった所へは周りから流れ込み、濃くなった所からは流れ出す
+    // 湧き出し（1 秒あたり）：薄くなった所へは、周りから流れ込む
     float inflow = gSim.field.z * (amount - 1.0);
     float source = 0.0;
     for (int i = 0; i < int(gSim.count.x); i++)
     {
-        float weight = SplatWeight(gSim.splats[i], position);
-        source += weight * gSim.splats[i].shape.z;
+        Splat splat = gSim.splats[i];
+        float weight = SplatWeight(splat, position, 1.0);
+        // 押し出した分は、半径の 2 倍までの輪で吸い込む（押された空気は上へ逃げるので、遠くの霧までは動かさない）。
+        // 0.25 は、点の乱れで内側と輪の合計が 0 になる比
+        source += (weight - 0.25 * SplatWeight(splat, position, 2.0)) * splat.shape.z * Ragged(position, 0.7);
         // 物が晴らしている所へは流れ込まない（止まっている物へ、周りの霧が吸い込まれ続けない）
-        inflow *= weight * gSim.splats[i].shape.y > 0.0 ? 0.0 : 1.0;
+        inflow *= weight * splat.shape.y > 0.0 ? 0.0 : 1.0;
     }
     source += inflow;
 
@@ -182,20 +191,21 @@ float4 Field(VertexShaderOutput input) : SV_TARGET
     float amount = carried.r;
     float lift = 1.0 - carried.g;
 
-    // 流れが広がる所は薄く、集まる所は濃くなる
-    amount -= amount * VelocityDivergence(input.texCoord, CellUv()) * dt;
     // 模様は流れた分だけずれて、ゆっくり元の位置へ戻る
     float2 drift = (carried.ba + velocity * dt) * exp(-gSim.field.w * dt);
 
+    // 霧の量は、流れが集まっても濃くしない（濃さを高さにすると、押された霧が波になって見える）
     for (int i = 0; i < int(gSim.count.x); i++)
     {
-        float weight = SplatWeight(gSim.splats[i], position);
-        amount *= 1.0 - saturate(weight * gSim.splats[i].shape.y * dt);
-        // 効きが半分の所（縁）を、いちばん高く持ち上げる
-        lift += 4.0 * weight * (1.0 - weight) * gSim.splats[i].shape.w * dt;
+        Splat splat = gSim.splats[i];
+        amount *= 1.0 - saturate(SplatWeight(splat, position, 1.0) * splat.shape.y * dt);
+        // 押された霧が集まる輪（半径のあたりが最も高い）を、塊ごとにばらつかせて持ち上げる。
+        // むらを細かくすると、急な盛り上がりが視線に対して折り重なり、縁に細い線が出る
+        float rim = SplatWeight(splat, position, 2.0);
+        lift += 4.0 * rim * (1.0 - rim) * splat.shape.w * dt * Ragged(position, 0.6);
     }
 
     amount = lerp(amount, 1.0, 1.0 - exp(-gSim.field.x * dt));
     lift *= exp(-gSim.field.y * dt);
-    return float4(clamp(amount, 0.0, 4.0), 1.0 - saturate(lift), drift);
+    return float4(saturate(amount), 1.0 - saturate(lift), drift);
 }
