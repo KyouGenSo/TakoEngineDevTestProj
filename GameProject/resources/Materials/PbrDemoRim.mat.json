@@ -1,0 +1,13 @@
+{
+  "Shader": "PbrDemoRim",
+  "Values": {
+    "color": [
+      0.05,
+      0.05,
+      0.08,
+      1
+    ],
+    "roughness": 0.4
+  },
+  "Textures": {}
+}

@@ -6,7 +6,7 @@
 #include <iterator>
 
 namespace {
-    constexpr uint8_t kViewKeys[] = { DIK_1, DIK_2, DIK_3 };
+    constexpr uint8_t kViewKeys[] = { DIK_1, DIK_2, DIK_3, DIK_4 };
     constexpr size_t  kRoomView   = 2;
 }
 

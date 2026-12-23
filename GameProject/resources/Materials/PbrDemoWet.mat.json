@@ -1,0 +1,34 @@
+{
+  "Shader": "PbrDemoWet",
+  "Values": {
+    "color": [
+      0.55,
+      0.42,
+      0.32,
+      1
+    ],
+    "roughness": 1.0,
+    "uvTransform": [
+      3,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "Textures": {
+    "gNormalTexture": "PbrDemo/tile_normal.png",
+    "gOrmTexture": "PbrDemo/tile_orm.png"
+  }
+}
