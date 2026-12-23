@@ -1,0 +1,27 @@
+{
+  "id": 4,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "View 3 Dark Room",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.05,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        80,
+        3,
+        -10.3
+      ]
+    }
+  },
+  "components": {}
+}

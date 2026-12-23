@@ -53,9 +53,11 @@
   </ImportGroup>
   <PropertyGroup Label="UserMacros" />
   <ItemGroup>
+    <ClCompile Include="Script\PbrDemo\PbrDemoControl.cpp" />
     <ClCompile Include="Script\Sample\Spinner.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Script\PbrDemo\PbrDemoControl.h" />
     <ClInclude Include="Script\Sample\Spinner.h" />
   </ItemGroup>
   <!-- エンジンが無い（clone した直後など）と設定ファイルを読めないので、ビルドの最初に、やることを伝えて止める。

@@ -1,0 +1,66 @@
+{
+  "id": 21,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "White Plastic Roughness 1.00",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.3,
+        1.3,
+        1.3
+      ],
+      "translate": [
+        4.5,
+        1.65,
+        0
+      ]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "HalfToneDemo/smooth_sphere.obj",
+        "offset": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translate": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "renderSettings": {
+          "Material": "PbrDemo",
+          "Values": {
+            "color": [
+              0.9,
+              0.9,
+              0.9,
+              1
+            ],
+            "metallic": 0.0,
+            "roughness": 1.0
+          }
+        },
+        "visible": true
+      }
+    }
+  }
+}

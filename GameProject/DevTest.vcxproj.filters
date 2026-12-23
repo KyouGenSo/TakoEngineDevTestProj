@@ -4,6 +4,9 @@
     <Filter Include="Script">
       <UniqueIdentifier>{5b0a3c1e-6f1d-4a57-9c35-0c9f0f6a9d01}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Script\PbrDemo">
+      <UniqueIdentifier>{8d1f6c0a-3b52-4e0c-9f0e-6a2c7d5b1e34}</UniqueIdentifier>
+    </Filter>
     <Filter Include="Script\Sample">
       <UniqueIdentifier>{5b0a3c1e-6f1d-4a57-9c35-0c9f0f6a9d02}</UniqueIdentifier>
     </Filter>
@@ -12,12 +15,18 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="Script\PbrDemo\PbrDemoControl.cpp">
+      <Filter>Script\PbrDemo</Filter>
+    </ClCompile>
     <ClCompile Include="Script\Sample\Spinner.cpp">
       <Filter>Script\Sample</Filter>
     </ClCompile>
     <ClCompile Include="$(IntDir)TakoReflection.gen.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Script\PbrDemo\PbrDemoControl.h">
+      <Filter>Script\PbrDemo</Filter>
+    </ClInclude>
     <ClInclude Include="Script\Sample\Spinner.h">
       <Filter>Script\Sample</Filter>
     </ClInclude>

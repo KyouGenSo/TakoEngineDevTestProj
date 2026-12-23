@@ -1,0 +1,52 @@
+{
+  "id": 5,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "PbrDemoControl",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "PbrDemoControl": {
+      "type": "ScriptComponent",
+      "order": 0,
+      "properties": {
+        "script": "PbrDemoControl",
+        "camera": {
+          "actor": 1
+        },
+        "viewpoints": [
+          {
+            "actor": 2
+          },
+          {
+            "actor": 3
+          },
+          {
+            "actor": 4
+          }
+        ],
+        "sun": {
+          "actor": 7
+        }
+      }
+    }
+  }
+}

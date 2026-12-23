@@ -1,7 +1,7 @@
 {
     "Application": {
         "ProductName": "DevTest",
-        "StartupScene": "Main"
+        "StartupScene": "PbrDemo"
     },
     "Display": {
         "Height": 1080,
@@ -49,7 +49,7 @@
         "ShadowMapSize": 2048,
         "ShadowNormalBias": 2.0,
         "ShadowStaggerFarCascades": true,
-        "ToneMapping": "None"
+        "ToneMapping": "ACES"
     },
     "Time": {
         "MaxDeltaTime": 0.10000000149011612

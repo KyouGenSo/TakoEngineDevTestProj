@@ -1,0 +1,11 @@
+{
+  "Shader": "PBR",
+  "Values": {
+    "metallic": 1.0,
+    "roughness": 1.0
+  },
+  "Textures": {
+    "gTexture": "PbrDemo/rust_color.png",
+    "gOrmTexture": "PbrDemo/rust_orm.png"
+  }
+}

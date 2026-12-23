@@ -1,3 +1,16 @@
 {
-    "Textures": {}
+    "Textures": {
+        "PbrDemo/no_sky.png": {
+            "sRGB": false
+        },
+        "PbrDemo/rust_orm.png": {
+            "sRGB": false
+        },
+        "PbrDemo/tile_normal.png": {
+            "sRGB": false
+        },
+        "PbrDemo/tile_orm.png": {
+            "sRGB": false
+        }
+    }
 }

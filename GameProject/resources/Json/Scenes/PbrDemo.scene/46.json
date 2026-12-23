@@ -1,0 +1,56 @@
+{
+  "id": 46,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Room Divider",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.1,
+        3,
+        4
+      ],
+      "translate": [
+        80,
+        3,
+        2
+      ]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "EngineResources/Model/white_cube.gltf",
+        "offset": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translate": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "renderSettings": {
+          "Material": "PbrDemoRoom"
+        },
+        "visible": true
+      }
+    }
+  }
+}

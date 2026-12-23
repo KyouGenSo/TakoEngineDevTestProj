@@ -1,0 +1,27 @@
+{
+  "id": 3,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "View 2 Textures",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.18,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        40,
+        3.4,
+        -11.5
+      ]
+    }
+  },
+  "components": {}
+}

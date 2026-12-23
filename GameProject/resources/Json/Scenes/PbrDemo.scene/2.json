@@ -1,0 +1,27 @@
+{
+  "id": 2,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "View 1 Roughness x Metallic",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0,
+        2.4,
+        -14
+      ]
+    }
+  },
+  "components": {}
+}

@@ -1,0 +1,56 @@
+{
+  "id": 39,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Tile",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        2.5,
+        2.5,
+        2.5
+      ],
+      "translate": [
+        43,
+        1.25,
+        0
+      ]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "HalfToneDemo/smooth_sphere.obj",
+        "offset": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translate": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "renderSettings": {
+          "Material": "PbrDemoFloor"
+        },
+        "visible": true
+      }
+    }
+  }
+}

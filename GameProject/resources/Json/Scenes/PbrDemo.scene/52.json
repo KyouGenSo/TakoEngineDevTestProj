@@ -1,0 +1,66 @@
+{
+  "id": 52,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Room Metal 83.5",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ],
+      "translate": [
+        84.8,
+        0.6,
+        1.5
+      ]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "HalfToneDemo/smooth_sphere.obj",
+        "offset": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translate": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "renderSettings": {
+          "Material": "PbrDemoRoom",
+          "Values": {
+            "color": [
+              1,
+              0.86,
+              0.57,
+              1
+            ],
+            "metallic": 1.0,
+            "roughness": 0.35
+          }
+        },
+        "visible": true
+      }
+    }
+  }
+}
