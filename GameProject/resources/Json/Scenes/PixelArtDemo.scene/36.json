@@ -1,0 +1,36 @@
+{
+  "id": 36,
+  "type": "Actor",
+  "parent": 28,
+  "properties": {
+    "active": true,
+    "name": "West Trilithon Right",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 5.02655, 0.0],
+      "scale": [1.5, 5.4, 1.2],
+      "translate": [-5.7438, 2.7, 10.7119]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtDemo/stone_a.obj",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [0.42, 0.41, 0.35, 1.0]
+          }
+        },
+        "visible": true
+      }
+    }
+  }
+}

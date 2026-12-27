@@ -1,0 +1,8 @@
+{
+  "Shader": "PBR",
+  "Values": {
+    "roughness": 1.0
+  },
+  "Textures": {},
+  "Cull": "None"
+}

@@ -1,0 +1,54 @@
+{
+  "id": 49,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Campfire",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "translate": [2.0, 0.0, 4.6]
+    }
+  },
+  "components": {
+    "Logs": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtDemo/campfire_logs.obj",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [0.4, 0.24, 0.11, 1.0]
+          }
+        },
+        "visible": true
+      }
+    },
+    "Stones": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtDemo/campfire_stones.obj",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [0.25, 0.24, 0.22, 1.0]
+          }
+        },
+        "visible": true
+      }
+    }
+  }
+}

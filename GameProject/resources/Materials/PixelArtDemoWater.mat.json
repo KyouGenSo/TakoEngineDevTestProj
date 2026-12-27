@@ -1,0 +1,16 @@
+{
+  "Shader": "PBR",
+  "Values": {
+    "roughness": 0.12,
+    "color": [
+      0.06,
+      0.22,
+      0.26,
+      0.7
+    ]
+  },
+  "Textures": {},
+  "Blend": "Alpha",
+  "DepthWrite": false,
+  "Queue": 3000
+}

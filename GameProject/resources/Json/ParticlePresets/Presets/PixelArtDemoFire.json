@@ -1,0 +1,62 @@
+{
+  "type": 0,
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "radius": 0.25,
+  "particleCount": 6,
+  "frequency": 0.04,
+  "scaleRangeX": [
+    0.3,
+    0.5
+  ],
+  "scaleRangeY": [
+    0.3,
+    0.5
+  ],
+  "velRangeX": [
+    -0.004,
+    0.004
+  ],
+  "velRangeY": [
+    0.015,
+    0.032
+  ],
+  "velRangeZ": [
+    -0.004,
+    0.004
+  ],
+  "lifeTimeRange": [
+    0.5,
+    0.9
+  ],
+  "randomFlags": 0,
+  "damping": 0.99,
+  "startColor": [
+    1.0,
+    0.45,
+    0.1,
+    0.6
+  ],
+  "endColor": [
+    0.8,
+    0.08,
+    0.0,
+    0.0
+  ],
+  "useAlphaFade": true,
+  "useScaleFade": true,
+  "endScaleDefault": [
+    0.05,
+    0.05,
+    0.05
+  ],
+  "isActive": true,
+  "isEmitting": true,
+  "isNormalize": false,
+  "blendMode": 0,
+  "billboard": true,
+  "texturePath": "EngineResources/Texture/circle.dds"
+}

@@ -1,0 +1,24 @@
+{
+  "id": 4,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Sky Box",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "translate": [0.0, 0.0, 0.0]
+    }
+  },
+  "components": {
+    "SkyBoxComponent": {
+      "type": "SkyBoxComponent",
+      "order": 0,
+      "properties": {
+        "skyLightIntensity": 0.7,
+        "texture": "EngineResources/Texture/my_skybox.dds"
+      }
+    }
+  }
+}

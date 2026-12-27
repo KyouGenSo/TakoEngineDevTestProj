@@ -1,0 +1,23 @@
+{
+  "id": 4050444769,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "BloomPostEffect",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "translate": [0.0, 0.0, 0.0]
+    }
+  },
+  "components": {
+    "PostProcessComponent": {
+      "type": "PostProcessComponent",
+      "order": 0,
+      "properties": {
+        "profile": "Bloom"
+      }
+    }
+  }
+}

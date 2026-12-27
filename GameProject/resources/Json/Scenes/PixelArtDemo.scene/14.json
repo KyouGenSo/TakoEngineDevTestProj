@@ -1,0 +1,36 @@
+{
+  "id": 14,
+  "type": "Actor",
+  "parent": 11,
+  "properties": {
+    "active": true,
+    "name": "Grass 02",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "translate": [5.0, 0.0, -15.0]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtDemo/grass_02.obj",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Material": "PixelArtDemoGrass",
+          "Values": {
+            "color": [0.208, 0.354, 0.083, 1.0]
+          }
+        },
+        "visible": true
+      }
+    }
+  }
+}

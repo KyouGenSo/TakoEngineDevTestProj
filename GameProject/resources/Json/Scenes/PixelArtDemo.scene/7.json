@@ -1,0 +1,15 @@
+{
+  "id": 7,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "View 4 Campfire",
+    "tags": [],
+    "transform": {
+      "rotate": [0.15708, -0.75049, 0.0],
+      "scale": [1.0, 1.0, 1.0],
+      "translate": [5.4, 1.6, 1.0]
+    }
+  },
+  "components": {}
+}

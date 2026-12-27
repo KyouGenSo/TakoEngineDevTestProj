@@ -1,0 +1,53 @@
+{
+  "id": 57,
+  "type": "Actor",
+  "parent": 55,
+  "properties": {
+    "active": true,
+    "name": "Orb 2",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 0.0, 0.0],
+      "scale": [0.35, 0.35, 0.35],
+      "translate": [-1.5, -0.433, 2.5981]
+    }
+  },
+  "components": {
+    "LightComponent": {
+      "type": "LightComponent",
+      "order": 1,
+      "properties": {
+        "type": "Point",
+        "castShadow": false,
+        "color": [1.0, 0.4, 0.75, 1.0],
+        "decay": 1.6,
+        "intensity": 2.0,
+        "inverseSquareFalloff": false,
+        "range": 5.0,
+        "shadowDistance": 50.0,
+        "spotAngle": 1.0471976
+      }
+    },
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "HalfToneDemo/smooth_sphere.obj",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [0.0, 0.0, 0.0, 1.0],
+            "emissiveColor": [1.0, 0.4, 0.75],
+            "emissiveIntensity": 2.0
+          }
+        },
+        "visible": true
+      }
+    }
+  }
+}

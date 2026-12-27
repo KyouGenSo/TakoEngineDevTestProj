@@ -1,0 +1,54 @@
+{
+  "id": 54,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Crate Small",
+    "tags": [],
+    "transform": {
+      "rotate": [0.0, 1.0821, 0.0],
+      "scale": [0.6, 0.6, 0.6],
+      "translate": [5.2, 0.32, 4.6]
+    }
+  },
+  "components": {
+    "Frame": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtDemo/crate_frame.obj",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [0.55, 0.36, 0.17, 1.0]
+          }
+        },
+        "visible": true
+      }
+    },
+    "Panel": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtDemo/crate_panel.obj",
+        "offset": {
+          "rotate": [0.0, 0.0, 0.0],
+          "scale": [1.0, 1.0, 1.0],
+          "translate": [0.0, 0.0, 0.0]
+        },
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [0.4, 0.24, 0.11, 1.0]
+          }
+        },
+        "visible": true
+      }
+    }
+  }
+}
