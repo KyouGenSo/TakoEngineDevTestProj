@@ -1,0 +1,27 @@
+{
+  "id": 77,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Plaza",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0,
+        2.815,
+        24.52
+      ]
+    }
+  },
+  "components": {}
+}

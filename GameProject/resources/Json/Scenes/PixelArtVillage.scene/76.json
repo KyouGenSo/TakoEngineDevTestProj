@@ -1,0 +1,103 @@
+{
+  "id": 76,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Lantern",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0.66,
+        2.45,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Iron": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtVillage/lantern_iron.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.12,
+              0.12,
+              0.15,
+              1.0
+            ],
+            "roughness": 0.6
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Glow": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtVillage/lantern_glow.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "emissiveColor": [
+              1.0,
+              0.62,
+              0.2
+            ],
+            "emissiveIntensity": 3.0
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "LightComponent": {
+      "type": "LightComponent",
+      "order": 2,
+      "properties": {
+        "type": "Point",
+        "color": [
+          1.0,
+          0.56,
+          0.2,
+          1.0
+        ],
+        "intensity": 3.2,
+        "range": 8.5,
+        "decay": 1.5,
+        "castShadow": false
+      }
+    },
+    "Sway": {
+      "type": "ScriptComponent",
+      "order": 3,
+      "properties": {
+        "script": "Sway",
+        "angle": 0.14,
+        "period": 2.8,
+        "phase": 1.15
+      }
+    }
+  },
+  "parent": 75
+}

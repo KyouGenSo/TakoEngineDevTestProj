@@ -1,0 +1,35 @@
+{
+  "id": 75,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Splash 1",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0.0,
+        0.1,
+        -0.5
+      ]
+    }
+  },
+  "components": {
+    "ParticleSystemComponent": {
+      "type": "ParticleSystemComponent",
+      "order": 0,
+      "properties": {
+        "preset": "PixelArtAlleySplash"
+      }
+    }
+  }
+}

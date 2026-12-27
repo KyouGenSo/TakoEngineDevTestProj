@@ -1,0 +1,196 @@
+{
+  "id": 49,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Church",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        -7.0,
+        5.5993,
+        38.0
+      ]
+    }
+  },
+  "components": {
+    "Stone": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtVillage/church_stone.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.36,
+              0.37,
+              0.43,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Wall": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtVillage/church_wall.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.5,
+              0.5,
+              0.56,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Roof": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtVillage/church_roof.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.2,
+              0.2,
+              0.3,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Snow": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtVillage/church_snow.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.76,
+              0.81,
+              0.92,
+              1.0
+            ],
+            "roughness": 0.85
+          }
+        },
+        "visible": true
+      }
+    },
+    "Glow": {
+      "type": "MeshComponent",
+      "order": 4,
+      "properties": {
+        "model": "PixelArtVillage/church_glow.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "emissiveColor": [
+              1.0,
+              0.66,
+              0.25
+            ],
+            "emissiveIntensity": 2.0
+          }
+        },
+        "visible": true
+      }
+    },
+    "Bell": {
+      "type": "MeshComponent",
+      "order": 5,
+      "properties": {
+        "model": "PixelArtVillage/church_bell.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.7,
+              0.5,
+              0.18,
+              1.0
+            ],
+            "roughness": 0.35,
+            "metallic": 0.8
+          }
+        },
+        "visible": true
+      }
+    },
+    "Gold": {
+      "type": "MeshComponent",
+      "order": 6,
+      "properties": {
+        "model": "PixelArtVillage/church_gold.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.85,
+              0.65,
+              0.25,
+              1.0
+            ],
+            "roughness": 0.35,
+            "metallic": 0.8
+          }
+        },
+        "visible": true
+      }
+    },
+    "Door": {
+      "type": "MeshComponent",
+      "order": 7,
+      "properties": {
+        "model": "PixelArtVillage/church_door.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.3,
+              0.17,
+              0.1,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 33
+}

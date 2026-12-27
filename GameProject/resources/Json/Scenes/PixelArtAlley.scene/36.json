@@ -1,0 +1,98 @@
+{
+  "id": 36,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Lit",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Letter": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtAlley/sign_hotel_lit_letter.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "emissiveColor": [
+              1.0,
+              0.4,
+              0.7
+            ],
+            "emissiveIntensity": 2.2
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Border": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtAlley/sign_hotel_lit_border.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "emissiveColor": [
+              1.0,
+              0.16,
+              0.55
+            ],
+            "emissiveIntensity": 2.6
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "LightComponent": {
+      "type": "LightComponent",
+      "order": 2,
+      "properties": {
+        "type": "Point",
+        "color": [
+          1.0,
+          0.16,
+          0.55,
+          1.0
+        ],
+        "intensity": 4.0,
+        "range": 7.0,
+        "decay": 1.6,
+        "castShadow": false
+      }
+    }
+  },
+  "parent": 35
+}

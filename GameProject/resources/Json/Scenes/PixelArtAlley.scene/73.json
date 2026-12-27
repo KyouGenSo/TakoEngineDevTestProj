@@ -1,0 +1,36 @@
+{
+  "id": 73,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Steam",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0,
+        0.2,
+        0
+      ]
+    }
+  },
+  "components": {
+    "ParticleSystemComponent": {
+      "type": "ParticleSystemComponent",
+      "order": 0,
+      "properties": {
+        "preset": "PixelArtAlleySteam"
+      }
+    }
+  },
+  "parent": 72
+}

@@ -1,0 +1,46 @@
+{
+  "id": 50,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Door Light",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0,
+        2.6,
+        -4.2
+      ]
+    }
+  },
+  "components": {
+    "LightComponent": {
+      "type": "LightComponent",
+      "order": 0,
+      "properties": {
+        "type": "Point",
+        "color": [
+          1.0,
+          0.58,
+          0.22,
+          1.0
+        ],
+        "intensity": 5.0,
+        "range": 9.0,
+        "decay": 1.6,
+        "castShadow": false
+      }
+    }
+  },
+  "parent": 49
+}

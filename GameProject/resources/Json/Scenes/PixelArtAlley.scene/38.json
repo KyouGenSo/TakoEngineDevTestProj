@@ -1,0 +1,74 @@
+{
+  "id": 38,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Street Lamp 1",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        1.5708,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        2.3,
+        0.0,
+        -4.3
+      ]
+    }
+  },
+  "components": {
+    "Metal": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtAlley/street_lamp_metal.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.36,
+              0.37,
+              0.41,
+              1.0
+            ],
+            "roughness": 0.5
+          }
+        },
+        "visible": true
+      }
+    },
+    "Glow": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtAlley/street_lamp_glow.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "emissiveColor": [
+              1.0,
+              0.85,
+              0.6
+            ],
+            "emissiveIntensity": 3.0
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 37
+}

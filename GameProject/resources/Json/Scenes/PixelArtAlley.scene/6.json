@@ -1,0 +1,27 @@
+{
+  "id": 6,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "View 5 Down the Stairs",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.22689,
+        3.19395,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0.8,
+        4.815,
+        24.82
+      ]
+    }
+  },
+  "components": {}
+}

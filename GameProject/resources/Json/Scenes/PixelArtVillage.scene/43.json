@@ -1,0 +1,154 @@
+{
+  "id": 43,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "House 4",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.97738,
+        0.0
+      ],
+      "scale": [
+        0.95,
+        0.95,
+        0.95
+      ],
+      "translate": [
+        12.4,
+        0.1341,
+        9.0
+      ]
+    }
+  },
+  "components": {
+    "Stone": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtVillage/house_a_stone.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.36,
+              0.37,
+              0.43,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Wall": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtVillage/house_a_wall.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.5,
+              0.36,
+              0.33,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Wood": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtVillage/house_a_wood.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.25,
+              0.15,
+              0.1,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Door": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtVillage/house_a_door.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.14,
+              0.22,
+              0.42,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Glow": {
+      "type": "MeshComponent",
+      "order": 4,
+      "properties": {
+        "model": "PixelArtVillage/house_a_glow.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "emissiveColor": [
+              1.0,
+              0.58,
+              0.22
+            ],
+            "emissiveIntensity": 1.7
+          }
+        },
+        "visible": true
+      }
+    },
+    "Snow": {
+      "type": "MeshComponent",
+      "order": 5,
+      "properties": {
+        "model": "PixelArtVillage/house_a_snow.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.76,
+              0.81,
+              0.92,
+              1.0
+            ],
+            "roughness": 0.85
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 33
+}

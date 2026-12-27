@@ -1,0 +1,86 @@
+{
+  "id": 64,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Paper Lantern 2",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        1.5708,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        -1.65,
+        2.28,
+        -1.45
+      ]
+    }
+  },
+  "components": {
+    "Dark": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtAlley/paper_lantern_dark.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.09,
+              0.09,
+              0.12,
+              1.0
+            ],
+            "roughness": 0.7
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Glow": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtAlley/paper_lantern_glow.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "emissiveColor": [
+              1.0,
+              0.2,
+              0.07
+            ],
+            "emissiveIntensity": 1.9
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Sway": {
+      "type": "ScriptComponent",
+      "order": 2,
+      "properties": {
+        "script": "Sway",
+        "angle": 0.09,
+        "period": 2.6,
+        "phase": 0.17
+      }
+    }
+  },
+  "parent": 62
+}

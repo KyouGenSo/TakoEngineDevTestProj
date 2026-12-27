@@ -1,0 +1,72 @@
+{
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "damping": 1.0,
+  "randomFlags": 0,
+  "useAlphaFade": false,
+  "useScaleFade": false,
+  "endScaleDefault": [
+    0,
+    0,
+    0
+  ],
+  "isActive": true,
+  "isEmitting": true,
+  "isNormalize": false,
+  "useForceField": false,
+  "blendMode": 2,
+  "billboard": true,
+  "texturePath": "PixelArtVillage/flake.png",
+  "type": 1,
+  "boxSize": [
+    34.0,
+    12.0,
+    40.0
+  ],
+  "boxRotation": [
+    0,
+    0,
+    0
+  ],
+  "particleCount": 6,
+  "frequency": 0.03,
+  "scaleRangeX": [
+    0.035,
+    0.055
+  ],
+  "scaleRangeY": [
+    0.035,
+    0.055
+  ],
+  "velRangeX": [
+    -0.006,
+    0.002
+  ],
+  "velRangeY": [
+    -0.022,
+    -0.012
+  ],
+  "velRangeZ": [
+    -0.003,
+    0.003
+  ],
+  "lifeTimeRange": [
+    6.0,
+    9.0
+  ],
+  "startColor": [
+    0.8,
+    0.86,
+    1.0,
+    1.0
+  ],
+  "endColor": [
+    0.8,
+    0.86,
+    1.0,
+    1.0
+  ]
+}

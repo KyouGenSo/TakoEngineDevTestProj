@@ -1,0 +1,70 @@
+{
+  "id": 12,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Mountains",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Snow": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtVillage/mountains_snow.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.42,
+              0.49,
+              0.67,
+              1.0
+            ],
+            "roughness": 1.0
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Rock": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtVillage/mountains_rock.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.18,
+              0.21,
+              0.31,
+              1.0
+            ],
+            "roughness": 1.0
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    }
+  }
+}

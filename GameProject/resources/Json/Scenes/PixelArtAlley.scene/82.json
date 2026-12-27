@@ -1,0 +1,114 @@
+{
+  "id": 82,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Shrine",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0,
+        0,
+        9.6
+      ]
+    }
+  },
+  "components": {
+    "Stone": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtAlley/shrine_stone.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.34,
+              0.34,
+              0.38,
+              1.0
+            ],
+            "roughness": 0.55
+          }
+        },
+        "visible": true
+      }
+    },
+    "Wood": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtAlley/shrine_wood.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.27,
+              0.16,
+              0.1,
+              1.0
+            ],
+            "roughness": 0.8
+          }
+        },
+        "visible": true
+      }
+    },
+    "Glow": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtAlley/shrine_glow.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "emissiveColor": [
+              1.0,
+              0.6,
+              0.25
+            ],
+            "emissiveIntensity": 1.5
+          }
+        },
+        "visible": true
+      }
+    },
+    "Dark": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtAlley/shrine_dark.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.13,
+              0.14,
+              0.18,
+              1.0
+            ],
+            "roughness": 0.6
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 77
+}

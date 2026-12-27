@@ -1,0 +1,208 @@
+{
+  "id": 10,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Ground",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Asphalt": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtAlley/ground_asphalt.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.14,
+              0.14,
+              0.18,
+              1.0
+            ],
+            "roughness": 0.27
+          }
+        },
+        "visible": true
+      }
+    },
+    "Patch": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtAlley/ground_patch.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.11,
+              0.11,
+              0.15,
+              1.0
+            ],
+            "roughness": 0.32
+          }
+        },
+        "visible": true
+      }
+    },
+    "Gutter": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtAlley/ground_gutter.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.3,
+              0.3,
+              0.33,
+              1.0
+            ],
+            "roughness": 0.5
+          }
+        },
+        "visible": true
+      }
+    },
+    "Groove": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtAlley/ground_groove.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.09,
+              0.09,
+              0.12,
+              1.0
+            ],
+            "roughness": 0.7
+          }
+        },
+        "visible": true
+      }
+    },
+    "Stone": {
+      "type": "MeshComponent",
+      "order": 4,
+      "properties": {
+        "model": "PixelArtAlley/ground_stone.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.34,
+              0.34,
+              0.38,
+              1.0
+            ],
+            "roughness": 0.55
+          }
+        },
+        "visible": true
+      }
+    },
+    "Edge": {
+      "type": "MeshComponent",
+      "order": 5,
+      "properties": {
+        "model": "PixelArtAlley/ground_edge.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.43,
+              0.42,
+              0.45,
+              1.0
+            ],
+            "roughness": 0.5
+          }
+        },
+        "visible": true
+      }
+    },
+    "Rail": {
+      "type": "MeshComponent",
+      "order": 6,
+      "properties": {
+        "model": "PixelArtAlley/ground_rail.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.36,
+              0.37,
+              0.41,
+              1.0
+            ],
+            "roughness": 0.5
+          }
+        },
+        "visible": true
+      }
+    },
+    "Joint": {
+      "type": "MeshComponent",
+      "order": 7,
+      "properties": {
+        "model": "PixelArtAlley/ground_joint.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.12,
+              0.13,
+              0.14,
+              1.0
+            ],
+            "roughness": 0.6
+          }
+        },
+        "visible": true
+      }
+    },
+    "Wall": {
+      "type": "MeshComponent",
+      "order": 8,
+      "properties": {
+        "model": "PixelArtAlley/ground_wall.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.27,
+              0.28,
+              0.31,
+              1.0
+            ],
+            "roughness": 0.7
+          }
+        },
+        "visible": true
+      }
+    }
+  }
+}

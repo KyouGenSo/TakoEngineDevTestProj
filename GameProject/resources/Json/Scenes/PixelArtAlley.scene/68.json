@@ -1,0 +1,45 @@
+{
+  "id": 68,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Ramen Light",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        -1.7,
+        1.7,
+        -0.2
+      ]
+    }
+  },
+  "components": {
+    "LightComponent": {
+      "type": "LightComponent",
+      "order": 0,
+      "properties": {
+        "type": "Point",
+        "color": [
+          1.0,
+          0.62,
+          0.28,
+          1.0
+        ],
+        "intensity": 4.5,
+        "range": 6.5,
+        "decay": 1.6,
+        "castShadow": false
+      }
+    }
+  }
+}

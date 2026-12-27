@@ -1,0 +1,129 @@
+{
+  "id": 54,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Snowman Small",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.17453,
+        0.0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "translate": [
+        -6.1,
+        0.0148,
+        -7.1
+      ]
+    }
+  },
+  "components": {
+    "Snow": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtVillage/snowman_snow.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.76,
+              0.81,
+              0.92,
+              1.0
+            ],
+            "roughness": 0.85
+          }
+        },
+        "visible": true
+      }
+    },
+    "Carrot": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtVillage/snowman_carrot.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.9,
+              0.4,
+              0.08,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Coal": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtVillage/snowman_coal.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.12,
+              0.12,
+              0.15,
+              1.0
+            ],
+            "roughness": 0.6
+          }
+        },
+        "visible": true
+      }
+    },
+    "Scarf": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtVillage/snowman_scarf.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.1,
+              0.35,
+              0.5,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Stick": {
+      "type": "MeshComponent",
+      "order": 4,
+      "properties": {
+        "model": "PixelArtVillage/snowman_stick.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.25,
+              0.15,
+              0.1,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 52
+}

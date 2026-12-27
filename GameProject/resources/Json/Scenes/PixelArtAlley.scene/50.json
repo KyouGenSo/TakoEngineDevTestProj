@@ -1,0 +1,94 @@
+{
+  "id": 50,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Stand Sign",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.13963,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        -1.75,
+        0.05,
+        -3.1
+      ]
+    }
+  },
+  "components": {
+    "Board": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtAlley/stand_sign_board.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.09,
+              0.09,
+              0.12,
+              1.0
+            ],
+            "roughness": 0.7
+          }
+        },
+        "visible": true
+      }
+    },
+    "Panel": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtAlley/stand_sign_panel.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "emissiveColor": [
+              1.0,
+              0.75,
+              0.4
+            ],
+            "emissiveIntensity": 1.2
+          }
+        },
+        "visible": true
+      }
+    },
+    "Letter": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtAlley/stand_sign_letter.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.1,
+              0.04,
+              0.03,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 46
+}

@@ -51,7 +51,7 @@ class Mesh:
         ids = [self.vertex(p, normal) for p in corners]
         self.triangles += [(ids[0], ids[i], ids[i + 1]) for i in range(1, len(ids) - 1)]
 
-    def write(self, name):
+    def write(self, name, folder=MODELS):
         """エンジンは OBJ を読むときに X を反転するので、先に反転しておく（ここでの位置が、そのままワールドの位置になる）"""
         lines = [f"mtllib {name}.mtl", f"o {name}", "usemtl white"]
         normals, ids = {}, []
@@ -61,9 +61,9 @@ class Mesh:
         lines += ["v %.4f %.4f %.4f" % (-x, y, z) for x, y, z in self.positions]
         lines += [f"vn {key}" for key in normals]
         lines += ["f " + " ".join(f"{i + 1}//{ids[i]}" for i in reversed(t)) for t in self.triangles]
-        MODELS.mkdir(parents=True, exist_ok=True)
-        (MODELS / f"{name}.obj").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
-        (MODELS / f"{name}.mtl").write_text("newmtl white\nKd 1 1 1\n", encoding="utf-8", newline="\n")
+        folder.mkdir(parents=True, exist_ok=True)
+        (folder / f"{name}.obj").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
+        (folder / f"{name}.mtl").write_text("newmtl white\nKd 1 1 1\n", encoding="utf-8", newline="\n")
 
 
 def noise3(x, y, z):
@@ -279,19 +279,18 @@ def write_json(path, value):
     path.write_text(json.dumps(value, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
 
 
-def build_smoke_texture():
-    """真ん中が濃く、縁へ透けていく白い丸"""
-    size = 64
-    rows = b""
-    for y in range(size):
-        rows += b"\0"
-        for x in range(size):
-            distance = math.dist((x + 0.5, y + 0.5), (size / 2, size / 2)) / (size / 2)
-            rows += bytes((255, 255, 255, round(255 * max(0.0, 1.0 - distance) ** 0.7)))
+def write_particle_texture(name, width, height, alpha_of):
+    """白い画像。alpha_of(x, y) は、-1〜1 の位置（y は下が正）での不透明度"""
+    rows = b"".join(b"\0" + b"".join(bytes((255, 255, 255, round(255 * alpha_of((x + 0.5) / width * 2 - 1, (y + 0.5) / height * 2 - 1)))) for x in range(width)) for y in range(height))
     chunk = lambda tag, body: struct.pack(">I", len(body)) + tag + body + struct.pack(">I", zlib.crc32(tag + body))
-    path = RESOURCES / "Texture" / "PixelArtDemo" / "smoke.png"
+    path = RESOURCES / "Texture" / f"{name}.png"
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_bytes(b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">2I5B", size, size, 8, 6, 0, 0, 0)) + chunk(b"IDAT", zlib.compress(rows, 9)) + chunk(b"IEND", b""))
+    path.write_bytes(b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">2I5B", width, height, 8, 6, 0, 0, 0)) + chunk(b"IDAT", zlib.compress(rows, 9)) + chunk(b"IEND", b""))
+
+
+def smoke_alpha(x, y):
+    """真ん中が濃く、縁へ透けていく丸"""
+    return max(0.0, 1.0 - math.hypot(x, y)) ** 0.7
 
 
 def build_materials():
@@ -337,9 +336,9 @@ class Scene:
         self.actors.append(actor)
         return actor["id"]
 
-    def write(self):
-        folder = RESOURCES / "Json" / "Scenes" / f"{SCENE}.scene"
-        write_json(folder.with_name(f"{SCENE}.scene.json"), {"format": 2})
+    def write(self, name=SCENE):
+        folder = RESOURCES / "Json" / "Scenes" / f"{name}.scene"
+        write_json(folder.with_name(f"{name}.scene.json"), {"format": 2})
         for actor in self.actors:
             write_json(folder / f"{actor['id']}.json", actor)
         (folder / "order.txt").write_text("".join(f"{a['id']}\n" for a in self.actors), encoding="utf-8", newline="\n")
@@ -438,6 +437,6 @@ if __name__ == "__main__":
     assert all(abs(a - b) < 1e-6 for a, b in zip(engine, source)), (engine, source)
 
     build_models()
-    build_smoke_texture()
+    write_particle_texture("PixelArtDemo/smoke", 64, 64, smoke_alpha)
     build_materials()
     print(f"{build_scene()} actors, {sum(f.stat().st_size for f in MODELS.iterdir()) // 1024} KB")

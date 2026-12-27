@@ -1,0 +1,36 @@
+{
+  "id": 39,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Smoke",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        -1.9,
+        5.8,
+        3.2
+      ]
+    }
+  },
+  "components": {
+    "ParticleSystemComponent": {
+      "type": "ParticleSystemComponent",
+      "order": 0,
+      "properties": {
+        "preset": "PixelArtVillageSmoke"
+      }
+    }
+  },
+  "parent": 37
+}

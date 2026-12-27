@@ -1,0 +1,74 @@
+{
+  "id": 61,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Cat 2",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.2618,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        1.1,
+        2.815,
+        30.52
+      ]
+    }
+  },
+  "components": {
+    "Fur": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtAlley/cat_fur.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.6,
+              0.45,
+              0.28,
+              1.0
+            ],
+            "roughness": 0.8
+          }
+        },
+        "visible": true
+      }
+    },
+    "Eye": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtAlley/cat_eye.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "emissiveColor": [
+              0.9,
+              1.0,
+              0.3
+            ],
+            "emissiveIntensity": 1.6
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 46
+}

@@ -1,0 +1,27 @@
+{
+  "id": 4,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "View 3 Alley",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        -0.06981,
+        -0.03491,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0.5,
+        1.7,
+        -7.4
+      ]
+    }
+  },
+  "components": {}
+}

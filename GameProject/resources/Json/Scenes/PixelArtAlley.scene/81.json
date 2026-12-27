@@ -1,0 +1,93 @@
+{
+  "id": 81,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Stone Lantern 2",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        2.5,
+        0,
+        4.4
+      ]
+    }
+  },
+  "components": {
+    "Stone": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtAlley/stone_lantern_stone.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.36,
+              0.37,
+              0.38,
+              1.0
+            ],
+            "roughness": 0.8
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Glow": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtAlley/stone_lantern_glow.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "emissiveColor": [
+              1.0,
+              0.55,
+              0.18
+            ],
+            "emissiveIntensity": 2.4
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "LightComponent": {
+      "type": "LightComponent",
+      "order": 2,
+      "properties": {
+        "type": "Point",
+        "color": [
+          1.0,
+          0.52,
+          0.18,
+          1.0
+        ],
+        "intensity": 5.0,
+        "range": 6.5,
+        "decay": 1.6,
+        "castShadow": false
+      }
+    }
+  },
+  "parent": 77
+}

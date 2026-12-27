@@ -1,0 +1,45 @@
+{
+  "id": 71,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Hotel Light",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        -1.6,
+        2.54,
+        11.8
+      ]
+    }
+  },
+  "components": {
+    "LightComponent": {
+      "type": "LightComponent",
+      "order": 0,
+      "properties": {
+        "type": "Point",
+        "color": [
+          0.15,
+          0.75,
+          1.0,
+          1.0
+        ],
+        "intensity": 4.0,
+        "range": 6.0,
+        "decay": 1.6,
+        "castShadow": false
+      }
+    }
+  }
+}

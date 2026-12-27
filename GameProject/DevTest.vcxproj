@@ -53,11 +53,15 @@
   </ImportGroup>
   <PropertyGroup Label="UserMacros" />
   <ItemGroup>
+    <ClCompile Include="Script\PixelArtDemo\Flicker.cpp" />
     <ClCompile Include="Script\PixelArtDemo\PixelArtDemoControl.cpp" />
+    <ClCompile Include="Script\PixelArtDemo\Sway.cpp" />
     <ClCompile Include="Script\Sample\Spinner.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Script\PixelArtDemo\Flicker.h" />
     <ClInclude Include="Script\PixelArtDemo\PixelArtDemoControl.h" />
+    <ClInclude Include="Script\PixelArtDemo\Sway.h" />
     <ClInclude Include="Script\Sample\Spinner.h" />
   </ItemGroup>
   <!-- エンジンが無い（clone した直後など）と設定ファイルを読めないので、ビルドの最初に、やることを伝えて止める。

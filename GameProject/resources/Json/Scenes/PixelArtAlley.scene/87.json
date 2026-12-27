@@ -1,0 +1,69 @@
+{
+  "id": 87,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Tree 4",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        1.22173,
+        0.0
+      ],
+      "scale": [
+        0.9,
+        0.9,
+        0.9
+      ],
+      "translate": [
+        5.0,
+        0,
+        3.0
+      ]
+    }
+  },
+  "components": {
+    "Bark": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtAlley/tree_bark.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.17,
+              0.13,
+              0.12,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Leaf": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtAlley/tree_leaf.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.1,
+              0.21,
+              0.13,
+              1.0
+            ],
+            "roughness": 0.8
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 77
+}

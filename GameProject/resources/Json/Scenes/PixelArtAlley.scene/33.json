@@ -1,0 +1,58 @@
+{
+  "id": 33,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Sign Karaoke R",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        1.85,
+        6.4,
+        8.6
+      ]
+    }
+  },
+  "components": {
+    "Board": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtAlley/sign_karaoke_board.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.1,
+              0.09,
+              0.13,
+              1.0
+            ],
+            "roughness": 0.6
+          }
+        },
+        "visible": true
+      }
+    },
+    "Flicker": {
+      "type": "ScriptComponent",
+      "order": 1,
+      "properties": {
+        "script": "Flicker",
+        "interval": 6.0,
+        "blinks": 4
+      }
+    }
+  },
+  "parent": 28
+}

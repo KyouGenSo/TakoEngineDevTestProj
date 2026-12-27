@@ -1,0 +1,89 @@
+{
+  "id": 23,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Fir 1",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.17453,
+        0.0
+      ],
+      "scale": [
+        1.05,
+        1.05,
+        1.05
+      ],
+      "translate": [
+        -8.6,
+        0.0253,
+        -11.5
+      ]
+    }
+  },
+  "components": {
+    "Bark": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtVillage/fir_0_bark.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.17,
+              0.11,
+              0.08,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Leaf": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtVillage/fir_0_leaf.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.1,
+              0.23,
+              0.2,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Snow": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtVillage/fir_0_snow.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.76,
+              0.81,
+              0.92,
+              1.0
+            ],
+            "roughness": 0.85
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 22
+}

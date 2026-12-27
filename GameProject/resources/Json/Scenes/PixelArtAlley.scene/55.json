@@ -1,0 +1,49 @@
+{
+  "id": 55,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Bucket 2",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        2.28,
+        0.2097,
+        3.55
+      ]
+    }
+  },
+  "components": {
+    "Body": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtAlley/bucket_body.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.14,
+              0.26,
+              0.5,
+              1.0
+            ],
+            "roughness": 0.45
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 46
+}

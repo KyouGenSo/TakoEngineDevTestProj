@@ -1,0 +1,27 @@
+{
+  "id": 5,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "View 4 Plaza",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        -0.06981,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0.0,
+        4.415,
+        23.92
+      ]
+    }
+  },
+  "components": {}
+}

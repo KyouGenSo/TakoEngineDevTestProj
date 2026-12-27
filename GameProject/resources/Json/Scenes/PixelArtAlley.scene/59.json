@@ -1,0 +1,49 @@
+{
+  "id": 59,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Garbage Bags 2",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.69813,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        1.9,
+        0.545,
+        11.0
+      ]
+    }
+  },
+  "components": {
+    "Bag": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtAlley/garbage_bags_bag.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.16,
+              0.17,
+              0.22,
+              1.0
+            ],
+            "roughness": 0.3
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 46
+}

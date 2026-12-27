@@ -74,11 +74,11 @@ void PixelArtDemoControl::MoveCamera(float deltaTime) {
         transform.rotate.x = std::clamp(transform.rotate.x + drag.y * kLookSpeed, -kPitchLimit, kPitchLimit);
     }
 
-    // 上下を向いていても、同じ高さのまま歩く
+    // 上下を向いていても、同じ高さのまま歩く。高さは E・Q だけで変える
     const Tako::Vector3 forward{ std::sin(transform.rotate.y), 0.0f, std::cos(transform.rotate.y) };
     const Tako::Vector3 right{ forward.z, 0.0f, -forward.x };
     const auto          axis = [input](BYTE positive, BYTE negative) { return static_cast<float>(input->PushKey(positive)) - static_cast<float>(input->PushKey(negative)); };
-    Tako::Vector3       move = forward * axis(DIK_W, DIK_S) + right * axis(DIK_D, DIK_A);
+    Tako::Vector3       move = forward * axis(DIK_W, DIK_S) + right * axis(DIK_D, DIK_A) + Tako::Vector3{ 0.0f, axis(DIK_E, DIK_Q), 0.0f };
     if (move.Length() > 0.0f) {
         transform.translate += move.Normalize() * (moveSpeed_ * deltaTime);
     }

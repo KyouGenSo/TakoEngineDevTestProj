@@ -1,0 +1,49 @@
+{
+  "id": 29,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Sign Ramen L",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        3.14159,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        -1.85,
+        6.0,
+        3.1
+      ]
+    }
+  },
+  "components": {
+    "Board": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtAlley/sign_ramen_board.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.1,
+              0.09,
+              0.13,
+              1.0
+            ],
+            "roughness": 0.6
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 28
+}

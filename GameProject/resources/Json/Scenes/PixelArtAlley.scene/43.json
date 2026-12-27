@@ -1,0 +1,47 @@
+{
+  "id": 43,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Light",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        1.5708,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0,
+        4.3,
+        -1.1
+      ]
+    }
+  },
+  "components": {
+    "LightComponent": {
+      "type": "LightComponent",
+      "order": 0,
+      "properties": {
+        "type": "Spot",
+        "color": [
+          1.0,
+          0.83,
+          0.58,
+          1.0
+        ],
+        "intensity": 9.0,
+        "range": 9.0,
+        "decay": 1.2,
+        "castShadow": true,
+        "spotAngle": 1.05
+      }
+    }
+  },
+  "parent": 42
+}

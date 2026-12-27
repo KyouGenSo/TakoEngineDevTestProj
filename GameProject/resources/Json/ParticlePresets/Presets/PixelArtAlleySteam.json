@@ -1,0 +1,63 @@
+{
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "damping": 0.995,
+  "randomFlags": 0,
+  "useAlphaFade": true,
+  "useScaleFade": true,
+  "endScaleDefault": [
+    1.2,
+    1.2,
+    1.2
+  ],
+  "isActive": true,
+  "isEmitting": true,
+  "isNormalize": false,
+  "useForceField": false,
+  "blendMode": 2,
+  "billboard": true,
+  "texturePath": "PixelArtAlley/steam.png",
+  "type": 0,
+  "radius": 0.25,
+  "particleCount": 1,
+  "frequency": 0.1,
+  "scaleRangeX": [
+    0.35,
+    0.5
+  ],
+  "scaleRangeY": [
+    0.35,
+    0.5
+  ],
+  "velRangeX": [
+    -0.004,
+    0.003
+  ],
+  "velRangeY": [
+    0.01,
+    0.018
+  ],
+  "velRangeZ": [
+    -0.003,
+    0.003
+  ],
+  "lifeTimeRange": [
+    1.6,
+    2.6
+  ],
+  "startColor": [
+    0.6,
+    0.62,
+    0.75,
+    1.0
+  ],
+  "endColor": [
+    0.6,
+    0.62,
+    0.75,
+    1.0
+  ]
+}

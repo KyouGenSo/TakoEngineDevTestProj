@@ -1,0 +1,72 @@
+{
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "damping": 1.0,
+  "randomFlags": 0,
+  "useAlphaFade": false,
+  "useScaleFade": false,
+  "endScaleDefault": [
+    0,
+    0,
+    0
+  ],
+  "isActive": true,
+  "isEmitting": true,
+  "isNormalize": false,
+  "useForceField": false,
+  "blendMode": 2,
+  "billboard": true,
+  "texturePath": "EngineResources/Texture/white.dds",
+  "type": 1,
+  "boxSize": [
+    4.4,
+    0.02,
+    11.0
+  ],
+  "boxRotation": [
+    0,
+    0,
+    0
+  ],
+  "particleCount": 2,
+  "frequency": 0.03,
+  "scaleRangeX": [
+    0.03,
+    0.05
+  ],
+  "scaleRangeY": [
+    0.02,
+    0.04
+  ],
+  "velRangeX": [
+    -0.01,
+    0.01
+  ],
+  "velRangeY": [
+    0.012,
+    0.025
+  ],
+  "velRangeZ": [
+    -0.01,
+    0.01
+  ],
+  "lifeTimeRange": [
+    0.08,
+    0.18
+  ],
+  "startColor": [
+    0.45,
+    0.5,
+    0.62,
+    1.0
+  ],
+  "endColor": [
+    0.45,
+    0.5,
+    0.62,
+    1.0
+  ]
+}

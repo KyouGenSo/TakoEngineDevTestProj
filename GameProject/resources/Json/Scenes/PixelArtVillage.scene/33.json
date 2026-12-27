@@ -1,0 +1,27 @@
+{
+  "id": 33,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Houses",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {}
+}

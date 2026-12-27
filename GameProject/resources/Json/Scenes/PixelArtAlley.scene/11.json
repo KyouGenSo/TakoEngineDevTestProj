@@ -1,0 +1,49 @@
+{
+  "id": 11,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Puddles",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Water": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtAlley/puddle_water.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.04,
+              0.05,
+              0.085,
+              1.0
+            ],
+            "roughness": 0.16
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    }
+  }
+}

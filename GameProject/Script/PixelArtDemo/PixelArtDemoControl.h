@@ -7,7 +7,7 @@
 #include <vector>
 
 /// <summary>
-/// PixelArtDemo シーンの進行役。WASD と右ドラッグで歩き回り、1 キーでふつうの描画、2 キーでピクセルアートにする。
+/// PixelArtDemo・PixelArtAlley・PixelArtVillage シーンの進行役。WASD と右ドラッグで歩き回り、E・Q キーで上下に動く。1 キーでふつうの描画、2 キーでピクセルアートにする。
 /// 3〜5 キーで視点を替え、T キーでカメラを自動でゆっくり横へ往復させる（ドットのちらつきを見るため）
 /// </summary>
 TCLASS()
@@ -32,7 +32,7 @@ private: //メンバー変数
     Tako::ActorRef              camera_;
     TPROPERTY(Edit, Required, ActorWith = "PixelArtComponent", Tooltip = "1・2 キーで切り替える Pixel Art の Actor")
     Tako::ActorRef              pixelArt_;
-    TPROPERTY(Edit, Tooltip = "左右に動かす木箱")
+    TPROPERTY(Edit, Tooltip = "左右に動かす木箱（無ければ空のまま）")
     Tako::ActorRef              crate_;
     TPROPERTY(Edit, Tooltip = "3〜5 キーの視点。カメラを、この Actor の位置と向きへ動かす")
     std::vector<Tako::ActorRef> viewpoints_;

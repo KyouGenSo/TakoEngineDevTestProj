@@ -1,0 +1,63 @@
+{
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "damping": 1.0,
+  "randomFlags": 0,
+  "useAlphaFade": true,
+  "useScaleFade": true,
+  "endScaleDefault": [
+    1.8,
+    1.8,
+    1.8
+  ],
+  "isActive": true,
+  "isEmitting": true,
+  "isNormalize": false,
+  "useForceField": false,
+  "blendMode": 2,
+  "billboard": true,
+  "texturePath": "PixelArtVillage/smoke.png",
+  "type": 0,
+  "radius": 0.12,
+  "particleCount": 1,
+  "frequency": 0.16,
+  "scaleRangeX": [
+    0.4,
+    0.55
+  ],
+  "scaleRangeY": [
+    0.4,
+    0.55
+  ],
+  "velRangeX": [
+    0.002,
+    0.007
+  ],
+  "velRangeY": [
+    0.012,
+    0.018
+  ],
+  "velRangeZ": [
+    -0.002,
+    0.002
+  ],
+  "lifeTimeRange": [
+    3.0,
+    4.5
+  ],
+  "startColor": [
+    0.5,
+    0.53,
+    0.62,
+    1.0
+  ],
+  "endColor": [
+    0.5,
+    0.53,
+    0.62,
+    1.0
+  ]
+}

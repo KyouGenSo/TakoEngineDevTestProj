@@ -1,0 +1,47 @@
+{
+  "id": 79,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Torii Light",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        -0.66323,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0,
+        0.2,
+        -1.6
+      ]
+    }
+  },
+  "components": {
+    "LightComponent": {
+      "type": "LightComponent",
+      "order": 0,
+      "properties": {
+        "type": "Spot",
+        "color": [
+          1.0,
+          0.75,
+          0.55,
+          1.0
+        ],
+        "intensity": 4.0,
+        "range": 9.0,
+        "decay": 1.0,
+        "castShadow": false,
+        "spotAngle": 0.95
+      }
+    }
+  },
+  "parent": 77
+}

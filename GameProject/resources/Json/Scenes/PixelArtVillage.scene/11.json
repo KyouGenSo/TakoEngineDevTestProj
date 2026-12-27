@@ -1,0 +1,91 @@
+{
+  "id": 11,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Ice",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Ice": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtVillage/ice_ice.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.2,
+              0.34,
+              0.48,
+              1.0
+            ],
+            "roughness": 0.14
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Crack": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtVillage/ice_crack.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.62,
+              0.76,
+              0.88,
+              1.0
+            ],
+            "roughness": 0.5
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Trace": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtVillage/ice_trace.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.42,
+              0.56,
+              0.7,
+              1.0
+            ],
+            "roughness": 0.5
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    }
+  }
+}

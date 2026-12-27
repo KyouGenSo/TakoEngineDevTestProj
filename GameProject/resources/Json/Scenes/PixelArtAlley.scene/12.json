@@ -1,0 +1,160 @@
+{
+  "id": 12,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Skyline",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Near": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtAlley/skyline_near.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.07,
+              0.07,
+              0.12,
+              1.0
+            ],
+            "roughness": 1.0,
+            "emissiveColor": [
+              0.06,
+              0.04,
+              0.09
+            ],
+            "emissiveIntensity": 0.35
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Window": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtAlley/skyline_window.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "emissiveColor": [
+              1.0,
+              0.7,
+              0.35
+            ],
+            "emissiveIntensity": 0.75
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Cool": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtAlley/skyline_cool.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "emissiveColor": [
+              0.55,
+              0.8,
+              1.0
+            ],
+            "emissiveIntensity": 0.6
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Beacon": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtAlley/skyline_beacon.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "emissiveColor": [
+              1.0,
+              0.1,
+              0.05
+            ],
+            "emissiveIntensity": 3.0
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Far": {
+      "type": "MeshComponent",
+      "order": 4,
+      "properties": {
+        "model": "PixelArtAlley/skyline_far.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.1,
+              0.09,
+              0.16,
+              1.0
+            ],
+            "roughness": 1.0,
+            "emissiveColor": [
+              0.1,
+              0.06,
+              0.13
+            ],
+            "emissiveIntensity": 0.35
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    }
+  }
+}

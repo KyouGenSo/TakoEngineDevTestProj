@@ -15,7 +15,13 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="Script\PixelArtDemo\Flicker.cpp">
+      <Filter>Script\PixelArtDemo</Filter>
+    </ClCompile>
     <ClCompile Include="Script\PixelArtDemo\PixelArtDemoControl.cpp">
+      <Filter>Script\PixelArtDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="Script\PixelArtDemo\Sway.cpp">
       <Filter>Script\PixelArtDemo</Filter>
     </ClCompile>
     <ClCompile Include="Script\Sample\Spinner.cpp">
@@ -24,7 +30,13 @@
     <ClCompile Include="$(IntDir)TakoReflection.gen.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Script\PixelArtDemo\Flicker.h">
+      <Filter>Script\PixelArtDemo</Filter>
+    </ClInclude>
     <ClInclude Include="Script\PixelArtDemo\PixelArtDemoControl.h">
+      <Filter>Script\PixelArtDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\PixelArtDemo\Sway.h">
       <Filter>Script\PixelArtDemo</Filter>
     </ClInclude>
     <ClInclude Include="Script\Sample\Spinner.h">

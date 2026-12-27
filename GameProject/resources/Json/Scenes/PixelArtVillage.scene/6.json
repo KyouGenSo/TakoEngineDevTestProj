@@ -1,0 +1,27 @@
+{
+  "id": 6,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "View 5 Overview",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.43633,
+        -0.75049,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        19.0,
+        14.0,
+        -19.0
+      ]
+    }
+  },
+  "components": {}
+}
