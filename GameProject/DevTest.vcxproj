@@ -52,11 +52,41 @@
     <Import Project="..\Engine\TakoEngine\build\TakoEngineGame.props" Condition="exists('$(MSBuildProjectDirectory)\..\Engine\TakoEngine\build\TakoEngineGame.props')" />
   </ImportGroup>
   <PropertyGroup Label="UserMacros" />
+  <!-- Epic の SDK と Client Secret は git に無いので、そろっているときだけ、EOS の部屋を使えるようにする -->
+  <PropertyGroup Condition="exists('..\ThirdParty\EOS\Include\eos_sdk.h') and exists('Source\Eos\EosSecret.h')">
+    <UseEos>true</UseEos>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(UseEos)'=='true'">
+    <ClCompile>
+      <PreprocessorDefinitions>USE_EOS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\ThirdParty\EOS\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <AdditionalLibraryDirectories>..\ThirdParty\EOS\Lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <DelayLoadDLLs>EOSSDK-Win64-Shipping.dll;%(DelayLoadDLLs)</DelayLoadDLLs>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup Condition="'$(UseEos)'=='true' and '$(Configuration)'=='Release'">
+    <CopyFileToFolders Include="..\ThirdParty\EOS\Bin\EOSSDK-Win64-Shipping.dll">
+      <DestinationFolders>$(OutDir)</DestinationFolders>
+    </CopyFileToFolders>
+  </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Script\Sample\Spinner.cpp" />
+    <ClCompile Include="Script\NetworkDemo\NetworkBall.cpp" />
+    <ClCompile Include="Script\NetworkDemo\NetworkDemoGame.cpp" />
+    <ClCompile Include="Script\NetworkDemo\NetworkPlayer.cpp" />
+    <ClCompile Include="Source\Eos\EosTransport.cpp">
+      <ExcludedFromBuild Condition="'$(UseEos)'!='true'">true</ExcludedFromBuild>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Script\Sample\Spinner.h" />
+    <ClInclude Include="Script\NetworkDemo\NetworkBall.h" />
+    <ClInclude Include="Script\NetworkDemo\NetworkDemoGame.h" />
+    <ClInclude Include="Script\NetworkDemo\NetworkPlayer.h" />
+    <ClInclude Include="Source\Eos\EosConfig.h" />
+    <ClInclude Include="Source\Eos\EosTransport.h" />
   </ItemGroup>
   <!-- エンジンが無い（clone した直後など）と設定ファイルを読めないので、ビルドの最初に、やることを伝えて止める。
        Visual Studio が裏で行う設計時ビルドでは出さない（プロジェクトを開いただけでエラーが並ばないように） -->

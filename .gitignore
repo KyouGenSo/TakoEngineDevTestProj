@@ -9,3 +9,7 @@ Engine/
 # ビルドがエンジンから写す物と、エディタの個人の配置
 GameProject/EngineResources/
 GameProject/imgui.ini
+
+# Epic Online Services の SDK（規約により公開しない）と、Client Secret
+ThirdParty/
+GameProject/Source/Eos/EosSecret.h

@@ -1,0 +1,148 @@
+{
+  "elements": [
+    {
+      "anchorMax": [
+        1,
+        0
+      ],
+      "anchorMin": [
+        0,
+        0
+      ],
+      "color": [
+        0,
+        0,
+        0,
+        0.75
+      ],
+      "name": "NoteBack",
+      "pivot": [
+        0.5,
+        0
+      ],
+      "position": [
+        0,
+        0
+      ],
+      "size": [
+        0,
+        72
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        1,
+        0
+      ],
+      "anchorMin": [
+        0,
+        0
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Note",
+      "pivot": [
+        0.5,
+        0
+      ],
+      "position": [
+        0,
+        0
+      ],
+      "size": [
+        -40,
+        72
+      ],
+      "text": {
+        "align": [
+          0.5,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 22,
+        "string": "H ホスト　J 参加（127.0.0.1）　K 終わり　N シーンの読み直し　L 悪い回線　P 自動操作\nR 部屋を作る　C 部屋番号をコピー　T コピーした番号の部屋に入る　　WASD 歩く　Space 跳ぶ（2 回まで）　E 撃つ　Q 合図",
+        "wrap": true
+      },
+      "texture": ""
+    },
+    {
+      "anchorMax": [
+        1,
+        1
+      ],
+      "anchorMin": [
+        0,
+        1
+      ],
+      "color": [
+        0,
+        0,
+        0,
+        0.75
+      ],
+      "name": "StatusBack",
+      "pivot": [
+        0.5,
+        1
+      ],
+      "position": [
+        0,
+        0
+      ],
+      "size": [
+        0,
+        140
+      ],
+      "texture": "EngineResources/Texture/white.png"
+    },
+    {
+      "anchorMax": [
+        1,
+        1
+      ],
+      "anchorMin": [
+        0,
+        1
+      ],
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "name": "Status",
+      "pivot": [
+        0.5,
+        1
+      ],
+      "position": [
+        0,
+        0
+      ],
+      "size": [
+        -40,
+        140
+      ],
+      "text": {
+        "align": [
+          0.5,
+          0.5
+        ],
+        "outlineWidth": 0.0,
+        "size": 18,
+        "string": "Play すると、つながっている状態がここに出る",
+        "wrap": true
+      },
+      "texture": ""
+    }
+  ],
+  "referenceResolution": [
+    1920.0,
+    1080.0
+  ]
+}

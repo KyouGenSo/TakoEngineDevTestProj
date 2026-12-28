@@ -1,0 +1,94 @@
+{
+  "id": 8,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Crate 2",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "translate": [
+        0.0,
+        0.5,
+        3.0
+      ]
+    }
+  },
+  "components": {
+    "MeshComponent": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "EngineResources/Model/white_cube.gltf",
+        "offset": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "translate": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "renderSettings": {
+          "Values": {
+            "color": [
+              0.95,
+              0.8,
+              0.15,
+              1
+            ]
+          }
+        },
+        "visible": true
+      }
+    },
+    "ColliderComponent": {
+      "type": "ColliderComponent",
+      "order": 1,
+      "properties": {
+        "shape": "Box",
+        "isTrigger": false,
+        "size": [
+          3.0,
+          3.0,
+          3.0
+        ]
+      }
+    },
+    "RigidbodyComponent": {
+      "type": "RigidbodyComponent",
+      "order": 2,
+      "properties": {
+        "type": "Dynamic",
+        "mass": 5.0
+      }
+    },
+    "NetworkObjectComponent": {
+      "type": "NetworkObjectComponent",
+      "order": 3,
+      "properties": {}
+    },
+    "NetworkTransformComponent": {
+      "type": "NetworkTransformComponent",
+      "order": 4,
+      "properties": {}
+    }
+  }
+}

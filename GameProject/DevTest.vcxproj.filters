@@ -4,22 +4,55 @@
     <Filter Include="Script">
       <UniqueIdentifier>{5b0a3c1e-6f1d-4a57-9c35-0c9f0f6a9d01}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Script\NetworkDemo">
+      <UniqueIdentifier>{9845ea66-7990-4a46-8f5e-73fcc4d6c2a0}</UniqueIdentifier>
+    </Filter>
     <Filter Include="Script\Sample">
       <UniqueIdentifier>{5b0a3c1e-6f1d-4a57-9c35-0c9f0f6a9d02}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source">
       <UniqueIdentifier>{5b0a3c1e-6f1d-4a57-9c35-0c9f0f6a9d03}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Source\Eos">
+      <UniqueIdentifier>{c1f6e0a4-52d7-4a0b-8a55-3f0f6b1f7e21}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="Script\NetworkDemo\NetworkBall.cpp">
+      <Filter>Script\NetworkDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="Script\NetworkDemo\NetworkDemoGame.cpp">
+      <Filter>Script\NetworkDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="Script\NetworkDemo\NetworkPlayer.cpp">
+      <Filter>Script\NetworkDemo</Filter>
+    </ClCompile>
     <ClCompile Include="Script\Sample\Spinner.cpp">
       <Filter>Script\Sample</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Eos\EosTransport.cpp">
+      <Filter>Source\Eos</Filter>
     </ClCompile>
     <ClCompile Include="$(IntDir)TakoReflection.gen.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Script\NetworkDemo\NetworkBall.h">
+      <Filter>Script\NetworkDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\NetworkDemo\NetworkDemoGame.h">
+      <Filter>Script\NetworkDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\NetworkDemo\NetworkPlayer.h">
+      <Filter>Script\NetworkDemo</Filter>
+    </ClInclude>
     <ClInclude Include="Script\Sample\Spinner.h">
       <Filter>Script\Sample</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Eos\EosConfig.h">
+      <Filter>Source\Eos</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Eos\EosTransport.h">
+      <Filter>Source\Eos</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

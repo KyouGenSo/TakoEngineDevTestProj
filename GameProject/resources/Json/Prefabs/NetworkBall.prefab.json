@@ -1,0 +1,101 @@
+{
+  "actors": [
+    {
+      "id": 1,
+      "type": "Actor",
+      "properties": {
+        "active": true,
+        "name": "NetworkBall",
+        "tags": [],
+        "transform": {
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.3,
+            0.3,
+            0.3
+          ],
+          "translate": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "components": {
+        "MeshComponent": {
+          "type": "MeshComponent",
+          "order": 0,
+          "properties": {
+            "model": "EngineResources/Model/sphere.gltf",
+            "offset": {
+              "rotate": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translate": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "renderSettings": {
+              "Values": {
+                "color": [
+                  1,
+                  0.5,
+                  0.1,
+                  1
+                ]
+              }
+            },
+            "visible": true
+          }
+        },
+        "ColliderComponent": {
+          "type": "ColliderComponent",
+          "order": 1,
+          "properties": {
+            "shape": "Sphere",
+            "isTrigger": false,
+            "radius": 1.0
+          }
+        },
+        "RigidbodyComponent": {
+          "type": "RigidbodyComponent",
+          "order": 2,
+          "properties": {
+            "type": "Dynamic",
+            "mass": 0.5
+          }
+        },
+        "NetworkObjectComponent": {
+          "type": "NetworkObjectComponent",
+          "order": 3,
+          "properties": {}
+        },
+        "NetworkTransformComponent": {
+          "type": "NetworkTransformComponent",
+          "order": 4,
+          "properties": {}
+        },
+        "NetworkBall": {
+          "type": "ScriptComponent",
+          "order": 5,
+          "properties": {
+            "script": "NetworkBall"
+          }
+        }
+      }
+    }
+  ]
+}
