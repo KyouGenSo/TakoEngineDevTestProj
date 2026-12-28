@@ -1,0 +1,29 @@
+{
+  "Effects": [
+    {
+      "Name": "Bloom",
+      "Param": {
+        "intensity": 0.9,
+        "scatter": 0.75,
+        "threshold": 0.95,
+        "tint": [
+          1.0,
+          0.93,
+          0.86
+        ]
+      }
+    },
+    {
+      "Name": "Vignette",
+      "Param": {
+        "power": 0.18,
+        "range": 20.0,
+        "color": [
+          0.03,
+          0.02,
+          0.06
+        ]
+      }
+    }
+  ]
+}

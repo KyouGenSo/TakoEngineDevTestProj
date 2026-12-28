@@ -1,0 +1,18 @@
+{
+  "Shader": "PBR",
+  "Values": {
+    "roughness": 1.0,
+    "color": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "enableLighting": 0
+  },
+  "Textures": {},
+  "Blend": "Add",
+  "Cull": "None",
+  "DepthWrite": false,
+  "Queue": 3100
+}

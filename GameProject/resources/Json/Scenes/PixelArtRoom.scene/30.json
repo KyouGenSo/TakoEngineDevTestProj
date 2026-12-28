@@ -1,0 +1,135 @@
+{
+  "id": 30,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Speaker L",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.20944,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0.52,
+        0.74,
+        1.62
+      ]
+    }
+  },
+  "components": {
+    "Wood": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtRoom/speaker_wood.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.72,
+              0.6,
+              0.58,
+              1.0
+            ],
+            "roughness": 0.5,
+            "uvTransform": [
+              0,
+              1.5625,
+              0,
+              0,
+              3.125,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gTexture": "PixelArtRoom/wood.png"
+          }
+        },
+        "visible": true
+      }
+    },
+    "Dark": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtRoom/speaker_dark.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.08,
+              0.08,
+              0.11,
+              1.0
+            ],
+            "roughness": 0.6
+          }
+        },
+        "visible": true
+      }
+    },
+    "Cone": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtRoom/speaker_cone.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.22,
+              0.22,
+              0.27,
+              1.0
+            ],
+            "roughness": 0.5
+          }
+        },
+        "visible": true
+      }
+    },
+    "Led": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtRoom/speaker_led.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "emissiveColor": [
+              0.3,
+              1.0,
+              0.5
+            ],
+            "emissiveIntensity": 1.5
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 21
+}

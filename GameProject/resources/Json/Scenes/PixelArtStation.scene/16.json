@@ -1,0 +1,50 @@
+{
+  "id": 16,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Wet Sand",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Wet": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtStation/wet_sand_wet.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.42,
+              0.31,
+              0.27,
+              1.0
+            ],
+            "roughness": 0.18
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 10
+}

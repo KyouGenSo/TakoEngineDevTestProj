@@ -1,0 +1,129 @@
+{
+  "id": 76,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Book Pile",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.69813,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0.42,
+        0.012,
+        0.02
+      ]
+    }
+  },
+  "components": {
+    "BookB": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtRoom/book_pile_book_b.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.16,
+              0.27,
+              0.36,
+              1.0
+            ],
+            "roughness": 0.8
+          }
+        },
+        "visible": true
+      }
+    },
+    "Paper": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtRoom/book_pile_paper.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.86,
+              0.8,
+              0.68,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "BookF": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtRoom/book_pile_book_f.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.35,
+              0.2,
+              0.33,
+              1.0
+            ],
+            "roughness": 0.8
+          }
+        },
+        "visible": true
+      }
+    },
+    "BookA": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtRoom/book_pile_book_a.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.5,
+              0.16,
+              0.14,
+              1.0
+            ],
+            "roughness": 0.8
+          }
+        },
+        "visible": true
+      }
+    },
+    "BookE": {
+      "type": "MeshComponent",
+      "order": 4,
+      "properties": {
+        "model": "PixelArtRoom/book_pile_book_e.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.72,
+              0.63,
+              0.5,
+              1.0
+            ],
+            "roughness": 0.8
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 67
+}

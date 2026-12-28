@@ -1,0 +1,83 @@
+{
+  "id": 24,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Head",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        -2.0944,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0,
+        0.68,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Body": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtEngawa/fan_head_body.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.45,
+              0.68,
+              0.68,
+              1.0
+            ],
+            "roughness": 0.35
+          }
+        },
+        "visible": true
+      }
+    },
+    "Steel": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtEngawa/fan_head_steel.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.66,
+              0.68,
+              0.7,
+              1.0
+            ],
+            "roughness": 0.3,
+            "metallic": 0.5
+          }
+        },
+        "visible": true
+      }
+    },
+    "Bob": {
+      "type": "ScriptComponent",
+      "order": 2,
+      "properties": {
+        "script": "Bob",
+        "turn": [
+          0.0,
+          0.55,
+          0.0
+        ],
+        "period": 9.0
+      }
+    }
+  },
+  "parent": 23
+}

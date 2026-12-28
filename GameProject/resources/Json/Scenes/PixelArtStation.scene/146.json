@@ -1,0 +1,28 @@
+{
+  "id": 146,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Wing R",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        3.14159,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0,
+        0.03,
+        -0.04
+      ]
+    }
+  },
+  "components": {},
+  "parent": 143
+}

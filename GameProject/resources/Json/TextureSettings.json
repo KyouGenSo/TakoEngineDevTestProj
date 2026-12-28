@@ -1,3 +1,10 @@
 {
-    "Textures": {}
+    "Textures": {
+        "PixelArtEngawa/ripples.png": {
+            "sRGB": false
+        },
+        "PixelArtStation/waves.png": {
+            "sRGB": false
+        }
+    }
 }

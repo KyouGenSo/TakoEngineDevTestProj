@@ -1,0 +1,72 @@
+{
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "damping": 1.0,
+  "randomFlags": 0,
+  "useAlphaFade": false,
+  "useScaleFade": false,
+  "endScaleDefault": [
+    0,
+    0,
+    0
+  ],
+  "isActive": true,
+  "isEmitting": true,
+  "isNormalize": false,
+  "useForceField": false,
+  "blendMode": 0,
+  "billboard": true,
+  "texturePath": "PixelArtCafe/dust.png",
+  "type": 1,
+  "boxSize": [
+    6.4,
+    2.4,
+    5.4
+  ],
+  "boxRotation": [
+    0,
+    0,
+    0
+  ],
+  "particleCount": 2,
+  "frequency": 0.12,
+  "scaleRangeX": [
+    0.008,
+    0.015
+  ],
+  "scaleRangeY": [
+    0.008,
+    0.015
+  ],
+  "velRangeX": [
+    -0.0006,
+    0.001
+  ],
+  "velRangeY": [
+    -0.0007,
+    0.0006
+  ],
+  "velRangeZ": [
+    -0.0008,
+    0.0006
+  ],
+  "lifeTimeRange": [
+    6.0,
+    10.0
+  ],
+  "startColor": [
+    1.0,
+    0.85,
+    0.55,
+    1.0
+  ],
+  "endColor": [
+    1.0,
+    0.85,
+    0.55,
+    1.0
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": 46,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Notice Board",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        6.7,
+        1.85,
+        -1.36
+      ]
+    }
+  },
+  "components": {
+    "Post": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtStation/notice_post.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.3,
+              0.2,
+              0.17,
+              1.0
+            ],
+            "roughness": 0.8
+          }
+        },
+        "visible": true
+      }
+    },
+    "Cork": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtStation/notice_cork.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.6,
+              0.45,
+              0.3,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Timetable": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtStation/notice_timetable.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.95,
+            "uvTransform": [
+              2.0,
+              0,
+              0,
+              0,
+              0,
+              1.4705882352941175,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -0.04,
+              1.17647,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gTexture": "PixelArtStation/timetable.png"
+          }
+        },
+        "visible": true
+      }
+    },
+    "Poster": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtStation/notice_poster.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.95,
+            "uvTransform": [
+              2.272727272727273,
+              0,
+              0,
+              0,
+              0,
+              1.6129032258064517,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1.13636,
+              1.25806,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gTexture": "PixelArtStation/poster.png"
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 25
+}

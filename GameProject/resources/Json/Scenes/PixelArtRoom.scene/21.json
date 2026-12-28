@@ -1,0 +1,130 @@
+{
+  "id": 21,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Desk",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Wood": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtRoom/desk_wood.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.55,
+            "uvTransform": [
+              0,
+              1.5625,
+              0,
+              0,
+              3.125,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gTexture": "PixelArtRoom/wood.png"
+          }
+        },
+        "visible": true
+      }
+    },
+    "Leg": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtRoom/desk_leg.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.13,
+              0.12,
+              0.14,
+              1.0
+            ],
+            "roughness": 0.5
+          }
+        },
+        "visible": true
+      }
+    },
+    "Drawer": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtRoom/desk_drawer.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.42,
+              0.28,
+              0.18,
+              1.0
+            ],
+            "roughness": 0.55
+          }
+        },
+        "visible": true
+      }
+    },
+    "Brass": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtRoom/desk_brass.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.75,
+              0.55,
+              0.25,
+              1.0
+            ],
+            "roughness": 0.35,
+            "metallic": 0.6
+          }
+        },
+        "visible": true
+      }
+    }
+  }
+}

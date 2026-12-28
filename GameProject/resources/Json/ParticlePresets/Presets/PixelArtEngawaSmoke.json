@@ -1,0 +1,66 @@
+{
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "damping": 1.0,
+  "randomFlags": 0,
+  "useAlphaFade": true,
+  "useScaleFade": true,
+  "endScaleDefault": [
+    0.16,
+    0.16,
+    0.16
+  ],
+  "isActive": true,
+  "isEmitting": true,
+  "isNormalize": false,
+  "useForceField": false,
+  "blendMode": 2,
+  "billboard": true,
+  "texturePath": "PixelArtEngawa/smoke.png",
+  "type": 0,
+  "radius": 0.012,
+  "particleCount": 1,
+  "frequency": 0.12,
+  "scaleRangeX": [
+    0.02,
+    0.03
+  ],
+  "scaleRangeY": [
+    0.02,
+    0.03
+  ],
+  "velRangeX": [
+    -0.0006,
+    0.0003
+  ],
+  "velRangeY": [
+    0.0022,
+    0.0032
+  ],
+  "velRangeZ": [
+    -0.0008,
+    -0.0002
+  ],
+  "lifeTimeRange": [
+    2.6,
+    3.8
+  ],
+  "useCurlNoise": true,
+  "noiseScale": 2.2,
+  "noiseStrength": 5e-05,
+  "startColor": [
+    0.8,
+    0.82,
+    0.95,
+    1.0
+  ],
+  "endColor": [
+    0.7,
+    0.75,
+    0.95,
+    1.0
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": 74,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Bin",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        1.18,
+        0,
+        1.36
+      ]
+    }
+  },
+  "components": {
+    "Metal": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtRoom/bin_metal.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.3,
+              0.34,
+              0.36,
+              1.0
+            ],
+            "roughness": 0.5
+          }
+        },
+        "visible": true
+      }
+    },
+    "Paper": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtRoom/bin_paper.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.86,
+              0.8,
+              0.68,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 67
+}

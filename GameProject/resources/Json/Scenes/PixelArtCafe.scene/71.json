@@ -1,0 +1,95 @@
+{
+  "id": 71,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "A Sign",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        -0.24435,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        1.95,
+        0,
+        1.0
+      ]
+    }
+  },
+  "components": {
+    "Wood": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtCafe/a_sign_wood.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.55,
+              0.38,
+              0.24,
+              1.0
+            ],
+            "roughness": 0.6
+          }
+        },
+        "visible": true
+      }
+    },
+    "Art": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtCafe/a_sign_art.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "emissiveColor": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emissiveIntensity": 0.6,
+            "roughness": 0.95,
+            "uvTransform": [
+              2.5,
+              0,
+              0,
+              0,
+              0,
+              1.4705882352941175,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.5,
+              1.17647,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gEmissiveTexture": "PixelArtCafe/sign.png"
+          }
+        },
+        "visible": true
+      }
+    }
+  }
+}

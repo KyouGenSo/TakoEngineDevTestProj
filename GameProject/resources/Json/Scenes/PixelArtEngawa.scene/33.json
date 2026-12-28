@@ -1,0 +1,150 @@
+{
+  "id": 33,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Chest",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        -2.68,
+        0,
+        3.75
+      ]
+    }
+  },
+  "components": {
+    "Wood": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtEngawa/chest_wood.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.32,
+              0.16,
+              0.11,
+              1.0
+            ],
+            "roughness": 0.25
+          }
+        },
+        "visible": true
+      }
+    },
+    "Drawer": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtEngawa/chest_drawer.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.4,
+              0.21,
+              0.14,
+              1.0
+            ],
+            "roughness": 0.3
+          }
+        },
+        "visible": true
+      }
+    },
+    "Iron": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtEngawa/chest_iron.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.16,
+              0.15,
+              0.18,
+              1.0
+            ],
+            "roughness": 0.4,
+            "metallic": 0.4
+          }
+        },
+        "visible": true
+      }
+    },
+    "CatA": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtEngawa/chest_cat_a.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.86,
+              0.82,
+              0.76,
+              1.0
+            ],
+            "roughness": 0.3
+          }
+        },
+        "visible": true
+      }
+    },
+    "Red": {
+      "type": "MeshComponent",
+      "order": 4,
+      "properties": {
+        "model": "PixelArtEngawa/chest_red.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.76,
+              0.2,
+              0.17,
+              1.0
+            ],
+            "roughness": 0.45
+          }
+        },
+        "visible": true
+      }
+    },
+    "Blue": {
+      "type": "MeshComponent",
+      "order": 5,
+      "properties": {
+        "model": "PixelArtEngawa/chest_blue.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.24,
+              0.34,
+              0.5,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 16
+}

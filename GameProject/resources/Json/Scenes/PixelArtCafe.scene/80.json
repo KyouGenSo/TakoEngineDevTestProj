@@ -1,0 +1,109 @@
+{
+  "id": 80,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Pot 2",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        1.39626,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        -0.12,
+        0.29,
+        -0.28
+      ]
+    }
+  },
+  "components": {
+    "Pot": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtCafe/cactus_pot.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.88,
+              0.83,
+              0.74,
+              1.0
+            ],
+            "roughness": 0.5
+          }
+        },
+        "visible": true
+      }
+    },
+    "Soil": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtCafe/cactus_soil.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.2,
+              0.13,
+              0.1,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Leaf": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtCafe/cactus_leaf.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.33,
+              0.5,
+              0.38,
+              1.0
+            ],
+            "roughness": 0.6
+          }
+        },
+        "visible": true
+      }
+    },
+    "Flower": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtCafe/cactus_flower.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.92,
+              0.4,
+              0.45,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 78
+}

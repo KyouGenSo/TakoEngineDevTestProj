@@ -1,0 +1,116 @@
+{
+  "id": 153,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Sail Boat",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.34907,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        88,
+        -4.1,
+        120
+      ]
+    }
+  },
+  "components": {
+    "Hull": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtStation/sail_boat_hull.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.86,
+              0.82,
+              0.77,
+              1.0
+            ],
+            "roughness": 0.6
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Mast": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtStation/sail_boat_mast.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.3,
+              0.2,
+              0.17,
+              1.0
+            ],
+            "roughness": 0.8
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Sail": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtStation/sail_boat_sail.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.96,
+              0.84,
+              0.72,
+              1.0
+            ],
+            "roughness": 0.95,
+            "emissiveColor": [
+              0.9,
+              0.5,
+              0.35
+            ],
+            "emissiveIntensity": 0.25
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Bob": {
+      "type": "ScriptComponent",
+      "order": 3,
+      "properties": {
+        "script": "Bob",
+        "move": [
+          0.0,
+          0.12,
+          0.0
+        ],
+        "turn": [
+          0.0,
+          0.0,
+          0.03
+        ],
+        "period": 5.5
+      }
+    }
+  },
+  "parent": 68
+}

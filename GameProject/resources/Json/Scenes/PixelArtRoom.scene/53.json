@@ -1,0 +1,97 @@
+{
+  "id": 53,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Paper Lamp",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        -0.09,
+        0.45,
+        0.02
+      ]
+    }
+  },
+  "components": {
+    "Wood": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtRoom/paper_lamp_wood.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.3,
+              0.19,
+              0.12,
+              1.0
+            ],
+            "roughness": 0.95
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Glow": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtRoom/paper_lamp_glow.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "emissiveColor": [
+              1.0,
+              0.62,
+              0.28
+            ],
+            "emissiveIntensity": 1.6
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Rib": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtRoom/paper_lamp_rib.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.55,
+              0.32,
+              0.16,
+              1.0
+            ],
+            "roughness": 0.95
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 52
+}

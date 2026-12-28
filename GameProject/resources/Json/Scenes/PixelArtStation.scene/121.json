@@ -1,0 +1,106 @@
+{
+  "id": 121,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Gull 1",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.5708,
+        0.0
+      ],
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ],
+      "translate": [
+        2.7015,
+        0.0,
+        4.2074
+      ]
+    }
+  },
+  "components": {
+    "White": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtStation/gull_white.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.92,
+              0.86,
+              0.82,
+              1.0
+            ],
+            "roughness": 0.95
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Beak": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtStation/gull_beak.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.92,
+              0.6,
+              0.18,
+              1.0
+            ],
+            "roughness": 0.95
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Gray": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtStation/gull_gray.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.5,
+              0.48,
+              0.55,
+              1.0
+            ],
+            "roughness": 0.95
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Bob": {
+      "type": "ScriptComponent",
+      "order": 3,
+      "properties": {
+        "script": "Bob",
+        "move": [
+          0.0,
+          0.35,
+          0.0
+        ],
+        "period": 5.0,
+        "phase": 0.0
+      }
+    }
+  },
+  "parent": 120
+}

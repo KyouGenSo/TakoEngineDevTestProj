@@ -1,0 +1,46 @@
+{
+  "id": 54,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Paper Lamp Light",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        -0.09,
+        0.68,
+        0.02
+      ]
+    }
+  },
+  "components": {
+    "LightComponent": {
+      "type": "LightComponent",
+      "order": 0,
+      "properties": {
+        "type": "Point",
+        "color": [
+          1.0,
+          0.6,
+          0.27,
+          1.0
+        ],
+        "intensity": 2.6,
+        "range": 5.5,
+        "decay": 1.2,
+        "castShadow": true
+      }
+    }
+  },
+  "parent": 52
+}

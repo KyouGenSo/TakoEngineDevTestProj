@@ -1,0 +1,81 @@
+{
+  "id": 82,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Grass 7",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        1.49547,
+        0.0
+      ],
+      "scale": [
+        1.052507620667593,
+        1.052507620667593,
+        1.052507620667593
+      ],
+      "translate": [
+        -1.5,
+        0,
+        -3.4
+      ]
+    }
+  },
+  "components": {
+    "LeafDark": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtEngawa/grass_leaf_dark.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.14,
+              0.27,
+              0.18,
+              1.0
+            ],
+            "roughness": 0.8
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Leaf": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtEngawa/grass_leaf.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.24,
+              0.39,
+              0.2,
+              1.0
+            ],
+            "roughness": 0.8
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Sway": {
+      "type": "ScriptComponent",
+      "order": 2,
+      "properties": {
+        "script": "Sway",
+        "angle": 0.04,
+        "period": 3.0,
+        "phase": 0.11
+      }
+    }
+  },
+  "parent": 49
+}

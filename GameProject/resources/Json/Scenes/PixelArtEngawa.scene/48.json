@@ -1,0 +1,110 @@
+{
+  "id": 48,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Blind 2",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.25,
+        1.25,
+        1.25
+      ],
+      "translate": [
+        3.45,
+        2.26,
+        -0.06
+      ]
+    }
+  },
+  "components": {
+    "Reed": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtEngawa/blind_reed.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.95,
+            "uvTransform": [
+              1.6666666666666667,
+              0,
+              0,
+              0,
+              0,
+              1.6666666666666667,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.5,
+              0.5,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gTexture": "PixelArtEngawa/reed.png"
+          }
+        },
+        "visible": true
+      }
+    },
+    "Roll": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtEngawa/blind_roll.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.6,
+              0.48,
+              0.28,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Tie": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtEngawa/blind_tie.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.45,
+              0.2,
+              0.17,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 34
+}

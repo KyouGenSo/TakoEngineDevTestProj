@@ -1,0 +1,46 @@
+{
+  "id": 2,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Pixel Art",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "PixelArtComponent": {
+      "type": "PixelArtComponent",
+      "order": 0,
+      "properties": {
+        "dotResolution": 512,
+        "colorBands": 32,
+        "outlineStrength": 1.0,
+        "outlineWidth": 1,
+        "outlineColor": [
+          0.05,
+          0.04,
+          0.12,
+          0.55
+        ],
+        "highlightStrength": 1.0,
+        "gridStep": 0.4
+      }
+    }
+  }
+}

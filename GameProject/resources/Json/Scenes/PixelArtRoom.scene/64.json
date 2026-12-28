@@ -1,0 +1,55 @@
+{
+  "id": 64,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Bulbs",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Glow": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtRoom/fairy_bulbs_1_glow.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "emissiveColor": [
+              1.0,
+              0.7,
+              0.34
+            ],
+            "emissiveIntensity": 2.6
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 63
+}

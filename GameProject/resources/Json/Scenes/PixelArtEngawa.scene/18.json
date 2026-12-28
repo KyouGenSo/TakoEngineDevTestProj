@@ -1,0 +1,109 @@
+{
+  "id": 18,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Tea Set",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.17453,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        -0.14,
+        0.345,
+        0.1
+      ]
+    }
+  },
+  "components": {
+    "Tray": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtEngawa/tea_set_tray.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.16,
+              0.1,
+              0.09,
+              1.0
+            ],
+            "roughness": 0.3
+          }
+        },
+        "visible": true
+      }
+    },
+    "Pot": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtEngawa/tea_set_pot.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.5,
+              0.25,
+              0.17,
+              1.0
+            ],
+            "roughness": 0.5
+          }
+        },
+        "visible": true
+      }
+    },
+    "Cup": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtEngawa/tea_set_cup.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.45,
+              0.58,
+              0.56,
+              1.0
+            ],
+            "roughness": 0.35
+          }
+        },
+        "visible": true
+      }
+    },
+    "Tea": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtEngawa/tea_set_tea.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.5,
+              0.52,
+              0.16,
+              1.0
+            ],
+            "roughness": 0.2
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 17
+}

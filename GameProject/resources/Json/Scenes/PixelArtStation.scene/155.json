@@ -1,0 +1,124 @@
+{
+  "id": 155,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Cloud 2",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        7.0,
+        7.0,
+        7.0
+      ],
+      "translate": [
+        120,
+        10,
+        760
+      ]
+    }
+  },
+  "components": {
+    "Middle": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtStation/cloud_2_middle.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.86,
+              0.5,
+              0.5,
+              1.0
+            ],
+            "roughness": 1.0,
+            "emissiveColor": [
+              0.86,
+              0.5,
+              0.5
+            ],
+            "emissiveIntensity": 0.5
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Top": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtStation/cloud_2_top.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              1.0,
+              0.66,
+              0.52,
+              1.0
+            ],
+            "roughness": 1.0,
+            "emissiveColor": [
+              1.0,
+              0.66,
+              0.52
+            ],
+            "emissiveIntensity": 0.6
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Low": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtStation/cloud_2_low.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.62,
+              0.4,
+              0.52,
+              1.0
+            ],
+            "roughness": 1.0,
+            "emissiveColor": [
+              0.62,
+              0.4,
+              0.52
+            ],
+            "emissiveIntensity": 0.42
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Bob": {
+      "type": "ScriptComponent",
+      "order": 3,
+      "properties": {
+        "script": "Bob",
+        "move": [
+          45.0,
+          0.0,
+          0.0
+        ],
+        "period": 600.0,
+        "phase": 0.35
+      }
+    }
+  },
+  "parent": 68
+}

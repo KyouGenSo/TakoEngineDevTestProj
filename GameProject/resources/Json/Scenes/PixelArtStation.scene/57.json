@@ -1,0 +1,72 @@
+{
+  "id": 57,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Red",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Glow": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtStation/crossing_lamp_glow.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "emissiveColor": [
+              1.0,
+              0.1,
+              0.05
+            ],
+            "emissiveIntensity": 4.0
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "LightComponent": {
+      "type": "LightComponent",
+      "order": 1,
+      "properties": {
+        "type": "Point",
+        "color": [
+          1.0,
+          0.15,
+          0.08,
+          1.0
+        ],
+        "intensity": 1.6,
+        "range": 3.5,
+        "decay": 1.6,
+        "castShadow": false
+      }
+    }
+  },
+  "parent": 56
+}

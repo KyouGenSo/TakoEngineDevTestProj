@@ -1,0 +1,70 @@
+{
+  "id": 42,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Sleeve Moon",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.31416,
+        0.10472,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0.5,
+        0.0,
+        -0.13
+      ]
+    }
+  },
+  "components": {
+    "Art": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtRoom/sleeve_b_art.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.95,
+            "uvTransform": [
+              3.2258064516129035,
+              0,
+              0,
+              0,
+              0,
+              3.2258064516129035,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.5,
+              1.0,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gTexture": "PixelArtRoom/sleeve_moon.png"
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 37
+}

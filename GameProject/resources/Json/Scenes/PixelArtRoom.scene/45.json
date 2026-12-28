@@ -1,0 +1,129 @@
+{
+  "id": 45,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Shelf Plant",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.34907,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0.2,
+        1.95,
+        0.12
+      ]
+    }
+  },
+  "components": {
+    "Pot": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtRoom/pothos_pot.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.78,
+              0.5,
+              0.36,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Soil": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtRoom/pothos_soil.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.12,
+              0.08,
+              0.06,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Stem": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtRoom/pothos_stem.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.28,
+              0.34,
+              0.16,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "LeafDark": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtRoom/pothos_leaf_dark.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.11,
+              0.3,
+              0.2,
+              1.0
+            ],
+            "roughness": 0.7
+          }
+        },
+        "visible": true
+      }
+    },
+    "Leaf": {
+      "type": "MeshComponent",
+      "order": 4,
+      "properties": {
+        "model": "PixelArtRoom/pothos_leaf.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.22,
+              0.44,
+              0.24,
+              1.0
+            ],
+            "roughness": 0.7
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 44
+}

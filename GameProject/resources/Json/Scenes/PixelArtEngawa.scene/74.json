@@ -1,0 +1,141 @@
+{
+  "id": 74,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Bamboo 3",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        1.91986,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        -8.0,
+        0,
+        0.0
+      ]
+    }
+  },
+  "components": {
+    "CulmDark": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtEngawa/bamboo_grove_culm_dark.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.28,
+              0.38,
+              0.22,
+              1.0
+            ],
+            "roughness": 0.6
+          }
+        },
+        "visible": true
+      }
+    },
+    "Joint": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtEngawa/bamboo_grove_joint.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.55,
+              0.58,
+              0.36,
+              1.0
+            ],
+            "roughness": 0.95
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "LeafDark": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtEngawa/bamboo_grove_leaf_dark.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.18,
+              0.31,
+              0.18,
+              1.0
+            ],
+            "roughness": 0.75
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Leaf": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtEngawa/bamboo_grove_leaf.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.32,
+              0.46,
+              0.2,
+              1.0
+            ],
+            "roughness": 0.75
+          }
+        },
+        "visible": true
+      }
+    },
+    "Culm": {
+      "type": "MeshComponent",
+      "order": 4,
+      "properties": {
+        "model": "PixelArtEngawa/bamboo_grove_culm.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.4,
+              0.5,
+              0.26,
+              1.0
+            ],
+            "roughness": 0.55
+          }
+        },
+        "visible": true
+      }
+    },
+    "Sway": {
+      "type": "ScriptComponent",
+      "order": 5,
+      "properties": {
+        "script": "Sway",
+        "angle": 0.012,
+        "period": 5.0,
+        "phase": 0.7
+      }
+    }
+  },
+  "parent": 49
+}

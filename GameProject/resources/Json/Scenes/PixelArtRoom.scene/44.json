@@ -1,0 +1,331 @@
+{
+  "id": 44,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Bookshelf",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        1.5708,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        1.82,
+        0,
+        1.24
+      ]
+    }
+  },
+  "components": {
+    "Wood": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtRoom/shelf_wood.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.72,
+              0.6,
+              0.58,
+              1.0
+            ],
+            "roughness": 0.5,
+            "uvTransform": [
+              0,
+              1.5625,
+              0,
+              0,
+              3.125,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gTexture": "PixelArtRoom/wood.png"
+          }
+        },
+        "visible": true
+      }
+    },
+    "Back": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtRoom/shelf_back.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.24,
+              0.16,
+              0.12,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "BookD": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtRoom/shelf_book_d.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.2,
+              0.34,
+              0.26,
+              1.0
+            ],
+            "roughness": 0.8
+          }
+        },
+        "visible": true
+      }
+    },
+    "BookB": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtRoom/shelf_book_b.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.16,
+              0.27,
+              0.36,
+              1.0
+            ],
+            "roughness": 0.8
+          }
+        },
+        "visible": true
+      }
+    },
+    "Gilt": {
+      "type": "MeshComponent",
+      "order": 4,
+      "properties": {
+        "model": "PixelArtRoom/shelf_gilt.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.75,
+              0.55,
+              0.25,
+              1.0
+            ],
+            "roughness": 0.35,
+            "metallic": 0.6
+          }
+        },
+        "visible": true
+      }
+    },
+    "Paper": {
+      "type": "MeshComponent",
+      "order": 5,
+      "properties": {
+        "model": "PixelArtRoom/shelf_paper.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.86,
+              0.8,
+              0.68,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "BookA": {
+      "type": "MeshComponent",
+      "order": 6,
+      "properties": {
+        "model": "PixelArtRoom/shelf_book_a.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.5,
+              0.16,
+              0.14,
+              1.0
+            ],
+            "roughness": 0.8
+          }
+        },
+        "visible": true
+      }
+    },
+    "BookF": {
+      "type": "MeshComponent",
+      "order": 7,
+      "properties": {
+        "model": "PixelArtRoom/shelf_book_f.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.35,
+              0.2,
+              0.33,
+              1.0
+            ],
+            "roughness": 0.8
+          }
+        },
+        "visible": true
+      }
+    },
+    "BookC": {
+      "type": "MeshComponent",
+      "order": 8,
+      "properties": {
+        "model": "PixelArtRoom/shelf_book_c.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.7,
+              0.5,
+              0.22,
+              1.0
+            ],
+            "roughness": 0.8
+          }
+        },
+        "visible": true
+      }
+    },
+    "BookE": {
+      "type": "MeshComponent",
+      "order": 9,
+      "properties": {
+        "model": "PixelArtRoom/shelf_book_e.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.72,
+              0.63,
+              0.5,
+              1.0
+            ],
+            "roughness": 0.8
+          }
+        },
+        "visible": true
+      }
+    },
+    "Dark": {
+      "type": "MeshComponent",
+      "order": 10,
+      "properties": {
+        "model": "PixelArtRoom/shelf_dark.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.08,
+              0.08,
+              0.11,
+              1.0
+            ],
+            "roughness": 0.6
+          }
+        },
+        "visible": true
+      }
+    },
+    "Metal": {
+      "type": "MeshComponent",
+      "order": 11,
+      "properties": {
+        "model": "PixelArtRoom/shelf_metal.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.5,
+              0.5,
+              0.54,
+              1.0
+            ],
+            "roughness": 0.35,
+            "metallic": 0.5
+          }
+        },
+        "visible": true
+      }
+    },
+    "Globe": {
+      "type": "MeshComponent",
+      "order": 12,
+      "properties": {
+        "model": "PixelArtRoom/shelf_globe.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.25,
+              0.42,
+              0.5,
+              1.0
+            ],
+            "roughness": 0.5
+          }
+        },
+        "visible": true
+      }
+    },
+    "Box": {
+      "type": "MeshComponent",
+      "order": 13,
+      "properties": {
+        "model": "PixelArtRoom/shelf_box.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.55,
+              0.42,
+              0.28,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    }
+  }
+}

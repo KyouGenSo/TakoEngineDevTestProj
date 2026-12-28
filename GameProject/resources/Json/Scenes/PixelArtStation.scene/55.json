@@ -1,0 +1,28 @@
+{
+  "id": 55,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Lamps 1",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        15.75,
+        2.02,
+        0.6
+      ]
+    }
+  },
+  "components": {},
+  "parent": 53
+}

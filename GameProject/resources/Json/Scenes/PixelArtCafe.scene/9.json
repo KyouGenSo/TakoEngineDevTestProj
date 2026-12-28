@@ -1,0 +1,43 @@
+{
+  "id": 9,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Sun",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.71558,
+        2.49582,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "LightComponent": {
+      "type": "LightComponent",
+      "order": 0,
+      "properties": {
+        "type": "Directional",
+        "color": [
+          1.0,
+          0.82,
+          0.55,
+          1.0
+        ],
+        "intensity": 2.9,
+        "shadowDistance": 26.0
+      }
+    }
+  }
+}

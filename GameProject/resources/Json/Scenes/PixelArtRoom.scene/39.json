@@ -1,0 +1,78 @@
+{
+  "id": 39,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Record",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0.24,
+        0.694,
+        0.2
+      ]
+    }
+  },
+  "components": {
+    "Record": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtRoom/record_record.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.3,
+            "uvTransform": [
+              3.3333333333333335,
+              0,
+              0,
+              0,
+              0,
+              3.3333333333333335,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.5,
+              0.5,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gTexture": "PixelArtRoom/record.png"
+          }
+        },
+        "visible": true
+      }
+    },
+    "Spinner": {
+      "type": "ScriptComponent",
+      "order": 1,
+      "properties": {
+        "script": "Spinner",
+        "speed": 3.49
+      }
+    }
+  },
+  "parent": 37
+}

@@ -1,0 +1,46 @@
+{
+  "id": 67,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Inside Light",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0,
+        2.4,
+        -1.9
+      ]
+    }
+  },
+  "components": {
+    "LightComponent": {
+      "type": "LightComponent",
+      "order": 0,
+      "properties": {
+        "type": "Point",
+        "color": [
+          1.0,
+          0.72,
+          0.4,
+          1.0
+        ],
+        "intensity": 2.0,
+        "range": 5.0,
+        "decay": 1.6,
+        "castShadow": false
+      }
+    }
+  },
+  "parent": 66
+}

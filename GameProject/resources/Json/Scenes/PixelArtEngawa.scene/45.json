@@ -1,0 +1,108 @@
+{
+  "id": 45,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Wind Bell 2",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        2.0944,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0.75,
+        2.06,
+        -0.3
+      ]
+    }
+  },
+  "components": {
+    "String": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtEngawa/wind_bell_string.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.75,
+              0.7,
+              0.6,
+              1.0
+            ],
+            "roughness": 0.95
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Glass": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtEngawa/wind_bell_glass.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.62,
+              0.8,
+              0.84,
+              1.0
+            ],
+            "roughness": 0.1,
+            "emissiveColor": [
+              0.4,
+              0.62,
+              0.68
+            ],
+            "emissiveIntensity": 0.5
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Fish": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtEngawa/wind_bell_fish.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.76,
+              0.2,
+              0.17,
+              1.0
+            ],
+            "roughness": 0.45
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Sway": {
+      "type": "ScriptComponent",
+      "order": 3,
+      "properties": {
+        "script": "Sway",
+        "angle": 0.06,
+        "period": 2.6,
+        "phase": 0.7
+      }
+    }
+  },
+  "parent": 34
+}

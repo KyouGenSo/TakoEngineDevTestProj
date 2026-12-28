@@ -1,0 +1,55 @@
+{
+  "id": 19,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Windows",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Glow": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtRoom/twinkle_glow.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "emissiveColor": [
+              1.0,
+              0.75,
+              0.42
+            ],
+            "emissiveIntensity": 0.9
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 18
+}

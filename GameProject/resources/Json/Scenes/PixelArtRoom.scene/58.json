@@ -1,0 +1,90 @@
+{
+  "id": 58,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Poster Wave",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        1.5708,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        2.094,
+        1.62,
+        -0.05
+      ]
+    }
+  },
+  "components": {
+    "Art": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtRoom/poster_wave_art.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.95,
+            "uvTransform": [
+              2.7777777777777777,
+              0,
+              0,
+              0,
+              0,
+              2.0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.5,
+              0.5,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gTexture": "PixelArtRoom/poster_wave.png"
+          }
+        },
+        "visible": true
+      }
+    },
+    "Tape": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtRoom/poster_wave_tape.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.8,
+              0.74,
+              0.55,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 55
+}

@@ -1,0 +1,83 @@
+{
+  "id": 49,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Body",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Fur": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtRoom/cat_fur.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.95,
+            "uvTransform": [
+              6.666666666666667,
+              0,
+              0,
+              0,
+              0,
+              5.0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.5,
+              1.1,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gTexture": "PixelArtRoom/fur.png"
+          }
+        },
+        "visible": true
+      }
+    },
+    "Bob": {
+      "type": "ScriptComponent",
+      "order": 1,
+      "properties": {
+        "script": "Bob",
+        "stretch": [
+          0.012,
+          0.05,
+          0.012
+        ],
+        "period": 3.6
+      }
+    }
+  },
+  "parent": 48
+}

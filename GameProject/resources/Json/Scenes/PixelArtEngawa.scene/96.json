@@ -1,0 +1,36 @@
+{
+  "id": 96,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Firework Blue",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        118,
+        36,
+        -190
+      ]
+    }
+  },
+  "components": {
+    "ParticleSystemComponent": {
+      "type": "ParticleSystemComponent",
+      "order": 0,
+      "properties": {
+        "preset": "PixelArtEngawaFireworkBlue"
+      }
+    }
+  },
+  "parent": 90
+}

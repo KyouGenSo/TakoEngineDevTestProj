@@ -1,0 +1,54 @@
+{
+  "id": 3,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "PixelArtDemoControl",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "PixelArtDemoControl": {
+      "type": "ScriptComponent",
+      "order": 0,
+      "properties": {
+        "script": "PixelArtDemoControl",
+        "camera": {
+          "actor": 1
+        },
+        "pixelArt": {
+          "actor": 2
+        },
+        "viewpoints": [
+          {
+            "actor": 4
+          },
+          {
+            "actor": 5
+          },
+          {
+            "actor": 6
+          }
+        ],
+        "moveSpeed": 1.7,
+        "strafeSpeed": 0.15
+      }
+    }
+  }
+}

@@ -55,12 +55,18 @@
   <ItemGroup>
     <ClCompile Include="Script\PixelArtDemo\Flicker.cpp" />
     <ClCompile Include="Script\PixelArtDemo\PixelArtDemoControl.cpp" />
+    <ClCompile Include="Script\PixelArtDemo\Bob.cpp" />
+    <ClCompile Include="Script\PixelArtDemo\Shuttle.cpp" />
+    <ClCompile Include="Script\PixelArtDemo\UvScroll.cpp" />
     <ClCompile Include="Script\PixelArtDemo\Sway.cpp" />
     <ClCompile Include="Script\Sample\Spinner.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Script\PixelArtDemo\Flicker.h" />
     <ClInclude Include="Script\PixelArtDemo\PixelArtDemoControl.h" />
+    <ClInclude Include="Script\PixelArtDemo\Bob.h" />
+    <ClInclude Include="Script\PixelArtDemo\Shuttle.h" />
+    <ClInclude Include="Script\PixelArtDemo\UvScroll.h" />
     <ClInclude Include="Script\PixelArtDemo\Sway.h" />
     <ClInclude Include="Script\Sample\Spinner.h" />
   </ItemGroup>

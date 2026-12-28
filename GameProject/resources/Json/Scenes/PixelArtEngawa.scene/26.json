@@ -1,0 +1,76 @@
+{
+  "id": 26,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Andon",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.20944,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        2.2,
+        0,
+        2.0
+      ]
+    }
+  },
+  "components": {
+    "Frame": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtEngawa/andon_frame.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.1,
+              0.08,
+              0.1,
+              1.0
+            ],
+            "roughness": 0.6
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Paper": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtEngawa/andon_paper.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "emissiveColor": [
+              1.0,
+              0.62,
+              0.28
+            ],
+            "emissiveIntensity": 1.5
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 16
+}

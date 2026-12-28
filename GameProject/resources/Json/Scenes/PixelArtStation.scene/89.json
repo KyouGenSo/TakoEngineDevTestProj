@@ -1,0 +1,109 @@
+{
+  "id": 89,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Sunflower 11",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        -0.37099,
+        0.0
+      ],
+      "scale": [
+        0.9243591568172377,
+        0.9243591568172377,
+        0.9243591568172377
+      ],
+      "translate": [
+        21.6787,
+        0,
+        -3.0751
+      ]
+    }
+  },
+  "components": {
+    "Stem": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtStation/sunflower_2_stem.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.33,
+              0.44,
+              0.18,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Leaf": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtStation/sunflower_2_leaf.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.27,
+              0.42,
+              0.17,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Seed": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtStation/sunflower_2_seed.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.26,
+              0.15,
+              0.1,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Petal": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtStation/sunflower_2_petal.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.97,
+              0.7,
+              0.13,
+              1.0
+            ],
+            "roughness": 0.7
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 78
+}

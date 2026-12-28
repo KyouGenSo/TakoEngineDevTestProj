@@ -1,0 +1,92 @@
+{
+  "id": 78,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Grass 3",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        5.64417,
+        0.0
+      ],
+      "scale": [
+        0.8823258588732004,
+        0.8823258588732004,
+        0.8823258588732004
+      ],
+      "translate": [
+        4.0,
+        0,
+        -4.4
+      ]
+    }
+  },
+  "components": {
+    "Stem": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtEngawa/fern_stem.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.32,
+              0.36,
+              0.18,
+              1.0
+            ],
+            "roughness": 0.95
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Leaf": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtEngawa/fern_leaf.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.24,
+              0.39,
+              0.2,
+              1.0
+            ],
+            "roughness": 0.8
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "LeafDark": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtEngawa/fern_leaf_dark.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.14,
+              0.27,
+              0.18,
+              1.0
+            ],
+            "roughness": 0.8
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 49
+}

@@ -1,0 +1,27 @@
+{
+  "id": 5,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "View 4 Engawa",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.2618,
+        1.90241,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        -2.1,
+        1.36,
+        0.62
+      ]
+    }
+  },
+  "components": {}
+}

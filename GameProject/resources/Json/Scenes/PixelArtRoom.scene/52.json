@@ -1,0 +1,170 @@
+{
+  "id": 52,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Night Table",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        -1.5708,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        -1.86,
+        0,
+        0.6
+      ]
+    }
+  },
+  "components": {
+    "Wood": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtRoom/night_table_wood.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.72,
+              0.6,
+              0.58,
+              1.0
+            ],
+            "roughness": 0.5,
+            "uvTransform": [
+              0,
+              1.5625,
+              0,
+              0,
+              3.125,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gTexture": "PixelArtRoom/wood.png"
+          }
+        },
+        "visible": true
+      }
+    },
+    "Drawer": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtRoom/night_table_drawer.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.36,
+              0.23,
+              0.16,
+              1.0
+            ],
+            "roughness": 0.5
+          }
+        },
+        "visible": true
+      }
+    },
+    "Brass": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtRoom/night_table_brass.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.75,
+              0.55,
+              0.25,
+              1.0
+            ],
+            "roughness": 0.35,
+            "metallic": 0.6
+          }
+        },
+        "visible": true
+      }
+    },
+    "BookA": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtRoom/night_table_book_a.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.5,
+              0.16,
+              0.14,
+              1.0
+            ],
+            "roughness": 0.8
+          }
+        },
+        "visible": true
+      }
+    },
+    "BookD": {
+      "type": "MeshComponent",
+      "order": 4,
+      "properties": {
+        "model": "PixelArtRoom/night_table_book_d.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.2,
+              0.34,
+              0.26,
+              1.0
+            ],
+            "roughness": 0.8
+          }
+        },
+        "visible": true
+      }
+    },
+    "Glass": {
+      "type": "MeshComponent",
+      "order": 5,
+      "properties": {
+        "model": "PixelArtRoom/night_table_glass.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.6,
+              0.72,
+              0.75,
+              1.0
+            ],
+            "roughness": 0.15
+          }
+        },
+        "visible": true
+      }
+    }
+  }
+}

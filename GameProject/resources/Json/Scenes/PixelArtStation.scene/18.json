@@ -1,0 +1,83 @@
+{
+  "id": 18,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Far Cape",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Rock": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtStation/far_cape_rock.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.34,
+              0.22,
+              0.28,
+              1.0
+            ],
+            "roughness": 1.0,
+            "emissiveColor": [
+              0.8,
+              0.42,
+              0.4
+            ],
+            "emissiveIntensity": 0.24
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Grass": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtStation/far_cape_grass.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.3,
+              0.2,
+              0.28,
+              1.0
+            ],
+            "roughness": 1.0,
+            "emissiveColor": [
+              0.8,
+              0.42,
+              0.4
+            ],
+            "emissiveIntensity": 0.2
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 10
+}

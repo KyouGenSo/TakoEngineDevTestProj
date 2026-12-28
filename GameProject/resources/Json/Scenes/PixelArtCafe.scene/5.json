@@ -1,0 +1,27 @@
+{
+  "id": 5,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "View 4 Counter",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.05236,
+        0.01745,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        -0.2,
+        1.52,
+        -0.5
+      ]
+    }
+  },
+  "components": {}
+}

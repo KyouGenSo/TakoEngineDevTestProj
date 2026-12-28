@@ -1,0 +1,69 @@
+{
+  "id": 14,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Foam",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0,
+        -4.24,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Foam": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtStation/foam_foam.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.95,
+              0.85,
+              0.8,
+              1.0
+            ],
+            "roughness": 0.7,
+            "emissiveColor": [
+              0.9,
+              0.6,
+              0.5
+            ],
+            "emissiveIntensity": 0.25
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Bob": {
+      "type": "ScriptComponent",
+      "order": 1,
+      "properties": {
+        "script": "Bob",
+        "move": [
+          0.0,
+          0.0,
+          0.55
+        ],
+        "period": 6.5
+      }
+    }
+  },
+  "parent": 10
+}

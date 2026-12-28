@@ -1,0 +1,90 @@
+{
+  "id": 111,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Wing R",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        -0.48869
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Wing": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtCafe/butterfly_wing_r_wing.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.97,
+              0.8,
+              0.3,
+              1.0
+            ],
+            "roughness": 0.6,
+            "emissiveColor": [
+              0.97,
+              0.8,
+              0.3
+            ],
+            "emissiveIntensity": 0.25
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Edge": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtCafe/butterfly_wing_r_edge.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.1,
+              0.09,
+              0.09,
+              1.0
+            ],
+            "roughness": 0.5
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Bob": {
+      "type": "ScriptComponent",
+      "order": 2,
+      "properties": {
+        "script": "Bob",
+        "turn": [
+          0.0,
+          0.0,
+          -0.8
+        ],
+        "period": 0.34
+      }
+    }
+  },
+  "parent": 109
+}

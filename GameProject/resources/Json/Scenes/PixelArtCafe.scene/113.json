@@ -1,0 +1,64 @@
+{
+  "id": 113,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Body",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.3,
+        1.3,
+        1.3
+      ],
+      "translate": [
+        0.7,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Edge": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtCafe/butterfly_body_edge.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.1,
+              0.09,
+              0.09,
+              1.0
+            ],
+            "roughness": 0.5
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Bob": {
+      "type": "ScriptComponent",
+      "order": 1,
+      "properties": {
+        "script": "Bob",
+        "move": [
+          0.12,
+          0.16,
+          0.0
+        ],
+        "period": 3.1,
+        "phase": 0.6
+      }
+    }
+  },
+  "parent": 112
+}

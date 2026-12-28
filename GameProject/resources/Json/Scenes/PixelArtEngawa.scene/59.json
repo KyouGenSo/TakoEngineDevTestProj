@@ -1,0 +1,110 @@
+{
+  "id": 59,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Bamboo Fence",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Bamboo": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtEngawa/fence_bamboo.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.95,
+            "uvTransform": [
+              2.0833333333333335,
+              0,
+              0,
+              0,
+              0,
+              0.8547008547008548,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.5,
+              1.04274,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gTexture": "PixelArtEngawa/bamboo.png"
+          }
+        },
+        "visible": true
+      }
+    },
+    "Pole": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtEngawa/fence_pole.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.56,
+              0.5,
+              0.3,
+              1.0
+            ],
+            "roughness": 0.7
+          }
+        },
+        "visible": true
+      }
+    },
+    "Knot": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtEngawa/fence_knot.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.1,
+              0.08,
+              0.1,
+              1.0
+            ],
+            "roughness": 0.6
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 49
+}

@@ -1,0 +1,151 @@
+{
+  "id": 50,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Ground",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Bank": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtEngawa/ground_bank.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.2,
+              0.19,
+              0.2,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Moss": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtEngawa/ground_moss.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.95,
+            "uvTransform": [
+              0.625,
+              0,
+              0,
+              0,
+              0,
+              0.625,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.5,
+              0.5,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gTexture": "PixelArtEngawa/moss.png"
+          }
+        },
+        "visible": true
+      }
+    },
+    "Gravel": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtEngawa/ground_gravel.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.95,
+            "uvTransform": [
+              1.1111111111111112,
+              0,
+              0,
+              0,
+              0,
+              1.1111111111111112,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.5,
+              0.5,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gTexture": "PixelArtEngawa/gravel.png"
+          }
+        },
+        "visible": true
+      }
+    },
+    "Pebble": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtEngawa/ground_pebble.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.33,
+              0.34,
+              0.4,
+              1.0
+            ],
+            "roughness": 0.9
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 49
+}

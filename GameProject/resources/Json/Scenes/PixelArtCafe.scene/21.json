@@ -1,0 +1,50 @@
+{
+  "id": 21,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Fan Rod",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0.75,
+        3.05,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Metal": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtCafe/rod_metal.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.8,
+              0.6,
+              0.28,
+              1.0
+            ],
+            "roughness": 0.3,
+            "metallic": 0.6
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 10
+}

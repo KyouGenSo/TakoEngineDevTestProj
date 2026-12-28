@@ -1,0 +1,36 @@
+{
+  "id": 89,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Fireflies",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        1.0,
+        0.75,
+        -3.8
+      ]
+    }
+  },
+  "components": {
+    "ParticleSystemComponent": {
+      "type": "ParticleSystemComponent",
+      "order": 0,
+      "properties": {
+        "preset": "PixelArtEngawaFireflies"
+      }
+    }
+  },
+  "parent": 49
+}

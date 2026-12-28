@@ -1,0 +1,89 @@
+{
+  "id": 77,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Rug Mug",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        2.0944,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0.18,
+        0.012,
+        -0.05
+      ]
+    }
+  },
+  "components": {
+    "Cup": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtRoom/mug_cup.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.35,
+              0.45,
+              0.55,
+              1.0
+            ],
+            "roughness": 0.35
+          }
+        },
+        "visible": true
+      }
+    },
+    "Coffee": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtRoom/mug_coffee.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.2,
+              0.1,
+              0.05,
+              1.0
+            ],
+            "roughness": 0.2
+          }
+        },
+        "visible": true
+      }
+    },
+    "Stripe": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtRoom/mug_stripe.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.8,
+              0.74,
+              0.62,
+              1.0
+            ],
+            "roughness": 0.4
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 67
+}

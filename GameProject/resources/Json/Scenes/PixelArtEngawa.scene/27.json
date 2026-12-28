@@ -1,0 +1,46 @@
+{
+  "id": 27,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Andon Light",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        2.1,
+        0.35,
+        1.85
+      ]
+    }
+  },
+  "components": {
+    "LightComponent": {
+      "type": "LightComponent",
+      "order": 0,
+      "properties": {
+        "type": "Point",
+        "color": [
+          1.0,
+          0.62,
+          0.3,
+          1.0
+        ],
+        "intensity": 0.8,
+        "range": 3.2,
+        "decay": 1.3,
+        "castShadow": false
+      }
+    }
+  },
+  "parent": 16
+}

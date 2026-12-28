@@ -1,0 +1,27 @@
+{
+  "id": 5,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "View 4 Desk",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.29671,
+        -0.22689,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0.42,
+        1.3,
+        0.42
+      ]
+    }
+  },
+  "components": {}
+}

@@ -1,0 +1,77 @@
+{
+  "id": 20,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Beam 6",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.85521,
+        5.63741,
+        0.0
+      ],
+      "scale": [
+        0.45,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        -3.2,
+        3.4933,
+        0.7
+      ]
+    }
+  },
+  "components": {
+    "Light": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtCafe/beam_light.obj",
+        "renderSettings": {
+          "Material": "PixelArtBeam",
+          "Values": {
+            "color": [
+              0.0,
+              0.0,
+              0.0,
+              0.17
+            ],
+            "enableLighting": 0,
+            "emissiveColor": [
+              1.0,
+              0.8,
+              0.48
+            ],
+            "emissiveIntensity": 1.0,
+            "uvTransform": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0.22727272727272727,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.5,
+              1.0,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gTexture": "PixelArtCafe/beam.png"
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 14
+}

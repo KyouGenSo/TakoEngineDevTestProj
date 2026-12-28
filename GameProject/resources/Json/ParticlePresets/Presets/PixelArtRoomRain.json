@@ -1,0 +1,72 @@
+{
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "damping": 1.0,
+  "randomFlags": 0,
+  "useAlphaFade": false,
+  "useScaleFade": false,
+  "endScaleDefault": [
+    0,
+    0,
+    0
+  ],
+  "isActive": true,
+  "isEmitting": true,
+  "isNormalize": false,
+  "useForceField": false,
+  "blendMode": 2,
+  "billboard": true,
+  "texturePath": "PixelArtRoom/rain.png",
+  "type": 1,
+  "boxSize": [
+    14.0,
+    5.0,
+    10.0
+  ],
+  "boxRotation": [
+    0,
+    0,
+    0
+  ],
+  "particleCount": 12,
+  "frequency": 0.016,
+  "scaleRangeX": [
+    0.009,
+    0.014
+  ],
+  "scaleRangeY": [
+    0.4,
+    0.7
+  ],
+  "velRangeX": [
+    -0.015,
+    -0.008
+  ],
+  "velRangeY": [
+    -0.24,
+    -0.18
+  ],
+  "velRangeZ": [
+    -0.001,
+    0.001
+  ],
+  "lifeTimeRange": [
+    0.6,
+    0.9
+  ],
+  "startColor": [
+    0.6,
+    0.7,
+    1.0,
+    1.0
+  ],
+  "endColor": [
+    0.6,
+    0.7,
+    1.0,
+    1.0
+  ]
+}

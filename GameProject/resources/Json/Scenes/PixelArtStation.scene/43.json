@@ -1,0 +1,89 @@
+{
+  "id": 43,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Paperback",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.48869,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0.62,
+        0.455,
+        0.2
+      ]
+    }
+  },
+  "components": {
+    "Cover": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtStation/paperback_cover.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.25,
+              0.4,
+              0.42,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Page": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtStation/paperback_page.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.9,
+              0.84,
+              0.72,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Mark": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtStation/paperback_mark.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.68,
+              0.17,
+              0.13,
+              1.0
+            ],
+            "roughness": 0.45
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 38
+}

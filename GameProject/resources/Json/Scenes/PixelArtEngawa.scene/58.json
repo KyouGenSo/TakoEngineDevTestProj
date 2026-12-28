@@ -1,0 +1,95 @@
+{
+  "id": 58,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Bamboo Spout",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.13963,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        4.35,
+        0,
+        -2.75
+      ]
+    }
+  },
+  "components": {
+    "Bamboo": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtEngawa/bamboo_spout_bamboo.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.5,
+              0.55,
+              0.3,
+              1.0
+            ],
+            "roughness": 0.6
+          }
+        },
+        "visible": true
+      }
+    },
+    "Joint": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtEngawa/bamboo_spout_joint.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.34,
+              0.38,
+              0.2,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Water": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtEngawa/bamboo_spout_water.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.6,
+              0.75,
+              0.9,
+              1.0
+            ],
+            "roughness": 0.1,
+            "emissiveColor": [
+              0.4,
+              0.55,
+              0.7
+            ],
+            "emissiveIntensity": 0.3
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 49
+}

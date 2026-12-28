@@ -1,0 +1,63 @@
+{
+  "id": 25,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Blades",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0,
+        0,
+        -0.02
+      ]
+    }
+  },
+  "components": {
+    "Blade": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtEngawa/fan_blades_blade.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.42,
+              0.66,
+              0.78,
+              1.0
+            ],
+            "roughness": 0.3
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Spinner": {
+      "type": "ScriptComponent",
+      "order": 1,
+      "properties": {
+        "script": "Spinner",
+        "speed": 19.0,
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "parent": 24
+}

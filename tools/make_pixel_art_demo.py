@@ -37,6 +37,8 @@ def normalize(a):
 class Mesh:
     """頂点（位置・法線）と三角形。三角形は、X を右・Z を手前に見て、外から反時計回り"""
 
+    has_uv = False  # True なら、write が UV も書く
+
     def __init__(self):
         self.positions, self.normals, self.triangles = [], [], []
 
@@ -51,6 +53,14 @@ class Mesh:
         ids = [self.vertex(p, normal) for p in corners]
         self.triangles += [(ids[0], ids[i], ids[i + 1]) for i in range(1, len(ids) - 1)]
 
+    def uv(self, index):
+        """面の正面から見て右が +u、下が +v。長さはメートルのままで、画像の大きさには材質の uvTransform で合わせる"""
+        (x, y, z), n = self.positions[index], self.normals[index]
+        axis = max(range(3), key=lambda i: abs(n[i]))
+        if axis == 0:
+            return (z if n[0] > 0 else -z, -y)
+        return (x, -z if n[1] > 0 else z) if axis == 1 else (x if n[2] < 0 else -x, -y)
+
     def write(self, name, folder=MODELS):
         """エンジンは OBJ を読むときに X を反転するので、先に反転しておく（ここでの位置が、そのままワールドの位置になる）"""
         lines = [f"mtllib {name}.mtl", f"o {name}", "usemtl white"]
@@ -60,7 +70,12 @@ class Mesh:
             ids.append(normals.setdefault(key, len(normals) + 1))
         lines += ["v %.4f %.4f %.4f" % (-x, y, z) for x, y, z in self.positions]
         lines += [f"vn {key}" for key in normals]
-        lines += ["f " + " ".join(f"{i + 1}//{ids[i]}" for i in reversed(t)) for t in self.triangles]
+        coordinates, uv_ids = {}, [""] * len(ids)
+        if self.has_uv:
+            # エンジンは v を 1 - v にして読む
+            uv_ids = [coordinates.setdefault("%.4f %.4f" % (u, 1 - v), len(coordinates) + 1) for u, v in map(self.uv, range(len(ids)))]
+            lines += [f"vt {key}" for key in coordinates]
+        lines += ["f " + " ".join(f"{i + 1}/{uv_ids[i]}/{ids[i]}" for i in reversed(t)) for t in self.triangles]
         folder.mkdir(parents=True, exist_ok=True)
         (folder / f"{name}.obj").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
         (folder / f"{name}.mtl").write_text("newmtl white\nKd 1 1 1\n", encoding="utf-8", newline="\n")
@@ -281,7 +296,12 @@ def write_json(path, value):
 
 def write_particle_texture(name, width, height, alpha_of):
     """白い画像。alpha_of(x, y) は、-1〜1 の位置（y は下が正）での不透明度"""
-    rows = b"".join(b"\0" + b"".join(bytes((255, 255, 255, round(255 * alpha_of((x + 0.5) / width * 2 - 1, (y + 0.5) / height * 2 - 1)))) for x in range(width)) for y in range(height))
+    write_png(name, width, height, lambda x, y: (255, 255, 255, round(255 * alpha_of((x + 0.5) / width * 2 - 1, (y + 0.5) / height * 2 - 1))))
+
+
+def write_png(name, width, height, pixel_of):
+    """pixel_of(x, y) は、左上から数えた画素の (R, G, B, A)。0〜255"""
+    rows = b"".join(b"\0" + b"".join(bytes(pixel_of(x, y)) for x in range(width)) for y in range(height))
     chunk = lambda tag, body: struct.pack(">I", len(body)) + tag + body + struct.pack(">I", zlib.crc32(tag + body))
     path = RESOURCES / "Texture" / f"{name}.png"
     path.parent.mkdir(parents=True, exist_ok=True)

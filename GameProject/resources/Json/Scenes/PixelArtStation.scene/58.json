@@ -1,0 +1,40 @@
+{
+  "id": 58,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Lamp R",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0.3,
+        0,
+        -0.1
+      ]
+    }
+  },
+  "components": {
+    "Flicker": {
+      "type": "ScriptComponent",
+      "order": 0,
+      "properties": {
+        "script": "Flicker",
+        "interval": 1.0,
+        "blinks": 1,
+        "blinkSeconds": 1.0,
+        "phase": 0.5
+      }
+    }
+  },
+  "parent": 55
+}

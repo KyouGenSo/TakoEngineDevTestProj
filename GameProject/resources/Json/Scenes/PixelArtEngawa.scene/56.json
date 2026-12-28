@@ -1,0 +1,94 @@
+{
+  "id": 56,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Stone Lantern 2",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.69813,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        -5.7,
+        0,
+        -4.1
+      ]
+    }
+  },
+  "components": {
+    "Stone": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtEngawa/stone_lantern_stone.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.46,
+              0.46,
+              0.5,
+              1.0
+            ],
+            "roughness": 0.9
+          }
+        },
+        "visible": true
+      }
+    },
+    "Glow": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtEngawa/stone_lantern_glow.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "emissiveColor": [
+              1.0,
+              0.64,
+              0.3
+            ],
+            "emissiveIntensity": 2.0
+          }
+        },
+        "visible": true
+      }
+    },
+    "Moss": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtEngawa/stone_lantern_moss.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.26,
+              0.38,
+              0.2,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 49
+}

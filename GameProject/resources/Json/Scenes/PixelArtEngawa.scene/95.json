@@ -1,0 +1,36 @@
+{
+  "id": 95,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Firework Red",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        34,
+        30,
+        -210
+      ]
+    }
+  },
+  "components": {
+    "ParticleSystemComponent": {
+      "type": "ParticleSystemComponent",
+      "order": 0,
+      "properties": {
+        "preset": "PixelArtEngawaFireworkRed"
+      }
+    }
+  },
+  "parent": 90
+}

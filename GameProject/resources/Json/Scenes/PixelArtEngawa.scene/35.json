@@ -1,0 +1,129 @@
+{
+  "id": 35,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Watermelon",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.48869,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        -0.85,
+        0,
+        0.4
+      ]
+    }
+  },
+  "components": {
+    "Tray": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtEngawa/watermelon_tray.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.42,
+              0.26,
+              0.16,
+              1.0
+            ],
+            "roughness": 0.4
+          }
+        },
+        "visible": true
+      }
+    },
+    "Rind": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtEngawa/watermelon_rind.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.16,
+              0.36,
+              0.18,
+              1.0
+            ],
+            "roughness": 0.4
+          }
+        },
+        "visible": true
+      }
+    },
+    "White": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtEngawa/watermelon_white.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.85,
+              0.88,
+              0.72,
+              1.0
+            ],
+            "roughness": 0.5
+          }
+        },
+        "visible": true
+      }
+    },
+    "Red": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtEngawa/watermelon_red.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.88,
+              0.22,
+              0.2,
+              1.0
+            ],
+            "roughness": 0.35
+          }
+        },
+        "visible": true
+      }
+    },
+    "Seed": {
+      "type": "MeshComponent",
+      "order": 4,
+      "properties": {
+        "model": "PixelArtEngawa/watermelon_seed.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.1,
+              0.08,
+              0.1,
+              1.0
+            ],
+            "roughness": 0.6
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 34
+}

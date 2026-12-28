@@ -1,0 +1,67 @@
+{
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "damping": 0.965,
+  "randomFlags": 0,
+  "useAlphaFade": true,
+  "useScaleFade": false,
+  "endScaleDefault": [
+    0,
+    0,
+    0
+  ],
+  "isActive": true,
+  "isEmitting": true,
+  "isNormalize": true,
+  "useForceField": false,
+  "blendMode": 0,
+  "billboard": true,
+  "texturePath": "PixelArtEngawa/spark.png",
+  "type": 0,
+  "radius": 0.3,
+  "particleCount": 260,
+  "frequency": 7.7,
+  "scaleRangeX": [
+    0.55,
+    0.95
+  ],
+  "scaleRangeY": [
+    0.55,
+    0.95
+  ],
+  "velRangeX": [
+    -1,
+    1
+  ],
+  "velRangeY": [
+    -1,
+    1
+  ],
+  "velRangeZ": [
+    -1,
+    1
+  ],
+  "speedRange": [
+    0.256,
+    0.64
+  ],
+  "lifeTimeRange": [
+    1.5,
+    2.6
+  ],
+  "startColor": [
+    3.0,
+    0.7,
+    0.75,
+    1.0
+  ],
+  "endColor": [
+    1.4,
+    0.25,
+    0.9,
+    1.0
+  ]
+}

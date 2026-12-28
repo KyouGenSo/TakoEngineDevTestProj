@@ -1,0 +1,69 @@
+{
+  "id": 41,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Tote Bag",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.20944,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0.02,
+        0.455,
+        0.12
+      ]
+    }
+  },
+  "components": {
+    "Cloth": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtStation/tote_bag_cloth.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.82,
+              0.74,
+              0.62,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Print": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtStation/tote_bag_print.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.24,
+              0.42,
+              0.5,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 38
+}

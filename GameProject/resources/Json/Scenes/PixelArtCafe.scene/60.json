@@ -1,0 +1,292 @@
+{
+  "id": 60,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "On Table",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.66323,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0,
+        0.738,
+        0
+      ]
+    }
+  },
+  "components": {
+    "China": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtCafe/table_a_china.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.9,
+              0.86,
+              0.78,
+              1.0
+            ],
+            "roughness": 0.3
+          }
+        },
+        "visible": true
+      }
+    },
+    "Latte": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtCafe/table_a_latte.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.4,
+            "uvTransform": [
+              11.11111111111111,
+              0,
+              0,
+              0,
+              0,
+              11.11111111111111,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.5,
+              0.5,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gTexture": "PixelArtCafe/latte.png"
+          }
+        },
+        "visible": true
+      }
+    },
+    "Crust": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtCafe/table_a_crust.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.72,
+              0.47,
+              0.23,
+              1.0
+            ],
+            "roughness": 0.8
+          }
+        },
+        "visible": true
+      }
+    },
+    "Lemon": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtCafe/table_a_lemon.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.95,
+              0.77,
+              0.26,
+              1.0
+            ],
+            "roughness": 0.4
+          }
+        },
+        "visible": true
+      }
+    },
+    "Cream": {
+      "type": "MeshComponent",
+      "order": 4,
+      "properties": {
+        "model": "PixelArtCafe/table_a_cream.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.94,
+              0.88,
+              0.76,
+              1.0
+            ],
+            "roughness": 0.6
+          }
+        },
+        "visible": true
+      }
+    },
+    "Brass": {
+      "type": "MeshComponent",
+      "order": 5,
+      "properties": {
+        "model": "PixelArtCafe/table_a_brass.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.8,
+              0.6,
+              0.28,
+              1.0
+            ],
+            "roughness": 0.3,
+            "metallic": 0.6
+          }
+        },
+        "visible": true
+      }
+    },
+    "Page": {
+      "type": "MeshComponent",
+      "order": 6,
+      "properties": {
+        "model": "PixelArtCafe/table_a_page.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.95,
+            "uvTransform": [
+              3.571428571428571,
+              0,
+              0,
+              0,
+              0,
+              5.0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.60714,
+              1.2,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gTexture": "PixelArtCafe/page.png"
+          }
+        },
+        "visible": true
+      }
+    },
+    "Cover": {
+      "type": "MeshComponent",
+      "order": 7,
+      "properties": {
+        "model": "PixelArtCafe/table_a_cover.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.3,
+              0.42,
+              0.4,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Vase": {
+      "type": "MeshComponent",
+      "order": 8,
+      "properties": {
+        "model": "PixelArtCafe/table_a_vase.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.5,
+              0.62,
+              0.66,
+              1.0
+            ],
+            "roughness": 0.25
+          }
+        },
+        "visible": true
+      }
+    },
+    "Stem": {
+      "type": "MeshComponent",
+      "order": 9,
+      "properties": {
+        "model": "PixelArtCafe/table_a_stem.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.36,
+              0.42,
+              0.18,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Petal": {
+      "type": "MeshComponent",
+      "order": 10,
+      "properties": {
+        "model": "PixelArtCafe/table_a_petal.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.94,
+              0.88,
+              0.76,
+              1.0
+            ],
+            "roughness": 0.6
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 59
+}

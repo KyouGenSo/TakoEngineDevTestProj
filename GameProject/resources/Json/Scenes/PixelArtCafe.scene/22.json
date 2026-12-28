@@ -1,0 +1,78 @@
+{
+  "id": 22,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Fan",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Metal": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtCafe/fan_metal.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.8,
+              0.6,
+              0.28,
+              1.0
+            ],
+            "roughness": 0.3,
+            "metallic": 0.6
+          }
+        },
+        "visible": true
+      }
+    },
+    "Wood": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtCafe/fan_wood.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.36,
+              0.22,
+              0.14,
+              1.0
+            ],
+            "roughness": 0.5
+          }
+        },
+        "visible": true
+      }
+    },
+    "Spinner": {
+      "type": "ScriptComponent",
+      "order": 2,
+      "properties": {
+        "script": "Spinner",
+        "speed": 1.7
+      }
+    }
+  },
+  "parent": 21
+}

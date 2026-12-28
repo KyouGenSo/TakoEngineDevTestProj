@@ -1,0 +1,87 @@
+{
+  "id": 51,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Pond",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Water": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtEngawa/pond_water.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.03,
+              0.06,
+              0.1,
+              1.0
+            ],
+            "roughness": 0.16,
+            "normalScale": 0.6,
+            "uvTransform": [
+              0.6666666666666666,
+              0,
+              0,
+              0,
+              0,
+              0.6666666666666666,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.5,
+              0.5,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gNormalTexture": "PixelArtEngawa/ripples.png"
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "UvScroll": {
+      "type": "ScriptComponent",
+      "order": 1,
+      "properties": {
+        "script": "UvScroll",
+        "tiling": [
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        "speed": [
+          0.02,
+          0.035
+        ]
+      }
+    }
+  },
+  "parent": 49
+}

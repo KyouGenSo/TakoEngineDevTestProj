@@ -1,0 +1,39 @@
+{
+  "id": 18,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Twinkle",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Flicker": {
+      "type": "ScriptComponent",
+      "order": 0,
+      "properties": {
+        "script": "Flicker",
+        "interval": 7.0,
+        "blinks": 1,
+        "blinkSeconds": 5.0
+      }
+    }
+  },
+  "parent": 15
+}

@@ -1,0 +1,79 @@
+{
+  "id": 108,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Tuft 5",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        6.71952,
+        0.0
+      ],
+      "scale": [
+        1.15,
+        1.15,
+        1.15
+      ],
+      "translate": [
+        6.6,
+        -0.1328,
+        5.4
+      ]
+    }
+  },
+  "components": {
+    "BladeLight": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtStation/grass_1_blade_light.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.5,
+              0.52,
+              0.27,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Blade": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtStation/grass_1_blade.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.32,
+              0.42,
+              0.2,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Sway": {
+      "type": "ScriptComponent",
+      "order": 2,
+      "properties": {
+        "script": "Sway",
+        "angle": 0.06,
+        "period": 2.7,
+        "phase": 0.59
+      }
+    }
+  },
+  "parent": 103
+}

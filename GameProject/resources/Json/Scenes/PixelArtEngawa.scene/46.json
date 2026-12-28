@@ -1,0 +1,123 @@
+{
+  "id": 46,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Slip",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0,
+        -0.15,
+        0
+      ]
+    }
+  },
+  "components": {
+    "String": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtEngawa/wind_slip_string.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.75,
+              0.7,
+              0.6,
+              1.0
+            ],
+            "roughness": 0.95
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Clapper": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtEngawa/wind_slip_clapper.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.76,
+              0.2,
+              0.17,
+              1.0
+            ],
+            "roughness": 0.45
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Art": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtEngawa/wind_slip_art.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.95,
+            "uvTransform": [
+              15.625,
+              0,
+              0,
+              0,
+              0,
+              4.761904761904762,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.5,
+              -0.57143,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gTexture": "PixelArtEngawa/slip.png"
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Sway": {
+      "type": "ScriptComponent",
+      "order": 3,
+      "properties": {
+        "script": "Sway",
+        "angle": 0.32,
+        "period": 1.9,
+        "phase": 0.4
+      }
+    }
+  },
+  "parent": 45
+}

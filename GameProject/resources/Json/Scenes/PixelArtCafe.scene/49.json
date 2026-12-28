@@ -1,0 +1,218 @@
+{
+  "id": 49,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Cakes",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "China": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtCafe/cakes_china.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.9,
+              0.86,
+              0.78,
+              1.0
+            ],
+            "roughness": 0.3
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Sponge": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtCafe/cakes_sponge.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.9,
+              0.72,
+              0.42,
+              1.0
+            ],
+            "roughness": 0.95
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Cream": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtCafe/cakes_cream.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.94,
+              0.88,
+              0.76,
+              1.0
+            ],
+            "roughness": 0.6
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Berry": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtCafe/cakes_berry.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.78,
+              0.14,
+              0.16,
+              1.0
+            ],
+            "roughness": 0.35
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Choco": {
+      "type": "MeshComponent",
+      "order": 4,
+      "properties": {
+        "model": "PixelArtCafe/cakes_choco.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.3,
+              0.17,
+              0.11,
+              1.0
+            ],
+            "roughness": 0.6
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Crust": {
+      "type": "MeshComponent",
+      "order": 5,
+      "properties": {
+        "model": "PixelArtCafe/cakes_crust.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.72,
+              0.47,
+              0.23,
+              1.0
+            ],
+            "roughness": 0.8
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Lemon": {
+      "type": "MeshComponent",
+      "order": 6,
+      "properties": {
+        "model": "PixelArtCafe/cakes_lemon.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.95,
+              0.77,
+              0.26,
+              1.0
+            ],
+            "roughness": 0.4
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Blue": {
+      "type": "MeshComponent",
+      "order": 7,
+      "properties": {
+        "model": "PixelArtCafe/cakes_blue.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.22,
+              0.24,
+              0.48,
+              1.0
+            ],
+            "roughness": 0.4
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Paper": {
+      "type": "MeshComponent",
+      "order": 8,
+      "properties": {
+        "model": "PixelArtCafe/cakes_paper.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.88,
+              0.83,
+              0.72,
+              1.0
+            ],
+            "roughness": 0.95
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 48
+}

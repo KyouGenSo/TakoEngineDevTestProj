@@ -1,0 +1,45 @@
+{
+  "id": 80,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Room Glow",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0.2,
+        2.1,
+        -0.2
+      ]
+    }
+  },
+  "components": {
+    "LightComponent": {
+      "type": "LightComponent",
+      "order": 0,
+      "properties": {
+        "type": "Point",
+        "color": [
+          1.0,
+          0.7,
+          0.45,
+          1.0
+        ],
+        "intensity": 0.9,
+        "range": 4.5,
+        "decay": 1.0,
+        "castShadow": false
+      }
+    }
+  }
+}

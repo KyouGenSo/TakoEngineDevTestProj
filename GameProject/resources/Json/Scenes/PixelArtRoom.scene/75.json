@@ -1,0 +1,90 @@
+{
+  "id": 75,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Backpack",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        1.0472,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        1.72,
+        0,
+        -1.02
+      ]
+    }
+  },
+  "components": {
+    "Cloth": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtRoom/backpack_cloth.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.42,
+              0.33,
+              0.2,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Pocket": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtRoom/backpack_pocket.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.32,
+              0.24,
+              0.15,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Brass": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtRoom/backpack_brass.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.75,
+              0.55,
+              0.25,
+              1.0
+            ],
+            "roughness": 0.35,
+            "metallic": 0.6
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 67
+}

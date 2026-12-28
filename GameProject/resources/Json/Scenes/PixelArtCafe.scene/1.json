@@ -1,0 +1,38 @@
+{
+  "id": 1,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Main Camera",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.08727,
+        -0.64577,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        2.85,
+        1.6,
+        -2.55
+      ]
+    }
+  },
+  "components": {
+    "CameraComponent": {
+      "type": "CameraComponent",
+      "order": 0,
+      "properties": {
+        "fovY": 1.0471976,
+        "nearClip": 0.05,
+        "farClip": 200.0,
+        "priority": 0
+      }
+    }
+  }
+}

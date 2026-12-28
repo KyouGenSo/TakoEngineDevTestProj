@@ -1,0 +1,176 @@
+{
+  "id": 29,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Station House",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Wall": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtStation/station_house_wall.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.95,
+              0.88,
+              0.8,
+              1.0
+            ],
+            "roughness": 0.95,
+            "uvTransform": [
+              0.8333333333333334,
+              0,
+              0,
+              0,
+              0,
+              0.625,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.5,
+              0.5,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gTexture": "PixelArtStation/planks.png"
+          }
+        },
+        "visible": true
+      }
+    },
+    "Stone": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtStation/station_house_stone.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.5,
+              0.46,
+              0.46,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Tile": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtStation/station_house_tile.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.27,
+              0.3,
+              0.38,
+              1.0
+            ],
+            "roughness": 0.55
+          }
+        },
+        "visible": true
+      }
+    },
+    "Trim": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtStation/station_house_trim.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.86,
+              0.8,
+              0.7,
+              1.0
+            ],
+            "roughness": 0.7
+          }
+        },
+        "visible": true
+      }
+    },
+    "Dark": {
+      "type": "MeshComponent",
+      "order": 4,
+      "properties": {
+        "model": "PixelArtStation/station_house_dark.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.36,
+              0.23,
+              0.17,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Window": {
+      "type": "MeshComponent",
+      "order": 5,
+      "properties": {
+        "model": "PixelArtStation/station_house_window.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.3,
+              0.2,
+              0.16,
+              1.0
+            ],
+            "roughness": 0.3,
+            "emissiveColor": [
+              1.0,
+              0.55,
+              0.22
+            ],
+            "emissiveIntensity": 0.36
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 25
+}

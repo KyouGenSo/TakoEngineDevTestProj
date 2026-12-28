@@ -1,0 +1,90 @@
+{
+  "id": 68,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Rug",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.08727,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0.1,
+        0,
+        -0.28
+      ]
+    }
+  },
+  "components": {
+    "Rug": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtRoom/rug_rug.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.95,
+            "uvTransform": [
+              0.5882352941176471,
+              0,
+              0,
+              0,
+              0,
+              0.8333333333333334,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.5,
+              0.5,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gTexture": "PixelArtRoom/rug.png"
+          }
+        },
+        "visible": true
+      }
+    },
+    "Fringe": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtRoom/rug_fringe.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.72,
+              0.62,
+              0.48,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 67
+}

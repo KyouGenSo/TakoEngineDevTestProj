@@ -1,0 +1,47 @@
+{
+  "id": 29,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Lamp Light",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        1.46608,
+        1.0472,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        -0.7,
+        1.14,
+        1.5
+      ]
+    }
+  },
+  "components": {
+    "LightComponent": {
+      "type": "LightComponent",
+      "order": 0,
+      "properties": {
+        "type": "Spot",
+        "color": [
+          1.0,
+          0.72,
+          0.4,
+          1.0
+        ],
+        "intensity": 2.6,
+        "range": 2.4,
+        "decay": 1.2,
+        "castShadow": true,
+        "spotAngle": 1.1
+      }
+    }
+  },
+  "parent": 21
+}

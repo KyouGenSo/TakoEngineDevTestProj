@@ -1,0 +1,37 @@
+{
+  "id": 120,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Gull Circle 1",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        9.0,
+        7.0,
+        21.0
+      ]
+    }
+  },
+  "components": {
+    "Spinner": {
+      "type": "ScriptComponent",
+      "order": 0,
+      "properties": {
+        "script": "Spinner",
+        "speed": 0.42
+      }
+    }
+  },
+  "parent": 68
+}

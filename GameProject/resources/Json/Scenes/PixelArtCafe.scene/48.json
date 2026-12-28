@@ -1,0 +1,90 @@
+{
+  "id": 48,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Cake Case",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0.93,
+        1.02,
+        1.45
+      ]
+    }
+  },
+  "components": {
+    "Wood": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtCafe/cake_case_wood.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.36,
+              0.22,
+              0.14,
+              1.0
+            ],
+            "roughness": 0.5
+          }
+        },
+        "visible": true
+      }
+    },
+    "Brass": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtCafe/cake_case_brass.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.8,
+              0.6,
+              0.28,
+              1.0
+            ],
+            "roughness": 0.3,
+            "metallic": 0.6
+          }
+        },
+        "visible": true
+      }
+    },
+    "Shelf": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtCafe/cake_case_shelf.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.72,
+              0.8,
+              0.78,
+              1.0
+            ],
+            "roughness": 0.12
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 32
+}

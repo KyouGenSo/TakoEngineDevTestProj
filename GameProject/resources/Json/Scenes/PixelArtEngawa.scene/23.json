@@ -1,0 +1,90 @@
+{
+  "id": 23,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Fan",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        -1.95,
+        0,
+        1.75
+      ]
+    }
+  },
+  "components": {
+    "Body": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtEngawa/fan_stand_body.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.45,
+              0.68,
+              0.68,
+              1.0
+            ],
+            "roughness": 0.35
+          }
+        },
+        "visible": true
+      }
+    },
+    "Steel": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtEngawa/fan_stand_steel.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.66,
+              0.68,
+              0.7,
+              1.0
+            ],
+            "roughness": 0.3,
+            "metallic": 0.5
+          }
+        },
+        "visible": true
+      }
+    },
+    "Red": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtEngawa/fan_stand_red.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.76,
+              0.2,
+              0.17,
+              1.0
+            ],
+            "roughness": 0.45
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 16
+}

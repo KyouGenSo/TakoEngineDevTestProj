@@ -1,0 +1,68 @@
+{
+  "id": 54,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Stool 1",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.17453,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        -1.55,
+        0,
+        0.72
+      ]
+    }
+  },
+  "components": {
+    "Seat": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtCafe/stool_seat.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.62,
+              0.42,
+              0.25,
+              1.0
+            ],
+            "roughness": 0.5
+          }
+        },
+        "visible": true
+      }
+    },
+    "Iron": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtCafe/stool_iron.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.13,
+              0.2,
+              0.17,
+              1.0
+            ],
+            "roughness": 0.5
+          }
+        },
+        "visible": true
+      }
+    }
+  }
+}

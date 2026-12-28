@@ -1,0 +1,50 @@
+{
+  "id": 95,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Watering Can",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.69813,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        -3.1,
+        0,
+        0.9
+      ]
+    }
+  },
+  "components": {
+    "Tin": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtCafe/watering_can_tin.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.4,
+              0.55,
+              0.55,
+              1.0
+            ],
+            "roughness": 0.35,
+            "metallic": 0.3
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 72
+}

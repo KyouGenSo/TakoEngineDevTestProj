@@ -1,0 +1,70 @@
+{
+  "id": 37,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Kettle",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        3.49066,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0.75,
+        0.92,
+        2.62
+      ]
+    }
+  },
+  "components": {
+    "Steel": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtCafe/kettle_steel.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.66,
+              0.65,
+              0.63,
+              1.0
+            ],
+            "roughness": 0.25,
+            "metallic": 0.6
+          }
+        },
+        "visible": true
+      }
+    },
+    "Handle": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtCafe/kettle_handle.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.36,
+              0.22,
+              0.14,
+              1.0
+            ],
+            "roughness": 0.5
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 33
+}

@@ -1,0 +1,70 @@
+{
+  "id": 41,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Sleeve City",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.20944,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        1.04,
+        0.58,
+        0.33
+      ]
+    }
+  },
+  "components": {
+    "Art": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtRoom/sleeve_art.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.95,
+            "uvTransform": [
+              3.2258064516129035,
+              0,
+              0,
+              0,
+              0,
+              3.2258064516129035,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.5,
+              1.0,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gTexture": "PixelArtRoom/sleeve_city.png"
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 37
+}

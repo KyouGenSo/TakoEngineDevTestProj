@@ -1,0 +1,68 @@
+{
+  "id": 65,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Table 2",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0.95,
+        0,
+        -0.75
+      ]
+    }
+  },
+  "components": {
+    "Marble": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtCafe/table_marble.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.88,
+              0.85,
+              0.8,
+              1.0
+            ],
+            "roughness": 0.25
+          }
+        },
+        "visible": true
+      }
+    },
+    "Iron": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtCafe/table_iron.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.13,
+              0.2,
+              0.17,
+              1.0
+            ],
+            "roughness": 0.5
+          }
+        },
+        "visible": true
+      }
+    }
+  }
+}

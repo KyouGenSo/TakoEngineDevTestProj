@@ -1,0 +1,40 @@
+{
+  "id": 61,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Fairy Lights 1",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "Flicker": {
+      "type": "ScriptComponent",
+      "order": 0,
+      "properties": {
+        "script": "Flicker",
+        "interval": 9.0,
+        "blinks": 1,
+        "blinkSeconds": 0.5,
+        "phase": 0.0
+      }
+    }
+  },
+  "parent": 55
+}

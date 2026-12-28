@@ -1,0 +1,43 @@
+{
+  "id": 9,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Moon",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.59341,
+        2.84489,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "LightComponent": {
+      "type": "LightComponent",
+      "order": 0,
+      "properties": {
+        "type": "Directional",
+        "color": [
+          0.4,
+          0.52,
+          1.0,
+          1.0
+        ],
+        "intensity": 1.8,
+        "shadowDistance": 14.0
+      }
+    }
+  }
+}

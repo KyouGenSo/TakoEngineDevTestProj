@@ -1,0 +1,92 @@
+{
+  "id": 47,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Clock",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        1.5708,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        2.6,
+        3.73,
+        -0.1
+      ]
+    }
+  },
+  "components": {
+    "Dark": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtStation/clock_dark.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.12,
+              0.1,
+              0.13,
+              1.0
+            ],
+            "roughness": 0.6
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    },
+    "Face": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtStation/clock_face.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.95,
+            "uvTransform": [
+              2.6315789473684212,
+              0,
+              0,
+              0,
+              0,
+              2.6315789473684212,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.5,
+              -0.44737,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gTexture": "PixelArtStation/clock.png"
+          },
+          "CastShadow": false
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 25
+}

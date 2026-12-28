@@ -1,0 +1,46 @@
+{
+  "id": 65,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Fairy Glow 1",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        -1.8,
+        2.05,
+        -1.2
+      ]
+    }
+  },
+  "components": {
+    "LightComponent": {
+      "type": "LightComponent",
+      "order": 0,
+      "properties": {
+        "type": "Point",
+        "color": [
+          1.0,
+          0.6,
+          0.27,
+          1.0
+        ],
+        "intensity": 0.55,
+        "range": 1.6,
+        "decay": 1.6,
+        "castShadow": false
+      }
+    }
+  },
+  "parent": 55
+}

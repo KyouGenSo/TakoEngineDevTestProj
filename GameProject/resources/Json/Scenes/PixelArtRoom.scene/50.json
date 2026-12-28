@@ -1,0 +1,143 @@
+{
+  "id": 50,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Head",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.34907,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0.135,
+        0.075,
+        -0.085
+      ]
+    }
+  },
+  "components": {
+    "Fur": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtRoom/cat_head_fur.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.95,
+            "uvTransform": [
+              6.666666666666667,
+              0,
+              0,
+              0,
+              0,
+              5.0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.5,
+              1.1,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gTexture": "PixelArtRoom/fur.png"
+          }
+        },
+        "visible": true
+      }
+    },
+    "Dark": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtRoom/cat_head_dark.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.08,
+              0.08,
+              0.11,
+              1.0
+            ],
+            "roughness": 0.6
+          }
+        },
+        "visible": true
+      }
+    },
+    "White": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtRoom/cat_head_white.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.88,
+              0.8,
+              0.7,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Nose": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtRoom/cat_head_nose.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.75,
+              0.4,
+              0.38,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Bob": {
+      "type": "ScriptComponent",
+      "order": 4,
+      "properties": {
+        "script": "Bob",
+        "move": [
+          0.0,
+          0.003,
+          0.0
+        ],
+        "period": 3.6
+      }
+    }
+  },
+  "parent": 48
+}

@@ -1,0 +1,27 @@
+{
+  "id": 6,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "View 5 Room",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        3.07178,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        -0.4,
+        1.42,
+        4.05
+      ]
+    }
+  },
+  "components": {}
+}

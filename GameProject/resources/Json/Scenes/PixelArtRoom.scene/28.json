@@ -1,0 +1,95 @@
+{
+  "id": 28,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Desk Lamp",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        -0.13963,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        -0.9,
+        0.74,
+        1.62
+      ]
+    }
+  },
+  "components": {
+    "Metal": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtRoom/desk_lamp_metal.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.2,
+              0.36,
+              0.33,
+              1.0
+            ],
+            "roughness": 0.4
+          }
+        },
+        "visible": true
+      }
+    },
+    "Brass": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtRoom/desk_lamp_brass.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.75,
+              0.55,
+              0.25,
+              1.0
+            ],
+            "roughness": 0.35,
+            "metallic": 0.6
+          }
+        },
+        "visible": true
+      }
+    },
+    "Glow": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtRoom/desk_lamp_glow.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "emissiveColor": [
+              1.0,
+              0.8,
+              0.5
+            ],
+            "emissiveIntensity": 4.0
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 21
+}

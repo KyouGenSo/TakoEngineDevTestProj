@@ -1,0 +1,110 @@
+{
+  "id": 35,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Grinder",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        -0.7,
+        0.92,
+        2.68
+      ]
+    }
+  },
+  "components": {
+    "Body": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtCafe/grinder_body.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.22,
+              0.3,
+              0.28,
+              1.0
+            ],
+            "roughness": 0.35
+          }
+        },
+        "visible": true
+      }
+    },
+    "Steel": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtCafe/grinder_steel.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.66,
+              0.65,
+              0.63,
+              1.0
+            ],
+            "roughness": 0.25,
+            "metallic": 0.6
+          }
+        },
+        "visible": true
+      }
+    },
+    "Bean": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtCafe/grinder_bean.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.26,
+              0.14,
+              0.09,
+              1.0
+            ],
+            "roughness": 0.6
+          }
+        },
+        "visible": true
+      }
+    },
+    "Jar": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtCafe/grinder_jar.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.72,
+              0.8,
+              0.78,
+              1.0
+            ],
+            "roughness": 0.12
+          }
+        },
+        "visible": true
+      }
+    }
+  },
+  "parent": 33
+}

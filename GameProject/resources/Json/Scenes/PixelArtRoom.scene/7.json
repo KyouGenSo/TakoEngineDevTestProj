@@ -1,0 +1,35 @@
+{
+  "id": 7,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "PixelArtChill",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "components": {
+    "PostProcessComponent": {
+      "type": "PostProcessComponent",
+      "order": 0,
+      "properties": {
+        "profile": "PixelArtChill"
+      }
+    }
+  }
+}

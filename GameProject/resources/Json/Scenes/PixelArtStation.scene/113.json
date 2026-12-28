@@ -1,0 +1,99 @@
+{
+  "id": 113,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Tuft 10",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        13.43904,
+        0.0
+      ],
+      "scale": [
+        1.15,
+        1.15,
+        1.15
+      ],
+      "translate": [
+        21.6,
+        -0.1216,
+        5.4
+      ]
+    }
+  },
+  "components": {
+    "BladeLight": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtStation/grass_0_blade_light.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.5,
+              0.52,
+              0.27,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Blade": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtStation/grass_0_blade.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.32,
+              0.42,
+              0.2,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Plume": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtStation/grass_0_plume.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.88,
+              0.72,
+              0.56,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Sway": {
+      "type": "ScriptComponent",
+      "order": 3,
+      "properties": {
+        "script": "Sway",
+        "angle": 0.06,
+        "period": 2.7,
+        "phase": 0.94
+      }
+    }
+  },
+  "parent": 103
+}

@@ -1,0 +1,109 @@
+{
+  "id": 69,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Armchair",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        2.23402,
+        0.0
+      ],
+      "scale": [
+        1.05,
+        1.05,
+        1.05
+      ],
+      "translate": [
+        2.75,
+        0,
+        1.55
+      ]
+    }
+  },
+  "components": {
+    "Leather": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtCafe/armchair_leather.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.56,
+              0.3,
+              0.16,
+              1.0
+            ],
+            "roughness": 0.4
+          }
+        },
+        "visible": true
+      }
+    },
+    "Wood": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtCafe/armchair_wood.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.36,
+              0.22,
+              0.14,
+              1.0
+            ],
+            "roughness": 0.5
+          }
+        },
+        "visible": true
+      }
+    },
+    "Check": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtCafe/armchair_check.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.95,
+            "uvTransform": [
+              7.142857142857142,
+              0,
+              0,
+              0,
+              0,
+              7.142857142857142,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.5,
+              0.5,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gTexture": "PixelArtCafe/check.png"
+          }
+        },
+        "visible": true
+      }
+    }
+  }
+}

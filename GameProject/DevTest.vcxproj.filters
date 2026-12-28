@@ -21,6 +21,15 @@
     <ClCompile Include="Script\PixelArtDemo\PixelArtDemoControl.cpp">
       <Filter>Script\PixelArtDemo</Filter>
     </ClCompile>
+    <ClCompile Include="Script\PixelArtDemo\Bob.cpp">
+      <Filter>Script\PixelArtDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="Script\PixelArtDemo\Shuttle.cpp">
+      <Filter>Script\PixelArtDemo</Filter>
+    </ClCompile>
+    <ClCompile Include="Script\PixelArtDemo\UvScroll.cpp">
+      <Filter>Script\PixelArtDemo</Filter>
+    </ClCompile>
     <ClCompile Include="Script\PixelArtDemo\Sway.cpp">
       <Filter>Script\PixelArtDemo</Filter>
     </ClCompile>
@@ -34,6 +43,15 @@
       <Filter>Script\PixelArtDemo</Filter>
     </ClInclude>
     <ClInclude Include="Script\PixelArtDemo\PixelArtDemoControl.h">
+      <Filter>Script\PixelArtDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\PixelArtDemo\Bob.h">
+      <Filter>Script\PixelArtDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\PixelArtDemo\Shuttle.h">
+      <Filter>Script\PixelArtDemo</Filter>
+    </ClInclude>
+    <ClInclude Include="Script\PixelArtDemo\UvScroll.h">
       <Filter>Script\PixelArtDemo</Filter>
     </ClInclude>
     <ClInclude Include="Script\PixelArtDemo\Sway.h">

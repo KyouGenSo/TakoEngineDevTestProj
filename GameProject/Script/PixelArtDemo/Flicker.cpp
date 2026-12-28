@@ -3,13 +3,10 @@
 
 #include <cmath>
 
-namespace {
-    constexpr float kBlinkSeconds = 0.18f;  // 消えて、また点くまで
-}
-
 void Flicker::Tick(float deltaTime) {
-    time_             = std::fmod(time_ + deltaTime, interval_);
-    const bool isDark = time_ < kBlinkSeconds * blinks_ && std::fmod(time_, kBlinkSeconds) < kBlinkSeconds * 0.5f;
+    time_              = std::fmod(time_ + deltaTime, interval_);
+    const float time   = std::fmod(time_ + phase_ * interval_, interval_);
+    const bool  isDark = time < blinkSeconds_ * blinks_ && std::fmod(time, blinkSeconds_) < blinkSeconds_ * 0.5f;
     for (Tako::Actor* child : GetOwner()->GetChildren()) {
         child->SetActive(!isDark);
     }

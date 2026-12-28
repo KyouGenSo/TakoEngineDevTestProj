@@ -1,0 +1,58 @@
+{
+  "id": 161,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Tail",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        0,
+        0.02,
+        0.12
+      ]
+    }
+  },
+  "components": {
+    "Patch": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtStation/cat_tail_patch.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.8,
+              0.43,
+              0.17,
+              1.0
+            ],
+            "roughness": 0.95
+          }
+        },
+        "visible": true
+      }
+    },
+    "Sway": {
+      "type": "ScriptComponent",
+      "order": 1,
+      "properties": {
+        "script": "Sway",
+        "angle": 0.1,
+        "period": 2.8
+      }
+    }
+  },
+  "parent": 160
+}

@@ -1,0 +1,27 @@
+{
+  "id": 57,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Window Seat",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "translate": [
+        -2.42,
+        0,
+        -0.85
+      ]
+    }
+  },
+  "components": {}
+}

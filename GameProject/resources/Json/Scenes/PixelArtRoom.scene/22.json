@@ -1,0 +1,175 @@
+{
+  "id": 22,
+  "type": "Actor",
+  "properties": {
+    "active": true,
+    "name": "Laptop",
+    "tags": [],
+    "transform": {
+      "rotate": [
+        0.0,
+        -0.06981,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translate": [
+        -0.12,
+        0.74,
+        1.47
+      ]
+    }
+  },
+  "components": {
+    "Body": {
+      "type": "MeshComponent",
+      "order": 0,
+      "properties": {
+        "model": "PixelArtRoom/laptop_body.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.34,
+              0.34,
+              0.4,
+              1.0
+            ],
+            "roughness": 0.35,
+            "metallic": 0.4
+          }
+        },
+        "visible": true
+      }
+    },
+    "Keys": {
+      "type": "MeshComponent",
+      "order": 1,
+      "properties": {
+        "model": "PixelArtRoom/laptop_keys.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "roughness": 0.6,
+            "uvTransform": [
+              3.3333333333333335,
+              0,
+              0,
+              0,
+              0,
+              7.4074074074074066,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.5,
+              0.66667,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gTexture": "PixelArtRoom/keys.png"
+          }
+        },
+        "visible": true
+      }
+    },
+    "Pad": {
+      "type": "MeshComponent",
+      "order": 2,
+      "properties": {
+        "model": "PixelArtRoom/laptop_pad.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.26,
+              0.26,
+              0.31,
+              1.0
+            ],
+            "roughness": 0.3
+          }
+        },
+        "visible": true
+      }
+    },
+    "Screen": {
+      "type": "MeshComponent",
+      "order": 3,
+      "properties": {
+        "model": "PixelArtRoom/laptop_screen.obj",
+        "renderSettings": {
+          "Material": "PixelArtDemo",
+          "Values": {
+            "color": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "emissiveColor": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "emissiveIntensity": 1.25,
+            "roughness": 0.95,
+            "uvTransform": [
+              3.125,
+              0,
+              0,
+              0,
+              0,
+              5.0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.5,
+              1.06,
+              0,
+              1
+            ]
+          },
+          "Textures": {
+            "gEmissiveTexture": "PixelArtRoom/screen.png"
+          }
+        },
+        "visible": true
+      }
+    },
+    "LightComponent": {
+      "type": "LightComponent",
+      "order": 4,
+      "properties": {
+        "type": "Point",
+        "color": [
+          0.6,
+          0.7,
+          1.0,
+          1.0
+        ],
+        "intensity": 0.35,
+        "range": 1.1,
+        "decay": 1.6,
+        "castShadow": false
+      }
+    }
+  },
+  "parent": 21
+}
