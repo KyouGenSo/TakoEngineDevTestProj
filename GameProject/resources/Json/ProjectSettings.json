@@ -31,12 +31,18 @@
     },
     "Rendering": {
         "AntiAliasing": "None",
+        "AutoExposure": false,
+        "AutoExposureMaxEV": 4.0,
+        "AutoExposureMinEV": -4.0,
+        "AutoExposureSpeedDown": 1.0,
+        "AutoExposureSpeedUp": 3.0,
         "ClearColor": [
             0.17000000178813934,
             0.17000000178813934,
             0.17000000178813934,
             1.0
         ],
+        "DefaultModelShader": "Lit",
         "Exposure": 0.0,
         "FrustumCulling": true,
         "LocalShadowMapSize": 2048,
